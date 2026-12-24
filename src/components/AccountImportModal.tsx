@@ -51,10 +51,10 @@ Bow Attacks fire an additional Arrow (implicit)
 --------
 168% increased Physical Damage (fractured)
 Adds 32 to 58 Physical Damage
+Adds 18 to 112 Lightning Damage
 24% increased Attack Speed
 +1.45% to Critical Hit Chance
-+4 to Level of all Projectile Skills
-+38% to Critical Damage Bonus`;
++4 to Level of all Projectile Skills`;
 
 function getInitialOauthRedirectError(): {
   code: string;
