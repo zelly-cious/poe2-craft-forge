@@ -1,26 +1,77 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-cinzel), Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #09090d;
+  --bg-panel: #111118;
+  --bg-elevated: #171722;
+  --border-gilded: rgba(200, 155, 84, 0.28);
+  --gold-accent: #c89b54;
+  --gold-bright: #e8c786;
+  --poe-normal: #c8c8c8;
+  --poe-magic: #8888ff;
+  --poe-rare: #ffff77;
+  --poe-unique: #af6025;
+  --poe-fractured: #a29162;
+  --poe-desecrated: #52d681;
+  --poe-corrupted: #e03131;
+  --poe-enchant: #b4b4ff;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(200, 155, 84, 0.11), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 100% 0%, rgba(120, 42, 42, 0.09), transparent 55%),
+    #09090d;
+  color: #e6dfd3;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-cinzel), Georgia, serif;
+}
+
+.poe-card {
+  background: linear-gradient(180deg, rgba(22, 22, 31, 0.96) 0%, rgba(13, 13, 20, 0.98) 100%);
+  border: 1px solid rgba(200, 155, 84, 0.22);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 232, 185, 0.05);
+}
+
+.poe-tooltip-frame {
+  background: linear-gradient(180deg, rgba(11, 11, 16, 0.98) 0%, rgba(7, 7, 11, 0.99) 100%);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+}
+
+.poe-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(200, 155, 84, 0.45) 25%,
+    rgba(232, 199, 134, 0.7) 50%,
+    rgba(200, 155, 84, 0.45) 75%,
+    transparent 100%
+  );
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d14;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 155, 84, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 155, 84, 0.48);
 }
