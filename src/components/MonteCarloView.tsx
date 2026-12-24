@@ -1585,6 +1585,7 @@ export function MonteCarloView({
                   {result.sampleSuccessItem ? (
                     <ItemTooltip
                       item={result.sampleSuccessItem}
+                      tierMode={tierMode}
                       showAdvanced
                       compact
                     />

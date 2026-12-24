@@ -1238,8 +1238,8 @@ export function AppShell() {
               </div>
               <p className="hidden xl:block text-[10px] text-[#8e8679] leading-none mt-0.5 whitespace-nowrap">
                 {manifest
-                  ? `${manifest.totalBases.toLocaleString()} Bases · ${manifest.totalMods.toLocaleString()} Mods · PoE2DB 1.0`
-                  : "Crafting Simulator · Mod Weights · Workbench"}
+                  ? `${manifest.totalBases.toLocaleString()} Bases · ${manifest.totalMods.toLocaleString()} Mods`
+                  : "Crafting Simulator · Mod Weights"}
               </p>
             </div>
           </button>
@@ -1338,7 +1338,7 @@ export function AppShell() {
               href="https://poe2db.tw/us/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden xl:inline-flex items-center gap-1 rounded-lg border border-white/10 bg-[#14141f] px-2.5 py-1.5 text-xs font-medium text-[#c5bdb0] hover:border-[#c89b54]/45 hover:text-[#f0d8a8] transition-colors whitespace-nowrap shrink-0"
+              className="hidden 2xl:inline-flex items-center gap-1 rounded-lg border border-white/10 bg-[#14141f] px-2.5 py-1.5 text-xs font-medium text-[#c5bdb0] hover:border-[#c89b54]/45 hover:text-[#f0d8a8] transition-colors whitespace-nowrap shrink-0"
             >
               PoE2DB
               <ExternalLink className="w-3 h-3" />
