@@ -1,0 +1,2531 @@
+{
+  "subClass": "Tablet",
+  "category": "tablet",
+  "bases": [
+    {
+      "id": "breach_tablet",
+      "name": "Breach Tablet",
+      "category": "tablet",
+      "subClass": "Tablet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds an Otherworldy Breach to a Map, # uses remaining",
+        "values": [
+          [
+            10,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Breach_Tablet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreach.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "expedition_tablet",
+      "name": "Expedition Tablet",
+      "category": "tablet",
+      "subClass": "Tablet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds a Kalguuran Expedition to a Map, # uses remaining",
+        "values": [
+          [
+            10,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Expedition_Tablet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletExpedition.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "delirium_tablet",
+      "name": "Delirium Tablet",
+      "category": "tablet",
+      "subClass": "Tablet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds a Mirror of Delirium to a Map, # uses remaining",
+        "values": [
+          [
+            10,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Delirium_Tablet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletDelirium.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ritual_tablet",
+      "name": "Ritual Tablet",
+      "category": "tablet",
+      "subClass": "Tablet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds Ritual Altars to a Map, # uses remaining",
+        "values": [
+          [
+            10,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Ritual_Tablet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletRitual.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "irradiated_tablet",
+      "name": "Irradiated Tablet",
+      "category": "tablet",
+      "subClass": "Tablet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds Irradiated to a Map, # uses remaining",
+        "values": [
+          [
+            10,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Irradiated_Tablet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletGeneric.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "overseer_tablet",
+      "name": "Overseer Tablet",
+      "category": "tablet",
+      "subClass": "Tablet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Empowers the Map Boss of a Map, # uses remaining",
+        "values": [
+          [
+            10,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Overseer_Tablet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBoss.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "abyss_tablet",
+      "name": "Abyss Tablet",
+      "category": "tablet",
+      "subClass": "Tablet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds Abysses to a Map, # uses remaining",
+        "values": [
+          [
+            10,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Abyss_Tablet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletAbyss.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "temple_tablet",
+      "name": "Temple Tablet",
+      "category": "tablet",
+      "subClass": "Tablet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds Vaal Beacons to a Map, # uses remaining",
+        "values": [
+          [
+            10,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Temple_Tablet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletIncursion.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "tablet_prefix_8_12_increased_rarity_of_items_found",
+      "group": "8_12_increased_rarity_of_items_found",
+      "type": "prefix",
+      "template": "#% increased Rarity of Items found in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_map_contains_1_additional_summoning",
+      "group": "map_contains_1_additional_summoning_",
+      "type": "prefix",
+      "template": "Map contains # additional Summoning Circles",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_map_is_inhabited_by_1_additional_rog",
+      "group": "map_is_inhabited_by_1_additional_rog",
+      "type": "prefix",
+      "template": "Map is inhabited by # additional Rogue Exiles",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_map_contains_1_additional_azmeri_spi",
+      "group": "map_contains_1_additional_azmeri_spi",
+      "type": "prefix",
+      "template": "Map contains # additional Azmeri Spirits",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_map_contains_1_additional_essences",
+      "group": "map_contains_1_additional_essences",
+      "type": "prefix",
+      "template": "Map contains # additional Essences",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_monsters_have_10_15_increased_effect",
+      "group": "monsters_have_10_15_increased_effect",
+      "type": "prefix",
+      "template": "Monsters have #% increased Effectiveness",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_map_contains_2_3_additional_rare_che",
+      "group": "map_contains_2_3_additional_rare_che",
+      "type": "prefix",
+      "template": "Map contains # additional Rare Chests",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_25_35_increased_gold_found_in_map",
+      "group": "25_35_increased_gold_found_in_map",
+      "type": "prefix",
+      "template": "#% increased Gold found in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_map_has_15_20_increased_monster_rari",
+      "group": "map_has_15_20_increased_monster_rari",
+      "type": "prefix",
+      "template": "Map has #% increased Monster Rarity",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_12_18_increased_experience_gain_in_m",
+      "group": "12_18_increased_experience_gain_in_m",
+      "type": "prefix",
+      "template": "#% increased Experience gain in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_map_has_25_35_increased_number_of_ra",
+      "group": "map_has_25_35_increased_number_of_ra",
+      "type": "prefix",
+      "template": "Map has #% increased number of Rare Monsters",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_map_has_30_40_increased_magic_monste",
+      "group": "map_has_30_40_increased_magic_monste",
+      "type": "prefix",
+      "template": "Map has #% increased Magic Monsters",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_prefix_5_7_increased_pack_size_in_map",
+      "group": "5_7_increased_pack_size_in_map",
+      "type": "prefix",
+      "template": "#% increased Pack Size in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_18_30_increased_quantity_of_waystone",
+      "group": "18_30_increased_quantity_of_waystone",
+      "type": "suffix",
+      "template": "#% increased Quantity of Waystones dropped by Map Bosses",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_contains_1_2_additional_azmeri_s",
+      "group": "map_contains_1_2_additional_azmeri_s",
+      "type": "suffix",
+      "template": "Map contains # additional Azmeri Spirits",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_contains_1_2_additional_essences",
+      "group": "map_contains_1_2_additional_essences",
+      "type": "suffix",
+      "template": "Map contains # additional Essences",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_contains_1_2_additional_shrines",
+      "group": "map_contains_1_2_additional_shrines",
+      "type": "suffix",
+      "template": "Map contains # additional Shrines",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_contains_1_2_additional_strongbo",
+      "group": "map_contains_1_2_additional_strongbo",
+      "type": "suffix",
+      "template": "Map contains # additional Strongboxes",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_ritual_favours_in_map_have_35_70_inc",
+      "group": "ritual_favours_in_map_have_35_70_inc",
+      "type": "suffix",
+      "template": "Ritual Favours in Map have #% increased chance to be Omens",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              70
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_revived_monsters_from_ritual_altars",
+      "group": "revived_monsters_from_ritual_altars_",
+      "type": "suffix",
+      "template": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_revived_monsters_from_ritual_altars_2",
+      "group": "revived_monsters_from_ritual_altars_",
+      "type": "suffix",
+      "template": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Magic",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              70
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_favours_rerolled_at_ritual_altars_in",
+      "group": "favours_rerolled_at_ritual_altars_in",
+      "type": "suffix",
+      "template": "Favours Rerolled at Ritual Altars in Map have #% chance to cost no Tribute",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              3,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_ritual_altars_in_map_allow_rerolling",
+      "group": "ritual_altars_in_map_allow_rerolling",
+      "type": "suffix",
+      "template": "Ritual Altars in Map allow rerolling Favours # additional times",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_delirium_fog_in_map_spawns_15_30_inc",
+      "group": "delirium_fog_in_map_spawns_15_30_inc",
+      "type": "suffix",
+      "template": "Delirium Fog in Map spawns #% increased Fracturing Mirrors",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_favours_deferred_at_ritual_altars_in",
+      "group": "favours_deferred_at_ritual_altars_in",
+      "type": "suffix",
+      "template": "Favours Deferred at Ritual Altars in Map reappear #% sooner",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_deferring_favours_at_ritual_altars_i",
+      "group": "deferring_favours_at_ritual_altars_i",
+      "type": "suffix",
+      "template": "Deferring Favours at Ritual Altars in Map costs #% reduced Tribute",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_rerolling_favours_at_ritual_altars_i",
+      "group": "rerolling_favours_at_ritual_altars_i",
+      "type": "suffix",
+      "template": "Rerolling Favours at Ritual Altars in Map costs #% reduced Tribute",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_monsters_sacrificed_at_ritual_altars",
+      "group": "monsters_sacrificed_at_ritual_altars",
+      "type": "suffix",
+      "template": "Monsters Sacrificed at Ritual Altars in Map grant #% increased Tribute",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_delirium_fog_in_map_spawns_12_26_inc",
+      "group": "delirium_fog_in_map_spawns_12_26_inc",
+      "type": "suffix",
+      "template": "Delirium Fog in Map spawns #% increased Mirror Shards",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_delirium_encounters_in_map_are_15_30",
+      "group": "delirium_encounters_in_map_are_15_30",
+      "type": "suffix",
+      "template": "Delirium Encounters in Map are #% more likely to spawn Unique Bosses",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_slaying_rare_monsters_in_map_pauses",
+      "group": "slaying_rare_monsters_in_map_pauses_",
+      "type": "suffix",
+      "template": "Slaying Rare Monsters in Map pauses the Delirium Mirror Timer for # seconds",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_30_60_increased_chance_vaal_beacon_c",
+      "group": "30_60_increased_chance_vaal_beacon_c",
+      "type": "suffix",
+      "template": "#% increased chance Vaal Beacon Chests are Rare in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_abyss_pits_in_map_are_twice_as_likel",
+      "group": "abyss_pits_in_map_are_twice_as_likel",
+      "type": "suffix",
+      "template": "Abyss Pits in Map are twice as likely to have Rewards",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_10_25_chance_to_add_a_vaal_beacon_un",
+      "group": "10_25_chance_to_add_a_vaal_beacon_un",
+      "type": "suffix",
+      "template": "#% chance to add a Vaal Beacon Unique Monster to the Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_5_10_chance_to_gain_an_additional_cr",
+      "group": "5_10_chance_to_gain_an_additional_cr",
+      "type": "suffix",
+      "template": "#% chance to gain an additional Crystal from Vaal Beacons in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_25_50_increased_chance_vaal_beacons",
+      "group": "25_50_increased_chance_vaal_beacons_",
+      "type": "suffix",
+      "template": "#% increased chance Vaal Beacons summon additional Monsters in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_30_60_chance_for_an_extra_packs_of_m",
+      "group": "30_60_chance_for_an_extra_packs_of_m",
+      "type": "suffix",
+      "template": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_1_extra_packs_of_monsters_around_vaa",
+      "group": "1_extra_packs_of_monsters_around_vaa",
+      "type": "suffix",
+      "template": "# extra packs of Monsters around Vaal Beacons in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_10_30_increased_pack_size_for_monste",
+      "group": "10_30_increased_pack_size_for_monste",
+      "type": "suffix",
+      "template": "#% increased Pack Size for Monsters around Vaal Beacons in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_20_30_increased_chance_for_desecrate",
+      "group": "20_30_increased_chance_for_desecrate",
+      "type": "suffix",
+      "template": "#% increased chance for Desecrated Currency from Abysses in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_20_30_increased_chance_for_abyssal_m",
+      "group": "20_30_increased_chance_for_abyssal_m",
+      "type": "suffix",
+      "template": "#% increased chance for Abyssal monsters in Map to have Abyssal Modifiers",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_has_20_40_chance_to_contain_four",
+      "group": "map_has_20_40_chance_to_contain_four",
+      "type": "suffix",
+      "template": "Map has #% chance to contain four additional Abysses",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_bosses_grant_40_80_increased_exp",
+      "group": "map_bosses_grant_40_80_increased_exp",
+      "type": "suffix",
+      "template": "Map Bosses grant #% increased Experience",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              80
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_contains_1_additional_abysses",
+      "group": "map_contains_1_additional_abysses",
+      "type": "suffix",
+      "template": "Map contains # additional Abysses",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_abysses_in_map_have_10_20_increased",
+      "group": "abysses_in_map_have_10_20_increased_",
+      "type": "suffix",
+      "template": "Abysses in Map have #% increased chance to lead to an Abyssal Depths",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_abyssal_monsters_have_8_12_increased",
+      "group": "abyssal_monsters_have_8_12_increased",
+      "type": "suffix",
+      "template": "Abyssal Monsters have #% increased Effectiveness for each closed Pit, up to 100%",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_abyssal_monsters_in_map_have_increas",
+      "group": "abyssal_monsters_in_map_have_increas",
+      "type": "suffix",
+      "template": "Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_2_3_additional_rare_monsters_are_spa",
+      "group": "2_3_additional_rare_monsters_are_spa",
+      "type": "suffix",
+      "template": "# additional Rare Monsters are spawned from Abysses in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_abysses_in_map_spawn_20_30_increased",
+      "group": "abysses_in_map_spawn_20_30_increased",
+      "type": "suffix",
+      "template": "Abysses in Map spawn #% increased Monsters",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_13_20_increased_quantity_of_items_dr",
+      "group": "13_20_increased_quantity_of_items_dr",
+      "type": "suffix",
+      "template": "#% increased Quantity of Items dropped by Map Bosses",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_35_60_increased_rarity_of_items_drop",
+      "group": "35_60_increased_rarity_of_items_drop",
+      "type": "suffix",
+      "template": "#% increased Rarity of Items dropped by Map Bosses",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_has_70_100_increased_chance_to_c",
+      "group": "map_has_70_100_increased_chance_to_c",
+      "type": "suffix",
+      "template": "Map has #% increased chance to contain a Summoning Circle",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              70,
+              100
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_breaches_in_map_have_5_15_increased",
+      "group": "breaches_in_map_have_5_15_increased_",
+      "type": "suffix",
+      "template": "Breaches in Map have #% increased Pack Size",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_5_20_increased_effectiveness_of_rare",
+      "group": "5_20_increased_effectiveness_of_rare",
+      "type": "suffix",
+      "template": "#% increased Effectiveness of Rare Breach Monsters in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_unstable_breaches_in_map_spawn_1_2_a",
+      "group": "unstable_breaches_in_map_spawn_1_2_a",
+      "type": "suffix",
+      "template": "Unstable Breaches in Map spawn # additional Rare Monsters when Stabilised",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_unstable_breaches_in_map_have_20_50",
+      "group": "unstable_breaches_in_map_have_20_50_",
+      "type": "suffix",
+      "template": "Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_wombgifts_have_10_30_chance_to_drop",
+      "group": "wombgifts_have_10_30_chance_to_drop_",
+      "type": "suffix",
+      "template": "Wombgifts have #% chance to drop one Level higher in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_30_60_increased_quantity_of_wombgift",
+      "group": "30_60_increased_quantity_of_wombgift",
+      "type": "suffix",
+      "template": "#% increased Quantity of Wombgifts found in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_30_60_increased_quantity_of_hivebloo",
+      "group": "30_60_increased_quantity_of_hivebloo",
+      "type": "suffix",
+      "template": "#% increased Quantity of Hiveblood found in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_unique_monsters_have_1_additional_ra",
+      "group": "unique_monsters_have_1_additional_ra",
+      "type": "suffix",
+      "template": "Unique Monsters have # additional Rare Modifiers",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_has_1_additional_random_modifier",
+      "group": "map_has_1_additional_random_modifier",
+      "type": "suffix",
+      "template": "Map has # additional random Modifiers",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_5_10_increased_expedition_explosive",
+      "group": "5_10_increased_expedition_explosive_",
+      "type": "suffix",
+      "template": "#% increased Expedition Explosive Area of Effect in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_has_70_100_increased_chance_to_c_2",
+      "group": "map_has_70_100_increased_chance_to_c",
+      "type": "suffix",
+      "template": "Map has #% increased chance to contain Rogue Exiles",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              70,
+              100
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_has_70_100_increased_chance_to_c_3",
+      "group": "map_has_70_100_increased_chance_to_c",
+      "type": "suffix",
+      "template": "Map has #% increased chance to contain Azmeri Spirits",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              70,
+              100
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_has_70_100_increased_chance_to_c_4",
+      "group": "map_has_70_100_increased_chance_to_c",
+      "type": "suffix",
+      "template": "Map has #% increased chance to contain Essences",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              70,
+              100
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_contains_1_additional_strongboxe",
+      "group": "map_contains_1_additional_strongboxe",
+      "type": "suffix",
+      "template": "Map contains # additional Strongboxes",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_has_70_100_increased_chance_to_c_5",
+      "group": "map_has_70_100_increased_chance_to_c",
+      "type": "suffix",
+      "template": "Map has #% increased chance to contain Strongboxes",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              70,
+              100
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_contains_1_additional_shrines",
+      "group": "map_contains_1_additional_shrines",
+      "type": "suffix",
+      "template": "Map contains # additional Shrines",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_has_70_100_increased_chance_to_c_6",
+      "group": "map_has_70_100_increased_chance_to_c",
+      "type": "suffix",
+      "template": "Map has #% increased chance to contain Shrines",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              70,
+              100
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_rare_monsters_in_map_have_a_50_80_su",
+      "group": "rare_monsters_in_map_have_a_50_80_su",
+      "type": "suffix",
+      "template": "Rare Monsters in Map have a #% Surpassing chance to have an additional Modifier",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              80
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_30_40_increased_quantity_of_waystone",
+      "group": "30_40_increased_quantity_of_waystone",
+      "type": "suffix",
+      "template": "#% increased Quantity of Waystones found in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_expeditions_contain_1_additional_bos",
+      "group": "expeditions_contain_1_additional_bos",
+      "type": "suffix",
+      "template": "Expeditions contain # Additional Bosses encased in ice in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_delirium_fog_in_map_applies_15_30_in",
+      "group": "delirium_fog_in_map_applies_15_30_in",
+      "type": "suffix",
+      "template": "Delirium Fog in Map applies #% increased Deliriousness to Players",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_delirium_fog_in_map_dissipates_30_20",
+      "group": "delirium_fog_in_map_dissipates_30_20",
+      "type": "suffix",
+      "template": "Delirium Fog in Map dissipates #% slower",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_delirium_fog_in_map_lasts_6_12_addit",
+      "group": "delirium_fog_in_map_lasts_6_12_addit",
+      "type": "suffix",
+      "template": "Delirium Fog in Map lasts # additional seconds before dissipating",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_15_30_increased_stack_size_of_simula",
+      "group": "15_30_increased_stack_size_of_simula",
+      "type": "suffix",
+      "template": "#% increased Stack size of Simulacrum Splinters found in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_verisium_remnants_have_25_35_chance",
+      "group": "verisium_remnants_have_25_35_chance_",
+      "type": "suffix",
+      "template": "Verisium Remnants have +#% chance to add an additional Runic Modifier in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_expeditions_have_30_40_surpassing_ch",
+      "group": "expeditions_have_30_40_surpassing_ch",
+      "type": "suffix",
+      "template": "Expeditions have +#% Surpassing chance to Duplicate Runic Monsters in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_expeditions_have_30_40_surpassing_ch_2",
+      "group": "expeditions_have_30_40_surpassing_ch",
+      "type": "suffix",
+      "template": "Expeditions have +#% Surpassing chance to contain an additional Verisium Remnant",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_expeditions_contain_1_2_vaal_relics",
+      "group": "expeditions_contain_1_2_vaal_relics_",
+      "type": "suffix",
+      "template": "Expeditions contain # Vaal Relics in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_expeditions_contain_1_2_buried_stron",
+      "group": "expeditions_contain_1_2_buried_stron",
+      "type": "suffix",
+      "template": "Expeditions contain # buried Strongboxes in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_delirium_monsters_in_map_have_15_30",
+      "group": "delirium_monsters_in_map_have_15_30_",
+      "type": "suffix",
+      "template": "Delirium Monsters in Map have #% increased Pack Size",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_15_25_increased_expedition_monster_r",
+      "group": "15_25_increased_expedition_monster_r",
+      "type": "suffix",
+      "template": "#% increased Expedition Monster Rarity in Map, expedition elite pack size +% [20]",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_expeditions_contain_1_2_additional_v",
+      "group": "expeditions_contain_1_2_additional_v",
+      "type": "suffix",
+      "template": "Expeditions contain # Additional Verisium Sentries in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_the_first_1_2_unearthed_runic_monste",
+      "group": "the_first_1_2_unearthed_runic_monste",
+      "type": "suffix",
+      "template": "The first # unearthed Runic Monsters will be Rare Monsters in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_monsters_from_verisium_remnants_drop",
+      "group": "monsters_from_verisium_remnants_drop",
+      "type": "suffix",
+      "template": "Monsters from Verisium Remnants drop #% increased Verisium",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_map_contains_15_25_increased_number",
+      "group": "map_contains_15_25_increased_number_",
+      "type": "suffix",
+      "template": "Map contains #% increased number of Runic Monster Markers",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_25_35_increased_number_of_rare_exped",
+      "group": "25_35_increased_number_of_rare_exped",
+      "type": "suffix",
+      "template": "#% increased number of Rare Expedition Monsters in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_15_25_increased_quantity_of_expediti",
+      "group": "15_25_increased_quantity_of_expediti",
+      "type": "suffix",
+      "template": "#% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet_suffix_10_20_increased_expedition_explosive",
+      "group": "10_20_increased_expedition_explosive",
+      "type": "suffix",
+      "template": "#% increased Expedition Explosive Placement Range in Map",
+      "tags": [
+        "tablet"
+      ],
+      "applicableTo": [
+        "Tablet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": []
+}

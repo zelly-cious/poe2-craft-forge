@@ -1,0 +1,7098 @@
+{
+  "subClass": "Gloves",
+  "category": "armour",
+  "bases": [
+    {
+      "id": "golden_bracers",
+      "name": "Golden Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 12,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "+# to maximum Life",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "life"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Golden_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/DemigodsTouch.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "stocky_mitts",
+      "name": "Stocky Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "15"
+      },
+      "poe2dbSlug": "Stocky_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "riveted_mitts",
+      "name": "Riveted Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "38"
+      },
+      "poe2dbSlug": "Riveted_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "tempered_mitts",
+      "name": "Tempered Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "49"
+      },
+      "poe2dbSlug": "Tempered_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bolstered_mitts",
+      "name": "Bolstered Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 27,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "75"
+      },
+      "poe2dbSlug": "Bolstered_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "moulded_mitts",
+      "name": "Moulded Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "89"
+      },
+      "poe2dbSlug": "Moulded_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "detailed_mitts",
+      "name": "Detailed Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "116"
+      },
+      "poe2dbSlug": "Detailed_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "titan_mitts",
+      "name": "Titan Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "137"
+      },
+      "poe2dbSlug": "Titan_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "destroyer_mitts",
+      "name": "Destroyer Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "153"
+      },
+      "poe2dbSlug": "Destroyer_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "suede_bracers",
+      "name": "Suede Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "10"
+      },
+      "poe2dbSlug": "Suede_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "firm_bracers",
+      "name": "Firm Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "31"
+      },
+      "poe2dbSlug": "Firm_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bound_bracers",
+      "name": "Bound Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "42"
+      },
+      "poe2dbSlug": "Bound_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sectioned_bracers",
+      "name": "Sectioned Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "68"
+      },
+      "poe2dbSlug": "Sectioned_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "spined_bracers",
+      "name": "Spined Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "79"
+      },
+      "poe2dbSlug": "Spined_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "fine_bracers",
+      "name": "Fine Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "105"
+      },
+      "poe2dbSlug": "Fine_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "hardened_bracers",
+      "name": "Hardened Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "124"
+      },
+      "poe2dbSlug": "Hardened_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "engraved_bracers",
+      "name": "Engraved Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "139"
+      },
+      "poe2dbSlug": "Engraved_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "torn_gloves",
+      "name": "Torn Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "9"
+      },
+      "poe2dbSlug": "Torn_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sombre_gloves",
+      "name": "Sombre Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 12,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "15"
+      },
+      "poe2dbSlug": "Sombre_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "stitched_gloves",
+      "name": "Stitched Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "18"
+      },
+      "poe2dbSlug": "Stitched_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "jewelled_gloves",
+      "name": "Jewelled Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "23"
+      },
+      "poe2dbSlug": "Jewelled_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "intricate_gloves",
+      "name": "Intricate Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "27"
+      },
+      "poe2dbSlug": "Intricate_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "pauascale_gloves",
+      "name": "Pauascale Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "34"
+      },
+      "poe2dbSlug": "Pauascale_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "embroidered_gloves",
+      "name": "Embroidered Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "39"
+      },
+      "poe2dbSlug": "Embroidered_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "adorned_gloves",
+      "name": "Adorned Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "43"
+      },
+      "poe2dbSlug": "Adorned_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ringmail_gauntlets",
+      "name": "Ringmail Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 6,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "14",
+        "Evasion Rating": "11"
+      },
+      "poe2dbSlug": "Ringmail_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "layered_gauntlets",
+      "name": "Layered Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "27",
+        "Evasion Rating": "23"
+      },
+      "poe2dbSlug": "Layered_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "doubled_gauntlets",
+      "name": "Doubled Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "49",
+        "Evasion Rating": "43"
+      },
+      "poe2dbSlug": "Doubled_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "plate_gauntlets",
+      "name": "Plate Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "64",
+        "Evasion Rating": "58"
+      },
+      "poe2dbSlug": "Plate_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "burnished_gauntlets",
+      "name": "Burnished Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "75",
+        "Evasion Rating": "68"
+      },
+      "poe2dbSlug": "Burnished_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ornate_gauntlets",
+      "name": "Ornate Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "84",
+        "Evasion Rating": "77"
+      },
+      "poe2dbSlug": "Ornate_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ancient_gauntlets",
+      "name": "Ancient Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "89",
+        "Evasion Rating": "81"
+      },
+      "poe2dbSlug": "Ancient_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "rope_cuffs",
+      "name": "Rope Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "13",
+        "Energy Shield": "6"
+      },
+      "poe2dbSlug": "Rope_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "aged_cuffs",
+      "name": "Aged Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "27",
+        "Energy Shield": "10"
+      },
+      "poe2dbSlug": "Aged_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "goldcast_cuffs",
+      "name": "Goldcast Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "49",
+        "Energy Shield": "15"
+      },
+      "poe2dbSlug": "Goldcast_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "kalguuran_cuffs",
+      "name": "Kalguuran Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "64",
+        "Energy Shield": "19"
+      },
+      "poe2dbSlug": "Kalguuran_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "righteous_cuffs",
+      "name": "Righteous Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "75",
+        "Energy Shield": "21"
+      },
+      "poe2dbSlug": "Righteous_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "signet_cuffs",
+      "name": "Signet Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "84",
+        "Energy Shield": "24"
+      },
+      "poe2dbSlug": "Signet_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "gauze_wraps",
+      "name": "Gauze Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 4,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "9",
+        "Energy Shield": "6"
+      },
+      "poe2dbSlug": "Gauze_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "linen_wraps",
+      "name": "Linen Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "23",
+        "Energy Shield": "10"
+      },
+      "poe2dbSlug": "Linen_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "spiral_wraps",
+      "name": "Spiral Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "43",
+        "Energy Shield": "15"
+      },
+      "poe2dbSlug": "Spiral_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "buckled_wraps",
+      "name": "Buckled Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "58",
+        "Energy Shield": "19"
+      },
+      "poe2dbSlug": "Buckled_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "furtive_wraps",
+      "name": "Furtive Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "68",
+        "Energy Shield": "21"
+      },
+      "poe2dbSlug": "Furtive_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "utility_wraps",
+      "name": "Utility Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "77",
+        "Energy Shield": "24"
+      },
+      "poe2dbSlug": "Utility_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "grand_manchettes",
+      "name": "Grand Manchettes",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "60",
+        "Evasion Rating": "54",
+        "Energy Shield": "17"
+      },
+      "poe2dbSlug": "Grand_Manchettes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "plated_mitts",
+      "name": "Plated Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "116"
+      },
+      "poe2dbSlug": "Plated_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "elegant_mitts",
+      "name": "Elegant Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "130"
+      },
+      "poe2dbSlug": "Elegant_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ancient_mitts",
+      "name": "Ancient Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "137"
+      },
+      "poe2dbSlug": "Ancient_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "feathered_mitts",
+      "name": "Feathered Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "149"
+      },
+      "poe2dbSlug": "Feathered_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "hunting_bracers",
+      "name": "Hunting Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "105"
+      },
+      "poe2dbSlug": "Hunting_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "swift_bracers",
+      "name": "Swift Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "118"
+      },
+      "poe2dbSlug": "Swift_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "refined_bracers",
+      "name": "Refined Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "124"
+      },
+      "poe2dbSlug": "Refined_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "spiked_bracers",
+      "name": "Spiked Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "135"
+      },
+      "poe2dbSlug": "Spiked_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ominous_gloves",
+      "name": "Ominous Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "34"
+      },
+      "poe2dbSlug": "Ominous_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "embellished_gloves",
+      "name": "Embellished Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Embellished_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "baroque_gloves",
+      "name": "Baroque Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "39"
+      },
+      "poe2dbSlug": "Baroque_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "gold_gloves",
+      "name": "Gold Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "42"
+      },
+      "poe2dbSlug": "Gold_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ironmail_gauntlets",
+      "name": "Ironmail Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "64",
+        "Evasion Rating": "58"
+      },
+      "poe2dbSlug": "Ironmail_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "captain_gauntlets",
+      "name": "Captain Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "72",
+        "Evasion Rating": "65"
+      },
+      "poe2dbSlug": "Captain_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "zealot_gauntlets",
+      "name": "Zealot Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "82",
+        "Evasion Rating": "74"
+      },
+      "poe2dbSlug": "Zealot_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "braided_cuffs",
+      "name": "Braided Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "64",
+        "Energy Shield": "19"
+      },
+      "poe2dbSlug": "Braided_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "heirloom_cuffs",
+      "name": "Heirloom Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "72",
+        "Energy Shield": "21"
+      },
+      "poe2dbSlug": "Heirloom_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ornate_cuffs",
+      "name": "Ornate Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "82",
+        "Energy Shield": "23"
+      },
+      "poe2dbSlug": "Ornate_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bandage_wraps",
+      "name": "Bandage Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "58",
+        "Energy Shield": "19"
+      },
+      "poe2dbSlug": "Bandage_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cambric_wraps",
+      "name": "Cambric Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "65",
+        "Energy Shield": "21"
+      },
+      "poe2dbSlug": "Cambric_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "adorned_wraps",
+      "name": "Adorned Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "74",
+        "Energy Shield": "23"
+      },
+      "poe2dbSlug": "Adorned_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "knightly_mitts",
+      "name": "Knightly Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "162"
+      },
+      "poe2dbSlug": "Knightly_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ornate_mitts",
+      "name": "Ornate Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "171"
+      },
+      "poe2dbSlug": "Ornate_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "vaal_mitts",
+      "name": "Vaal Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "179"
+      },
+      "poe2dbSlug": "Vaal_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "massive_mitts",
+      "name": "Massive Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "187"
+      },
+      "poe2dbSlug": "Massive_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "stalking_bracers",
+      "name": "Stalking Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "148"
+      },
+      "poe2dbSlug": "Stalking_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "grand_bracers",
+      "name": "Grand Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "155"
+      },
+      "poe2dbSlug": "Grand_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "barbed_bracers",
+      "name": "Barbed Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "163"
+      },
+      "poe2dbSlug": "Barbed_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "polished_bracers",
+      "name": "Polished Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "170"
+      },
+      "poe2dbSlug": "Polished_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "grim_gloves",
+      "name": "Grim Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "45"
+      },
+      "poe2dbSlug": "Grim_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "opulent_gloves",
+      "name": "Opulent Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "48"
+      },
+      "poe2dbSlug": "Opulent_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "vaal_gloves",
+      "name": "Vaal Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "51"
+      },
+      "poe2dbSlug": "Vaal_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "sirenscale_gloves",
+      "name": "Sirenscale Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "54"
+      },
+      "poe2dbSlug": "Sirenscale_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "steelmail_gauntlets",
+      "name": "Steelmail Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "89",
+        "Evasion Rating": "81"
+      },
+      "poe2dbSlug": "Steelmail_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "commander_gauntlets",
+      "name": "Commander Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "94",
+        "Evasion Rating": "85"
+      },
+      "poe2dbSlug": "Commander_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "cultist_gauntlets",
+      "name": "Cultist Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "98",
+        "Evasion Rating": "90"
+      },
+      "poe2dbSlug": "Cultist_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "blacksteel_gauntlets",
+      "name": "Blacksteel Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "103",
+        "Evasion Rating": "94"
+      },
+      "poe2dbSlug": "Blacksteel_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "bound_cuffs",
+      "name": "Bound Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "89",
+        "Energy Shield": "25"
+      },
+      "poe2dbSlug": "Bound_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ancient_cuffs",
+      "name": "Ancient Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "89",
+        "Energy Shield": "25"
+      },
+      "poe2dbSlug": "Ancient_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "gleaming_cuffs",
+      "name": "Gleaming Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "94",
+        "Energy Shield": "26"
+      },
+      "poe2dbSlug": "Gleaming_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "adherent_cuffs",
+      "name": "Adherent Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "98",
+        "Energy Shield": "27"
+      },
+      "poe2dbSlug": "Adherent_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "tethering_bands",
+      "name": "Tethering Bands",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "98",
+        "Energy Shield": "27"
+      },
+      "poe2dbSlug": "Tethering_Bands",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "war_wraps",
+      "name": "War Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "94",
+        "Energy Shield": "29"
+      },
+      "poe2dbSlug": "War_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "elegant_wraps",
+      "name": "Elegant Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "85",
+        "Energy Shield": "26"
+      },
+      "poe2dbSlug": "Elegant_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "vaal_wraps",
+      "name": "Vaal Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "90",
+        "Energy Shield": "27"
+      },
+      "poe2dbSlug": "Vaal_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "secured_wraps",
+      "name": "Secured Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "94",
+        "Energy Shield": "29"
+      },
+      "poe2dbSlug": "Secured_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "fists_of_stone",
+      "name": "Fists of Stone",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Has +# to Evasion Rating per 2 player levels, Has +# to maximum Energy Shield per 2 player levels, local level requirement override [1]",
+        "values": [
+          [
+            3,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "evasion",
+          "defence",
+          "energy_shield"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Fists_of_Stone",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_fists_of_stone",
+      "name": "Runeforged Fists of Stone",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Has +# to Evasion Rating per 2 player levels, Has +# to maximum Energy Shield per 2 player levels, Has +# to maximum Runic Ward per 2 player levels, local level requirement override [1]",
+        "values": [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "evasion",
+          "defence",
+          "energy_shield"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Runeforged_Fists_of_Stone",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_stocky_mitts",
+      "name": "Runeforged Stocky Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "15",
+        "Runic Ward": "10"
+      },
+      "poe2dbSlug": "Runeforged_Stocky_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_riveted_mitts",
+      "name": "Runeforged Riveted Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "38",
+        "Runic Ward": "16"
+      },
+      "poe2dbSlug": "Runeforged_Riveted_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_tempered_mitts",
+      "name": "Runeforged Tempered Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "49",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Tempered_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_bolstered_mitts",
+      "name": "Runeforged Bolstered Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 27,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "75",
+        "Runic Ward": "21"
+      },
+      "poe2dbSlug": "Runeforged_Bolstered_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_moulded_mitts",
+      "name": "Runeforged Moulded Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "89",
+        "Runic Ward": "22"
+      },
+      "poe2dbSlug": "Runeforged_Moulded_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_detailed_mitts",
+      "name": "Runeforged Detailed Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "116",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Detailed_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_titan_mitts",
+      "name": "Runeforged Titan Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "137",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runeforged_Titan_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_destroyer_mitts",
+      "name": "Runeforged Destroyer Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "141",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Destroyer_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_suede_bracers",
+      "name": "Runeforged Suede Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "10",
+        "Runic Ward": "10"
+      },
+      "poe2dbSlug": "Runeforged_Suede_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_firm_bracers",
+      "name": "Runeforged Firm Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "31",
+        "Runic Ward": "16"
+      },
+      "poe2dbSlug": "Runeforged_Firm_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_bound_bracers",
+      "name": "Runeforged Bound Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "42",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Bound_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_sectioned_bracers",
+      "name": "Runeforged Sectioned Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "68",
+        "Runic Ward": "22"
+      },
+      "poe2dbSlug": "Runeforged_Sectioned_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_spined_bracers",
+      "name": "Runeforged Spined Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "79",
+        "Runic Ward": "22"
+      },
+      "poe2dbSlug": "Runeforged_Spined_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_fine_bracers",
+      "name": "Runeforged Fine Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "105",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Fine_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_hardened_bracers",
+      "name": "Runeforged Hardened Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "124",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runeforged_Hardened_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_engraved_bracers",
+      "name": "Runeforged Engraved Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "128",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Engraved_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_torn_gloves",
+      "name": "Runeforged Torn Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "9",
+        "Runic Ward": "10"
+      },
+      "poe2dbSlug": "Runeforged_Torn_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_sombre_gloves",
+      "name": "Runeforged Sombre Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 12,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "15",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Sombre_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_stitched_gloves",
+      "name": "Runeforged Stitched Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "18",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Stitched_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_jewelled_gloves",
+      "name": "Runeforged Jewelled Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "23",
+        "Runic Ward": "20"
+      },
+      "poe2dbSlug": "Runeforged_Jewelled_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_intricate_gloves",
+      "name": "Runeforged Intricate Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "27",
+        "Runic Ward": "22"
+      },
+      "poe2dbSlug": "Runeforged_Intricate_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_pauascale_gloves",
+      "name": "Runeforged Pauascale Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "34",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Pauascale_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_embroidered_gloves",
+      "name": "Runeforged Embroidered Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "39",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runeforged_Embroidered_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_adorned_gloves",
+      "name": "Runeforged Adorned Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "39",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Adorned_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_ringmail_gauntlets",
+      "name": "Runeforged Ringmail Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 6,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "14",
+        "Evasion Rating": "11",
+        "Runic Ward": "12"
+      },
+      "poe2dbSlug": "Runeforged_Ringmail_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_layered_gauntlets",
+      "name": "Runeforged Layered Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "27",
+        "Evasion Rating": "23",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Layered_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_doubled_gauntlets",
+      "name": "Runeforged Doubled Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "49",
+        "Evasion Rating": "43",
+        "Runic Ward": "24"
+      },
+      "poe2dbSlug": "Runeforged_Doubled_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_plate_gauntlets",
+      "name": "Runeforged Plate Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "64",
+        "Evasion Rating": "58",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runeforged_Plate_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_burnished_gauntlets",
+      "name": "Runeforged Burnished Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "75",
+        "Evasion Rating": "68",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runeforged_Burnished_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_ornate_gauntlets",
+      "name": "Runeforged Ornate Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "78",
+        "Evasion Rating": "70",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Ornate_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_rope_cuffs",
+      "name": "Runeforged Rope Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "13",
+        "Energy Shield": "6",
+        "Runic Ward": "11"
+      },
+      "poe2dbSlug": "Runeforged_Rope_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_aged_cuffs",
+      "name": "Runeforged Aged Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "27",
+        "Energy Shield": "10",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Aged_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_goldcast_cuffs",
+      "name": "Runeforged Goldcast Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "49",
+        "Energy Shield": "15",
+        "Runic Ward": "24"
+      },
+      "poe2dbSlug": "Runeforged_Goldcast_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_kalguuran_cuffs",
+      "name": "Runeforged Kalguuran Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "64",
+        "Energy Shield": "19",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runeforged_Kalguuran_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_righteous_cuffs",
+      "name": "Runeforged Righteous Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "75",
+        "Energy Shield": "21",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runeforged_Righteous_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_signet_cuffs",
+      "name": "Runeforged Signet Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "78",
+        "Energy Shield": "22",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Signet_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_gauze_wraps",
+      "name": "Runeforged Gauze Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 4,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "9",
+        "Energy Shield": "6",
+        "Runic Ward": "11"
+      },
+      "poe2dbSlug": "Runeforged_Gauze_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_linen_wraps",
+      "name": "Runeforged Linen Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "23",
+        "Energy Shield": "10",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Linen_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_spiral_wraps",
+      "name": "Runeforged Spiral Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "43",
+        "Energy Shield": "15",
+        "Runic Ward": "24"
+      },
+      "poe2dbSlug": "Runeforged_Spiral_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_buckled_wraps",
+      "name": "Runeforged Buckled Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "58",
+        "Energy Shield": "19",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runeforged_Buckled_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_furtive_wraps",
+      "name": "Runeforged Furtive Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "68",
+        "Energy Shield": "21",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runeforged_Furtive_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_utility_wraps",
+      "name": "Runeforged Utility Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "70",
+        "Energy Shield": "22",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Utility_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_ancient_mitts",
+      "name": "Runeforged Ancient Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "110",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Ancient_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_feathered_mitts",
+      "name": "Runeforged Feathered Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "137",
+        "Runic Ward": "32"
+      },
+      "poe2dbSlug": "Runeforged_Feathered_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_refined_bracers",
+      "name": "Runeforged Refined Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "119",
+        "Runic Ward": "24"
+      },
+      "poe2dbSlug": "Runeforged_Refined_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_spiked_bracers",
+      "name": "Runeforged Spiked Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "113",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runeforged_Spiked_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_baroque_gloves",
+      "name": "Runeforged Baroque Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "34",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runeforged_Baroque_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_gold_gloves",
+      "name": "Runeforged Gold Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "33",
+        "Runic Ward": "52"
+      },
+      "poe2dbSlug": "Runeforged_Gold_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_zealot_gauntlets",
+      "name": "Runeforged Zealot Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "78",
+        "Evasion Rating": "71",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Zealot_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_ornate_cuffs",
+      "name": "Runeforged Ornate Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "69",
+        "Energy Shield": "19",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runeforged_Ornate_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_adorned_wraps",
+      "name": "Runeforged Adorned Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "65",
+        "Energy Shield": "20",
+        "Runic Ward": "39"
+      },
+      "poe2dbSlug": "Runeforged_Adorned_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_grand_manchettes",
+      "name": "Runeforged Grand Manchettes",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "15",
+        "Evasion Rating": "14",
+        "Energy Shield": "4",
+        "Runic Ward": "123"
+      },
+      "poe2dbSlug": "Runeforged_Grand_Manchettes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_knightly_mitts",
+      "name": "Runeforged Knightly Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "153",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_Knightly_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_ornate_mitts",
+      "name": "Runeforged Ornate Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "120",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Ornate_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_vaal_mitts",
+      "name": "Runeforged Vaal Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "169",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_Vaal_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_massive_mitts",
+      "name": "Runeforged Massive Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "78",
+        "Runic Ward": "127"
+      },
+      "poe2dbSlug": "Runeforged_Massive_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_stalking_bracers",
+      "name": "Runeforged Stalking Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "139",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_Stalking_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_grand_bracers",
+      "name": "Runeforged Grand Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "109",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Grand_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_barbed_bracers",
+      "name": "Runeforged Barbed Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "148",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runeforged_Barbed_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_polished_bracers",
+      "name": "Runeforged Polished Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "77",
+        "Runic Ward": "120"
+      },
+      "poe2dbSlug": "Runeforged_Polished_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_grim_gloves",
+      "name": "Runeforged Grim Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "42",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_Grim_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_opulent_gloves",
+      "name": "Runeforged Opulent Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "33",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Opulent_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_vaal_gloves",
+      "name": "Runeforged Vaal Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "49",
+        "Runic Ward": "21"
+      },
+      "poe2dbSlug": "Runeforged_Vaal_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_sirenscale_gloves",
+      "name": "Runeforged Sirenscale Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "21",
+        "Runic Ward": "128"
+      },
+      "poe2dbSlug": "Runeforged_Sirenscale_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_steelmail_gauntlets",
+      "name": "Runeforged Steelmail Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "84",
+        "Evasion Rating": "76",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_Steelmail_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_commander_gauntlets",
+      "name": "Runeforged Commander Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "66",
+        "Evasion Rating": "60",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Commander_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_cultist_gauntlets",
+      "name": "Runeforged Cultist Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "89",
+        "Evasion Rating": "81",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runeforged_Cultist_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_blacksteel_gauntlets",
+      "name": "Runeforged Blacksteel Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "36",
+        "Evasion Rating": "33",
+        "Runic Ward": "141"
+      },
+      "poe2dbSlug": "Runeforged_Blacksteel_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_bound_cuffs",
+      "name": "Runeforged Bound Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "84",
+        "Energy Shield": "23",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_Bound_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_ancient_cuffs",
+      "name": "Runeforged Ancient Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "66",
+        "Energy Shield": "18",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Ancient_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_gleaming_cuffs",
+      "name": "Runeforged Gleaming Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "93",
+        "Energy Shield": "26",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_Gleaming_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_adherent_cuffs",
+      "name": "Runeforged Adherent Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "39",
+        "Energy Shield": "11",
+        "Runic Ward": "134"
+      },
+      "poe2dbSlug": "Runeforged_Adherent_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_war_wraps",
+      "name": "Runeforged War Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "76",
+        "Energy Shield": "23",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_War_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_elegant_wraps",
+      "name": "Runeforged Elegant Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "60",
+        "Energy Shield": "18",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Elegant_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_vaal_wraps",
+      "name": "Runeforged Vaal Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "85",
+        "Energy Shield": "26",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_Vaal_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_secured_wraps",
+      "name": "Runeforged Secured Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "34",
+        "Energy Shield": "10",
+        "Runic Ward": "138"
+      },
+      "poe2dbSlug": "Runeforged_Secured_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_stocky_mitts",
+      "name": "Runemastered Stocky Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "50",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runemastered_Stocky_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_riveted_mitts",
+      "name": "Runemastered Riveted Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "80",
+        "Runic Ward": "23"
+      },
+      "poe2dbSlug": "Runemastered_Riveted_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_tempered_mitts",
+      "name": "Runemastered Tempered Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "95",
+        "Runic Ward": "23"
+      },
+      "poe2dbSlug": "Runemastered_Tempered_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_bolstered_mitts",
+      "name": "Runemastered Bolstered Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "80",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runemastered_Bolstered_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_moulded_mitts",
+      "name": "Runemastered Moulded Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "70",
+        "Runic Ward": "61"
+      },
+      "poe2dbSlug": "Runemastered_Moulded_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_titan_mitts",
+      "name": "Runemastered Titan Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "114",
+        "Runic Ward": "59"
+      },
+      "poe2dbSlug": "Runemastered_Titan_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_suede_bracers",
+      "name": "Runemastered Suede Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "63",
+        "Runic Ward": "20"
+      },
+      "poe2dbSlug": "Runemastered_Suede_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_firm_bracers",
+      "name": "Runemastered Firm Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "63",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runemastered_Firm_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_sectioned_bracers",
+      "name": "Runemastered Sectioned Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "76",
+        "Runic Ward": "18"
+      },
+      "poe2dbSlug": "Runemastered_Sectioned_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_spined_bracers",
+      "name": "Runemastered Spined Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "72",
+        "Runic Ward": "18"
+      },
+      "poe2dbSlug": "Runemastered_Spined_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_fine_bracers",
+      "name": "Runemastered Fine Bracers",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "52",
+        "Runic Ward": "52"
+      },
+      "poe2dbSlug": "Runemastered_Fine_Bracers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_torn_gloves",
+      "name": "Runemastered Torn Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "18",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runemastered_Torn_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_sombre_gloves",
+      "name": "Runemastered Sombre Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 39,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "24",
+        "Runic Ward": "18"
+      },
+      "poe2dbSlug": "Runemastered_Sombre_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_stitched_gloves",
+      "name": "Runemastered Stitched Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "30",
+        "Runic Ward": "23"
+      },
+      "poe2dbSlug": "Runemastered_Stitched_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_jewelled_gloves",
+      "name": "Runemastered Jewelled Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "21",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runemastered_Jewelled_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_intricate_gloves",
+      "name": "Runemastered Intricate Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "47",
+        "Runic Ward": "24"
+      },
+      "poe2dbSlug": "Runemastered_Intricate_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_pauascale_gloves",
+      "name": "Runemastered Pauascale Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "30",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runemastered_Pauascale_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_embroidered_gloves",
+      "name": "Runemastered Embroidered Gloves",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 52,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "26",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runemastered_Embroidered_Gloves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_ringmail_gauntlets",
+      "name": "Runemastered Ringmail Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "44",
+        "Evasion Rating": "39",
+        "Runic Ward": "18"
+      },
+      "poe2dbSlug": "Runemastered_Ringmail_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_layered_gauntlets",
+      "name": "Runemastered Layered Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "52",
+        "Evasion Rating": "47",
+        "Runic Ward": "14"
+      },
+      "poe2dbSlug": "Runemastered_Layered_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_doubled_gauntlets",
+      "name": "Runemastered Doubled Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "61",
+        "Evasion Rating": "56",
+        "Runic Ward": "24"
+      },
+      "poe2dbSlug": "Runemastered_Doubled_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_plate_gauntlets",
+      "name": "Runemastered Plate Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "69",
+        "Evasion Rating": "63",
+        "Runic Ward": "12"
+      },
+      "poe2dbSlug": "Runemastered_Plate_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_burnished_gauntlets",
+      "name": "Runemastered Burnished Gauntlets",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 52,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "36",
+        "Evasion Rating": "33",
+        "Runic Ward": "58"
+      },
+      "poe2dbSlug": "Runemastered_Burnished_Gauntlets",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_rope_cuffs",
+      "name": "Runemastered Rope Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "33",
+        "Energy Shield": "10",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runemastered_Rope_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_aged_cuffs",
+      "name": "Runemastered Aged Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "44",
+        "Energy Shield": "13",
+        "Runic Ward": "18"
+      },
+      "poe2dbSlug": "Runemastered_Aged_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_goldcast_cuffs",
+      "name": "Runemastered Goldcast Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "77",
+        "Energy Shield": "22",
+        "Runic Ward": "37"
+      },
+      "poe2dbSlug": "Runemastered_Goldcast_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_verisium_cuffs",
+      "name": "Runemastered Verisium Cuffs",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "73",
+        "Energy Shield": "21",
+        "Runic Ward": "12"
+      },
+      "poe2dbSlug": "Runemastered_Verisium_Cuffs",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_gauze_wraps",
+      "name": "Runemastered Gauze Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Runic Ward": "90"
+      },
+      "poe2dbSlug": "Runemastered_Gauze_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_linen_wraps",
+      "name": "Runemastered Linen Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "37",
+        "Energy Shield": "12",
+        "Runic Ward": "23"
+      },
+      "poe2dbSlug": "Runemastered_Linen_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_spiral_wraps",
+      "name": "Runemastered Spiral Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "38",
+        "Energy Shield": "12",
+        "Runic Ward": "67"
+      },
+      "poe2dbSlug": "Runemastered_Spiral_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_buckled_wraps",
+      "name": "Runemastered Buckled Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "61",
+        "Energy Shield": "19",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runemastered_Buckled_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_furtive_wraps",
+      "name": "Runemastered Furtive Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "56",
+        "Energy Shield": "17",
+        "Runic Ward": "24"
+      },
+      "poe2dbSlug": "Runemastered_Furtive_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_utility_wraps",
+      "name": "Runemastered Utility Wraps",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "49",
+        "Energy Shield": "15",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runemastered_Utility_Wraps",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_grand_manchettes",
+      "name": "Runemastered Grand Manchettes",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "30",
+        "Evasion Rating": "27",
+        "Energy Shield": "8",
+        "Runic Ward": "113"
+      },
+      "poe2dbSlug": "Runemastered_Grand_Manchettes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_destroyer_mitts",
+      "name": "Runemastered Destroyer Mitts",
+      "category": "armour",
+      "subClass": "Gloves",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "195",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runemastered_Destroyer_Mitts",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr08.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "gloves_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Wind",
+          "ilvl": 81,
+          "weight": 1000,
+          "values": [
+            [
+              34,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 250,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 250,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 250,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 250,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_increasedlife",
+      "group": "IncreasedLife",
+      "type": "prefix",
+      "template": "+# to maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Athlete's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              140,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Virile",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Rotund",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Robust",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Stout",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Stalwart",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Sanguine",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Healthy",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Hale",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_increasedmana",
+      "group": "IncreasedMana",
+      "type": "prefix",
+      "template": "+# to maximum Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Chalybeous",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              105,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Gentian",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              90,
+              104
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Opalescent",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Aqua",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Cerulean",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              55,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Teal",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Azure",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Cobalt",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Beryl",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_baselocaldefences",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to Armour",
+      "tags": [
+        "defence",
+        "armour"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Encased",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              160,
+              190
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Carapaced",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              128,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Plated",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              99,
+              127
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fortified",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              78,
+              98
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Ribbed",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              57,
+              77
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Studded",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              56
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Lacquered",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              27
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_defencespercent",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Armour",
+      "tags": [
+        "defence",
+        "armour"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Impregnable",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Girded",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Thickened",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Buttressed",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Lobstered",
+          "ilvl": 35,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Layered",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Reinforced",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_baselocaldefencesandlife",
+      "group": "BaseLocalDefencesAndLife",
+      "type": "prefix",
+      "template": "#% increased Armour, +# to maximum Life",
+      "tags": [
+        "defence",
+        "life",
+        "armour"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Crocodile's",
+          "ilvl": 78,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              42,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Octopus'",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              33,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Nautilus'",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              26,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Urchin's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Lobster's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              11,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Oyster's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 700,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 700,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 700,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 700,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 700,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_physicaldamage",
+      "group": "PhysicalDamage",
+      "type": "prefix",
+      "template": "Adds # to # Physical Damage to Attacks",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flaring",
+          "ilvl": 75,
+          "weight": 400,
+          "values": [
+            [
+              12,
+              19
+            ],
+            [
+              22,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tempered",
+          "ilvl": 65,
+          "weight": 600,
+          "values": [
+            [
+              10,
+              15
+            ],
+            [
+              18,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Razor-sharp",
+          "ilvl": 60,
+          "weight": 800,
+          "values": [
+            [
+              7,
+              11
+            ],
+            [
+              14,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Annealed",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ],
+            [
+              12,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gleaming",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              7
+            ],
+            [
+              9,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Honed",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Polished",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Burnished",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Glinting",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_firedamage",
+      "group": "FireDamage",
+      "type": "prefix",
+      "template": "Adds # to # Fire damage to Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Cremating",
+          "ilvl": 75,
+          "weight": 200,
+          "values": [
+            [
+              25,
+              29
+            ],
+            [
+              37,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Blasting",
+          "ilvl": 65,
+          "weight": 300,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              33,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Incinerating",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              13,
+              19
+            ],
+            [
+              27,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Scorching",
+          "ilvl": 54,
+          "weight": 500,
+          "values": [
+            [
+              11,
+              16
+            ],
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Flaming",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              12,
+              13
+            ],
+            [
+              18,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Burning",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              9,
+              11
+            ],
+            [
+              14,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Smoking",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              6,
+              8
+            ],
+            [
+              10,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Smouldering",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              3,
+              5
+            ],
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Heated",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_colddamage",
+      "group": "ColdDamage",
+      "type": "prefix",
+      "template": "Adds # to # Cold damage to Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Entombing",
+          "ilvl": 75,
+          "weight": 200,
+          "values": [
+            [
+              21,
+              24
+            ],
+            [
+              32,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Polar",
+          "ilvl": 65,
+          "weight": 300,
+          "values": [
+            [
+              16,
+              20
+            ],
+            [
+              25,
+              31
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Glaciated",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              14,
+              15
+            ],
+            [
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Frozen",
+          "ilvl": 54,
+          "weight": 500,
+          "values": [
+            [
+              11,
+              13
+            ],
+            [
+              18,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Freezing",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              9,
+              10
+            ],
+            [
+              15,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Frigid",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              7,
+              8
+            ],
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Icy",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              5,
+              6
+            ],
+            [
+              9,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Chilled",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Frosted",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_lightningdamage",
+      "group": "LightningDamage",
+      "type": "prefix",
+      "template": "Adds # to # Lightning damage to Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Electrocuting",
+          "ilvl": 75,
+          "weight": 200,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              60,
+              71
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Discharging",
+          "ilvl": 65,
+          "weight": 300,
+          "values": [
+            [
+              1,
+              3
+            ],
+            [
+              48,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Shocking",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              41,
+              47
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Arcing",
+          "ilvl": 54,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              33,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Sparking",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              28,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Crackling",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              23,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Snapping",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              16,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Buzzing",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Humming",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Melee Skills",
+      "tags": [
+        "attack",
+        "gem"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Dueling",
+          "ilvl": 41,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Combat",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_lifeleech",
+      "group": "LifeLeech",
+      "type": "suffix",
+      "template": "Leech #% of Physical Attack Damage as Life",
+      "tags": [
+        "life",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Vampire",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              9.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lamprey",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Remora",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Locust",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_manaleech",
+      "group": "ManaLeech",
+      "type": "suffix",
+      "template": "Leech #% of Physical Attack Damage as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Desperate",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Drought",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Arid",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Parched",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              5.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_lifegainedfromenemydeath",
+      "group": "LifeGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Life per enemy killed",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Legend",
+          "ilvl": 77,
+          "weight": 750,
+          "values": [
+            [
+              69,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Glory",
+          "ilvl": 66,
+          "weight": 750,
+          "values": [
+            [
+              54,
+              68
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Valour",
+          "ilvl": 55,
+          "weight": 750,
+          "values": [
+            [
+              41,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Vanquishing",
+          "ilvl": 44,
+          "weight": 750,
+          "values": [
+            [
+              29,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Conquest",
+          "ilvl": 33,
+          "weight": 750,
+          "values": [
+            [
+              19,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Triumph",
+          "ilvl": 22,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Victory",
+          "ilvl": 11,
+          "weight": 750,
+          "values": [
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_managainedfromenemydeath",
+      "group": "ManaGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Mana per enemy killed",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Assimilation",
+          "ilvl": 78,
+          "weight": 750,
+          "values": [
+            [
+              36,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Devouring",
+          "ilvl": 67,
+          "weight": 750,
+          "values": [
+            [
+              28,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Siphoning",
+          "ilvl": 56,
+          "weight": 750,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Consumption",
+          "ilvl": 45,
+          "weight": 750,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Enveloping",
+          "ilvl": 34,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Infusion",
+          "ilvl": 23,
+          "weight": 750,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Osmosis",
+          "ilvl": 12,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Absorption",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_lifegainpertarget",
+      "group": "LifeGainPerTarget",
+      "type": "suffix",
+      "template": "Gain # Life per Enemy Hit with Attacks",
+      "tags": [
+        "life",
+        "attack"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nourishment",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Regrowth",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Restoration",
+          "ilvl": 20,
+          "weight": 1000,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rejuvenation",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_increasedattackspeed",
+      "group": "IncreasedAttackSpeed",
+      "type": "suffix",
+      "template": "#% increased Attack Speed",
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Renown",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Mastery",
+          "ilvl": 37,
+          "weight": 500,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Ease",
+          "ilvl": 22,
+          "weight": 500,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Skill",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_increasedaccuracy",
+      "group": "IncreasedAccuracy",
+      "type": "prefix",
+      "template": "+# to Accuracy Rating",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amazon's",
+          "ilvl": 76,
+          "weight": 200,
+          "values": [
+            [
+              451,
+              550
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ranger's",
+          "ilvl": 67,
+          "weight": 400,
+          "values": [
+            [
+              347,
+              450
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Hunter's",
+          "ilvl": 58,
+          "weight": 800,
+          "values": [
+            [
+              237,
+              346
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Steady",
+          "ilvl": 48,
+          "weight": 800,
+          "values": [
+            [
+              168,
+              236
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Consistent",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              124,
+              167
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Deliberate",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              85,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Focused",
+          "ilvl": 18,
+          "weight": 800,
+          "values": [
+            [
+              61,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Reliable",
+          "ilvl": 11,
+          "weight": 800,
+          "values": [
+            [
+              33,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Precise",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance",
+      "tags": [
+        "critical"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ruin",
+          "ilvl": 58,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Calamity",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Disaster",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Havoc",
+          "ilvl": 20,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Menace",
+          "ilvl": 5,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_itemfoundrarityincrease",
+      "group": "ItemFoundRarityIncrease",
+      "type": "suffix",
+      "template": "#% increased Rarity of Items found",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Archaeology",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Raiding",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Plunder",
+          "ilvl": 3,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_armourappliestoelementaldamage",
+      "group": "ArmourAppliesToElementalDamage",
+      "type": "suffix",
+      "template": "+#% of Armour also applies to Elemental Damage",
+      "tags": [
+        "defence",
+        "armour",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Furring",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              38,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Padding",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              32,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Lining",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              31
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Sheathing",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Covering",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_baselocaldefences_2",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vaporous",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              147,
+              176
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Phased",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              117,
+              146
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Blurred",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              88,
+              116
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fleet",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              67,
+              87
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Acrobat's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              47,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Dancer's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              19,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Agile",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_defencespercent_2",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Mirage's",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Nightmare's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Phantasm's",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Wraith's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Spectre's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Ghost's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Shade's",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_baselocaldefencesandlife_2",
+      "group": "BaseLocalDefencesAndLife",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating, +# to maximum Life",
+      "tags": [
+        "defence",
+        "life",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Stag's",
+          "ilvl": 78,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              42,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ibex's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              33,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Ram's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              26,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Mouflon's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Fawn's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              11,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Flea's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_evasionappliestodeflection",
+      "group": "EvasionAppliesToDeflection",
+      "type": "suffix",
+      "template": "Gain Deflection Rating equal to #% of Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Flexure",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Diversion",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Curvation",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Bending",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Deflecting",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_intelligence",
+      "group": "Intelligence",
+      "type": "suffix",
+      "template": "+# to Intelligence",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Virtuoso",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Savant",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sage",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Philosopher",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Augur",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Prodigy",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Student",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Pupil",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_baselocaldefences_3",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to maximum Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Blazing",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              48,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Pulsing",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              42,
+              47
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Radiating",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Glowing",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Glittering",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Glimmering",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Shining",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_defencespercent_3",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Unassailable",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Indomitable",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Dauntless",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fearless",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Resolute",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Strong-Willed",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Protective",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_prefix_baselocaldefencesandlife_3",
+      "group": "BaseLocalDefencesAndLife",
+      "type": "prefix",
+      "template": "#% increased Energy Shield, +# to maximum Life",
+      "tags": [
+        "defence",
+        "life",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Pope's",
+          "ilvl": 78,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              42,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Exarch's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              33,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Bishop's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              26,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Abbot's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Prior's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              11,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Monk's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_energyshieldregeneration",
+      "group": "EnergyShieldRegeneration",
+      "type": "suffix",
+      "template": "#% increased Energy Shield Recharge Rate",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Buffering",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "gloves_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_manacostefficiency",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Mana Cost Efficiency",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_ailmenteffect",
+      "group": "AilmentEffect",
+      "type": "suffix",
+      "template": "#% increased Magnitude of Ailments you inflict",
+      "tags": [
+        "attack",
+        "ailment",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_immobilise",
+      "group": "Immobilise",
+      "type": "suffix",
+      "template": "#% increased Immobilisation Buildup",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_curseareaofeffect",
+      "group": "CurseAreaOfEffect",
+      "type": "suffix",
+      "template": "#% increased Area of Effect of Curses",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_castspeedonfulllife",
+      "group": "CastSpeedOnFullLife",
+      "type": "suffix",
+      "template": "#% increased Cast Speed when on Full Life",
+      "tags": [
+        "caster",
+        "speed",
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_arcanesurgeoncrit",
+      "group": "ArcaneSurgeOnCrit",
+      "type": "suffix",
+      "template": "#% chance to Gain Arcane Surge when you deal a Critical Hit",
+      "tags": [
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gloves_suffix_increasedspeed",
+      "group": "IncreasedSpeed",
+      "type": "suffix",
+      "template": "#% increased Skill Speed if you've consumed a Frenzy Charge Recently",
+      "tags": [
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Gloves"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3678 @@
+{
+  "subClass": "Targe",
+  "category": "offhand",
+  "bases": [
+    {
+      "id": "hardwood_targe",
+      "name": "Hardwood Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "10",
+        "Evasion Rating": "7",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Hardwood_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "pelage_targe",
+      "name": "Pelage Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 8,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "21",
+        "Evasion Rating": "17",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Pelage_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "studded_targe",
+      "name": "Studded Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "34",
+        "Evasion Rating": "29",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Studded_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "crescent_targe",
+      "name": "Crescent Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "50",
+        "Evasion Rating": "44",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Crescent_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "chiseled_targe",
+      "name": "Chiseled Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "61",
+        "Evasion Rating": "54",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Chiseled_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "feathered_targe",
+      "name": "Feathered Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 37,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "67",
+        "Evasion Rating": "60",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Feathered_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "stratified_targe",
+      "name": "Stratified Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "80",
+        "Evasion Rating": "72",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Stratified_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "carved_targe",
+      "name": "Carved Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "89",
+        "Evasion Rating": "81",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Carved_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "mosaic_targe",
+      "name": "Mosaic Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "94",
+        "Evasion Rating": "85",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Mosaic_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "aureate_targe",
+      "name": "Aureate Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 57,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "99",
+        "Evasion Rating": "90",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Aureate_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "grand_targe",
+      "name": "Grand Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "105",
+        "Evasion Rating": "96",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Grand_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ironwood_targe",
+      "name": "Ironwood Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "80",
+        "Evasion Rating": "72",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Ironwood_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "fur_lined_targe",
+      "name": "Fur-lined Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "85",
+        "Evasion Rating": "76",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Fur-lined_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "mercenary_targe",
+      "name": "Mercenary Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "89",
+        "Evasion Rating": "81",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Mercenary_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "polished_targe",
+      "name": "Polished Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "94",
+        "Evasion Rating": "85",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Polished_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "stone_targe",
+      "name": "Stone Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "102",
+        "Evasion Rating": "93",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Stone_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "avian_targe",
+      "name": "Avian Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 62,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "107",
+        "Evasion Rating": "97",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Avian_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "mammoth_targe",
+      "name": "Mammoth Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "112",
+        "Evasion Rating": "102",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Mammoth_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "baroque_targe",
+      "name": "Baroque Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "123",
+        "Evasion Rating": "112",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Baroque_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "soaring_targe",
+      "name": "Soaring Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "134",
+        "Evasion Rating": "122",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Soaring_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "golden_targe",
+      "name": "Golden Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "145",
+        "Evasion Rating": "132",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Golden_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "venerable_defender",
+      "name": "Venerable Defender",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 62,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "28%",
+        "Armour": "107",
+        "Evasion Rating": "97",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Venerable_Defender",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_hardwood_targe",
+      "name": "Runeforged Hardwood Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "10",
+        "Evasion Rating": "7",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "12"
+      },
+      "poe2dbSlug": "Runeforged_Hardwood_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_pelage_targe",
+      "name": "Runeforged Pelage Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 8,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "21",
+        "Evasion Rating": "17",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Pelage_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_studded_targe",
+      "name": "Runeforged Studded Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "34",
+        "Evasion Rating": "29",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "22"
+      },
+      "poe2dbSlug": "Runeforged_Studded_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_crescent_targe",
+      "name": "Runeforged Crescent Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "50",
+        "Evasion Rating": "44",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "30"
+      },
+      "poe2dbSlug": "Runeforged_Crescent_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_chiseled_targe",
+      "name": "Runeforged Chiseled Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "61",
+        "Evasion Rating": "54",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "33"
+      },
+      "poe2dbSlug": "Runeforged_Chiseled_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_feathered_targe",
+      "name": "Runeforged Feathered Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 37,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "67",
+        "Evasion Rating": "60",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runeforged_Feathered_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_stratified_targe",
+      "name": "Runeforged Stratified Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 46,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "82",
+        "Evasion Rating": "74",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "38"
+      },
+      "poe2dbSlug": "Runeforged_Stratified_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_carved_targe",
+      "name": "Runeforged Carved Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "89",
+        "Evasion Rating": "81",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "40"
+      },
+      "poe2dbSlug": "Runeforged_Carved_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_mosaic_targe",
+      "name": "Runeforged Mosaic Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "94",
+        "Evasion Rating": "85",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Mosaic_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_aureate_targe",
+      "name": "Runeforged Aureate Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 57,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "89",
+        "Evasion Rating": "81",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Aureate_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_grand_targe",
+      "name": "Runeforged Grand Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "84",
+        "Evasion Rating": "77",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "83"
+      },
+      "poe2dbSlug": "Runeforged_Grand_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "dnt_unused_venerable_defender",
+      "name": "[DNT-UNUSED] Venerable Defender",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 62,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "107",
+        "Evasion Rating": "97",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "51"
+      },
+      "poe2dbSlug": "DNT-UNUSED_Venerable_Defender",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_polished_targe",
+      "name": "Runeforged Polished Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "79",
+        "Evasion Rating": "72",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runeforged_Polished_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_stone_targe",
+      "name": "Runeforged Stone Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "94",
+        "Evasion Rating": "85",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "41"
+      },
+      "poe2dbSlug": "Runeforged_Stone_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_avian_targe",
+      "name": "Runeforged Avian Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 62,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "86",
+        "Evasion Rating": "78",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "59"
+      },
+      "poe2dbSlug": "Runeforged_Avian_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_mammoth_targe",
+      "name": "Runeforged Mammoth Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "106",
+        "Evasion Rating": "97",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "44"
+      },
+      "poe2dbSlug": "Runeforged_Mammoth_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_baroque_targe",
+      "name": "Runeforged Baroque Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "86",
+        "Evasion Rating": "78",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "106"
+      },
+      "poe2dbSlug": "Runeforged_Baroque_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_soaring_targe",
+      "name": "Runeforged Soaring Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "113",
+        "Evasion Rating": "103",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runeforged_Soaring_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_golden_targe",
+      "name": "Runeforged Golden Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "57",
+        "Evasion Rating": "52",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "185"
+      },
+      "poe2dbSlug": "Runeforged_Golden_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_hardwood_targe",
+      "name": "Runemastered Hardwood Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "55",
+        "Evasion Rating": "49",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "23"
+      },
+      "poe2dbSlug": "Runemastered_Hardwood_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_crescent_targe",
+      "name": "Runemastered Crescent Targe",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "52",
+        "Evasion Rating": "46",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runemastered_Crescent_Targe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_venerable_defender",
+      "name": "Runemastered Venerable Defender",
+      "category": "offhand",
+      "subClass": "Targe",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "203",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runemastered_Venerable_Defender",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "targes_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_prefix_increasedlife",
+      "group": "IncreasedLife",
+      "type": "prefix",
+      "template": "+# to maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vigorous",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              180,
+              199
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Fecund",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              160,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Athlete's",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              140,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Virile",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Rotund",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Robust",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              80,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Stout",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Stalwart",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Sanguine",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Healthy",
+          "ilvl": 6,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 11,
+          "name": "Hale",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_prefix_baselocaldefences",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to Armour, +# to Evasion Rating",
+      "tags": [
+        "defence",
+        "armour",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Adaptable",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              128,
+              149
+            ],
+            [
+              120,
+              141
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Resilient",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              103,
+              127
+            ],
+            [
+              95,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Sturdy",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              86,
+              102
+            ],
+            [
+              79,
+              94
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Durable",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              72,
+              85
+            ],
+            [
+              65,
+              78
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Flexible",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              47,
+              71
+            ],
+            [
+              42,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Pliant",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              46
+            ],
+            [
+              11,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Supple",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              16
+            ],
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_prefix_defencespercent",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Armour and Evasion",
+      "tags": [
+        "defence",
+        "armour",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Victor's",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              101,
+              110
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Legend's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Hero's",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Duelist's",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gladiator's",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Fencer's",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Brawler's",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Scrapper's",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_prefix_defencespercentandstunthreshold",
+      "group": "DefencesPercentAndStunThreshold",
+      "type": "prefix",
+      "template": "#% increased Armour and Evasion, +# to Stun Threshold",
+      "tags": [
+        "armour",
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Warlord's",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              95,
+              136
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "General's",
+          "ilvl": 63,
+          "weight": 1,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              64,
+              94
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Marshal's",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              41,
+              63
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Magnate's",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              25,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Commander's",
+          "ilvl": 19,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              14,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Captain's",
+          "ilvl": 10,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_stunthreshold",
+      "group": "StunThreshold",
+      "type": "suffix",
+      "template": "+# to Stun Threshold",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Obsidian Skin",
+          "ilvl": 72,
+          "weight": 1,
+          "values": [
+            [
+              254,
+              304
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Corundum Skin",
+          "ilvl": 63,
+          "weight": 1,
+          "values": [
+            [
+              207,
+              253
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Adamantite Skin",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              164,
+              206
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Platinum Skin",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              125,
+              163
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Granite Skin",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              98,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Steel Skin",
+          "ilvl": 29,
+          "weight": 1,
+          "values": [
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Iron Skin",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              50,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Stone Skin",
+          "ilvl": 15,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of Reinforced Skin",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "of Thick Skin",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_prefix_thorns",
+      "group": "Thorns",
+      "type": "prefix",
+      "template": "# to # Physical Thorns damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Jagged",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              101,
+              151
+            ],
+            [
+              152,
+              220
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Edged",
+          "ilvl": 63,
+          "weight": 1,
+          "values": [
+            [
+              64,
+              97
+            ],
+            [
+              98,
+              145
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Spiked",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              60
+            ],
+            [
+              61,
+              92
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Pointed",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              24,
+              35
+            ],
+            [
+              36,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Barbed",
+          "ilvl": 19,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              16
+            ],
+            [
+              17,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Spiny",
+          "ilvl": 10,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Thorny",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_prefix_increasedshieldblockpercentage",
+      "group": "IncreasedShieldBlockPercentage",
+      "type": "prefix",
+      "template": "#% increased Block chance",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Adamant",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Unrelenting",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Steadfast",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_reducedextradamagefromcrits",
+      "group": "ReducedExtraDamageFromCrits",
+      "type": "suffix",
+      "template": "Hits against you have #% reduced Critical Damage Bonus",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Bastion",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              48,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Obstruction",
+          "ilvl": 69,
+          "weight": 1,
+          "values": [
+            [
+              42,
+              47
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Interference",
+          "ilvl": 58,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Deadening",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Dulling",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_maximumfireresist",
+      "group": "MaximumFireResist",
+      "type": "suffix",
+      "template": "+#% to Maximum Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Solar Storm",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Molten Core",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Bushfire",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_maximumcoldresist",
+      "group": "MaximumColdResist",
+      "type": "suffix",
+      "template": "+#% to Maximum Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Mammoth",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Tundra",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Furs",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_maximumlightningresistance",
+      "group": "MaximumLightningResistance",
+      "type": "suffix",
+      "template": "+#% to Maximum Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Lightning Rod",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Shockproofing",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Impedance",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_maximumchaosresistance",
+      "group": "MaximumChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Maximum Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Harmony",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Concord",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Regularity",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_maximumresistances",
+      "group": "MaximumResistances",
+      "type": "suffix",
+      "template": "+#% to all Maximum Elemental Resistances",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Everlasting",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Deathless",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_armourappliestoelementaldamage",
+      "group": "ArmourAppliesToElementalDamage",
+      "type": "suffix",
+      "template": "+#% of Armour also applies to Elemental Damage",
+      "tags": [
+        "defence",
+        "armour",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Thermokryptance",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              44,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Furring",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              38,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Padding",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              32,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Lining",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              31
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Sheathing",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Covering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_evasionappliestodeflection",
+      "group": "EvasionAppliesToDeflection",
+      "type": "suffix",
+      "template": "Gain Deflection Rating equal to #% of Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Warping",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              24,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Flexure",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Diversion",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              18,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Curvation",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Bending",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Deflecting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "targes_suffix_maximumresistances",
+      "group": "MaximumResistances",
+      "type": "suffix",
+      "template": "+#% to all maximum Resistances",
+      "tags": [
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_heavystundecayrate",
+      "group": "HeavyStunDecayRate",
+      "type": "suffix",
+      "template": "Your Heavy Stun buildup empties #% faster",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_shieldskillsstunningalsofullybreaksarmour",
+      "group": "ShieldSkillsStunningAlsoFullyBreaksArmour",
+      "type": "suffix",
+      "template": "Shield Skills fully Break Armour when they Heavy Stun targets",
+      "tags": [
+        "armour",
+        "defence",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_reducedcurseeffect",
+      "group": "ReducedCurseEffect",
+      "type": "suffix",
+      "template": "#% reduced effect of Curses on you",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_damagetakengainedaslife",
+      "group": "DamageTakenGainedAsLife",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Life",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_gainmanaonblock",
+      "group": "GainManaOnBlock",
+      "type": "suffix",
+      "template": "# Mana gained when you Block",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_armourappliestochaosdamage",
+      "group": "ArmourAppliesToChaosDamage",
+      "type": "suffix",
+      "template": "+#% of Armour also applies to Chaos Damage",
+      "tags": [
+        "armour",
+        "defence",
+        "chaos",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              23,
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_percentdamagegoestomana",
+      "group": "PercentDamageGoesToMana",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_physicaldamagetakenaslightningwhileactiveblocking",
+      "group": "PhysicalDamageTakenAsLightningWhileActiveBlocking",
+      "type": "suffix",
+      "template": "#% of Physical damage taken as Lightning damage while Blocking, You take +#% of damage from Blocked Hits while Blocking",
+      "tags": [
+        "physical",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              40
+            ],
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_parrieddebuff",
+      "group": "ParriedDebuff",
+      "type": "suffix",
+      "template": "#% increased Parried Debuff Duration",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_parrieddebuff_2",
+      "group": "ParriedDebuff",
+      "type": "suffix",
+      "template": "#% increased Parried Debuff Magnitude",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_maximumblockchance",
+      "group": "MaximumBlockChance",
+      "type": "suffix",
+      "template": "+#% to maximum Block chance",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_chancetotakecriticalstrike",
+      "group": "ChanceToTakeCriticalStrike",
+      "type": "suffix",
+      "template": "Hits have #% reduced Critical Hit Chance against you",
+      "tags": [
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targes_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Targe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

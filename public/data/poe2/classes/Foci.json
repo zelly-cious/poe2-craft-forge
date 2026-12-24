@@ -1,0 +1,2865 @@
+{
+  "subClass": "Focus",
+  "category": "offhand",
+  "bases": [
+    {
+      "id": "twig_focus",
+      "name": "Twig Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "12"
+      },
+      "poe2dbSlug": "Twig_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "woven_focus",
+      "name": "Woven Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 6,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "15"
+      },
+      "poe2dbSlug": "Woven_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "antler_focus",
+      "name": "Antler Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "18"
+      },
+      "poe2dbSlug": "Antler_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "engraved_focus",
+      "name": "Engraved Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "22"
+      },
+      "poe2dbSlug": "Engraved_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "tonal_focus",
+      "name": "Tonal Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 22,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "26"
+      },
+      "poe2dbSlug": "Tonal_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "crystal_focus",
+      "name": "Crystal Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "29"
+      },
+      "poe2dbSlug": "Crystal_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "voodoo_focus",
+      "name": "Voodoo Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "34"
+      },
+      "poe2dbSlug": "Voodoo_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "plumed_focus",
+      "name": "Plumed Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 36,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "36"
+      },
+      "poe2dbSlug": "Plumed_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runed_focus",
+      "name": "Runed Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "42"
+      },
+      "poe2dbSlug": "Runed_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "whorl_focus",
+      "name": "Whorl Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "47"
+      },
+      "poe2dbSlug": "Whorl_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "attuned_focus",
+      "name": "Attuned Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "49"
+      },
+      "poe2dbSlug": "Attuned_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "radiant_focus",
+      "name": "Radiant Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 57,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "51"
+      },
+      "poe2dbSlug": "Radiant_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "oracular_focus",
+      "name": "Oracular Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "54"
+      },
+      "poe2dbSlug": "Oracular_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "wreath_focus",
+      "name": "Wreath Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "42"
+      },
+      "poe2dbSlug": "Wreath_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "staghorn_focus",
+      "name": "Staghorn Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "45"
+      },
+      "poe2dbSlug": "Staghorn_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "jingling_focus",
+      "name": "Jingling Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "47"
+      },
+      "poe2dbSlug": "Jingling_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "arrayed_focus",
+      "name": "Arrayed Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "49"
+      },
+      "poe2dbSlug": "Arrayed_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cultist_focus",
+      "name": "Cultist Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "52"
+      },
+      "poe2dbSlug": "Cultist_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "hallowed_focus",
+      "name": "Hallowed Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "57"
+      },
+      "poe2dbSlug": "Hallowed_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "druidic_focus",
+      "name": "Druidic Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "62"
+      },
+      "poe2dbSlug": "Druidic_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "leyline_focus",
+      "name": "Leyline Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "71"
+      },
+      "poe2dbSlug": "Leyline_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "sacred_focus",
+      "name": "Sacred Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "81"
+      },
+      "poe2dbSlug": "Sacred_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "tasalian_focus",
+      "name": "Tasalian Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "91"
+      },
+      "poe2dbSlug": "Tasalian_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_twig_focus",
+      "name": "Runeforged Twig Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "12",
+        "Runic Ward": "12"
+      },
+      "poe2dbSlug": "Runeforged_Twig_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_woven_focus",
+      "name": "Runeforged Woven Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 6,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "15",
+        "Runic Ward": "15"
+      },
+      "poe2dbSlug": "Runeforged_Woven_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_antler_focus",
+      "name": "Runeforged Antler Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "18",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Antler_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_engraved_focus",
+      "name": "Runeforged Engraved Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "22",
+        "Runic Ward": "22"
+      },
+      "poe2dbSlug": "Runeforged_Engraved_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_tonal_focus",
+      "name": "Runeforged Tonal Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 22,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "26",
+        "Runic Ward": "24"
+      },
+      "poe2dbSlug": "Runeforged_Tonal_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_crystal_focus",
+      "name": "Runeforged Crystal Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "29",
+        "Runic Ward": "25"
+      },
+      "poe2dbSlug": "Runeforged_Crystal_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_voodoo_focus",
+      "name": "Runeforged Voodoo Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "34",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_Voodoo_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_plumed_focus",
+      "name": "Runeforged Plumed Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 36,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "36",
+        "Runic Ward": "30"
+      },
+      "poe2dbSlug": "Runeforged_Plumed_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_runed_focus",
+      "name": "Runeforged Runed Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "42",
+        "Runic Ward": "32"
+      },
+      "poe2dbSlug": "Runeforged_Runed_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_whorl_focus",
+      "name": "Runeforged Whorl Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "47",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runeforged_Whorl_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_elegant_focus",
+      "name": "Runeforged Elegant Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "49",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Elegant_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_attuned_focus",
+      "name": "Runeforged Attuned Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 57,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "46",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Attuned_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_magus_focus",
+      "name": "Runeforged Magus Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "43",
+        "Runic Ward": "83"
+      },
+      "poe2dbSlug": "Runeforged_Magus_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_arrayed_focus",
+      "name": "Runeforged Arrayed Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "43",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runeforged_Arrayed_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_cultist_focus",
+      "name": "Runeforged Cultist Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "50",
+        "Runic Ward": "32"
+      },
+      "poe2dbSlug": "Runeforged_Cultist_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_hallowed_focus",
+      "name": "Runeforged Hallowed Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "43",
+        "Runic Ward": "58"
+      },
+      "poe2dbSlug": "Runeforged_Hallowed_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_druidic_focus",
+      "name": "Runeforged Druidic Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "55",
+        "Runic Ward": "62"
+      },
+      "poe2dbSlug": "Runeforged_Druidic_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_leyline_focus",
+      "name": "Runeforged Leyline Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "47",
+        "Runic Ward": "114"
+      },
+      "poe2dbSlug": "Runeforged_Leyline_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_sacred_focus",
+      "name": "Runeforged Sacred Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "68",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runeforged_Sacred_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_tasalian_focus",
+      "name": "Runeforged Tasalian Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "36",
+        "Runic Ward": "181"
+      },
+      "poe2dbSlug": "Runeforged_Tasalian_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_twig_focus",
+      "name": "Runemastered Twig Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "38",
+        "Runic Ward": "23"
+      },
+      "poe2dbSlug": "Runemastered_Twig_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_woven_focus",
+      "name": "Runemastered Woven Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "23",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runemastered_Woven_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_antler_focus",
+      "name": "Runemastered Antler Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "23",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runemastered_Antler_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_engraved_focus",
+      "name": "Runemastered Engraved Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "38",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runemastered_Engraved_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_tonal_focus",
+      "name": "Runemastered Tonal Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "19",
+        "Runic Ward": "57"
+      },
+      "poe2dbSlug": "Runemastered_Tonal_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_crystal_focus",
+      "name": "Runemastered Crystal Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "23",
+        "Runic Ward": "47"
+      },
+      "poe2dbSlug": "Runemastered_Crystal_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_voodoo_focus",
+      "name": "Runemastered Voodoo Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "40",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runemastered_Voodoo_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_plumed_focus",
+      "name": "Runemastered Plumed Focus",
+      "category": "offhand",
+      "subClass": "Focus",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "23",
+        "Runic Ward": "106"
+      },
+      "poe2dbSlug": "Runemastered_Plumed_Focus",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus08.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "foci_suffix_intelligence",
+      "group": "Intelligence",
+      "type": "suffix",
+      "template": "+# to Intelligence",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Virtuoso",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Savant",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sage",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Philosopher",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Augur",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Prodigy",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Student",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Pupil",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 250,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 250,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 250,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 250,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_increasedmana",
+      "group": "IncreasedMana",
+      "type": "prefix",
+      "template": "+# to maximum Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Blue",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              150,
+              164
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Mazarine",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              125,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Chalybeous",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              105,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Gentian",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              90,
+              104
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Opalescent",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Aqua",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Cerulean",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              55,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Teal",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Azure",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Cobalt",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 11,
+          "name": "Beryl",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_baselocaldefences",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to maximum Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Incandescent",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              81,
+              90
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Scintillating",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              74,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Dazzling",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              61,
+              73
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Blazing",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              48,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Pulsing",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              42,
+              47
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Radiating",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Glowing",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Glittering",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Glimmering",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Shining",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_defencespercent",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Unassailable",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Indomitable",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Dauntless",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fearless",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Resolute",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Strong-Willed",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Protective",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_baselocaldefencesandmana",
+      "group": "BaseLocalDefencesAndMana",
+      "type": "prefix",
+      "template": "#% increased Energy Shield, +# to maximum Mana",
+      "tags": [
+        "defence",
+        "life",
+        "mana",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Angel's",
+          "ilvl": 78,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              33,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Heavenly",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              27,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Celestial",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Sacred",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Serene",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              9,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Imbued",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              6,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 800,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 800,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 800,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 800,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 800,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_weaponcasterdamageprefix",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "#% more Spell Damage",
+      "tags": [
+        "caster"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Occultist's",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Professor's",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              18,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Scholar's",
+          "ilvl": 25,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Adept's",
+          "ilvl": 12,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Apprentice's",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Spell Skills",
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Mage's",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_manaregeneration",
+      "group": "ManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nirvana",
+          "ilvl": 79,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              69
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Euphoria",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Bliss",
+          "ilvl": 42,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Elation",
+          "ilvl": 29,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Joy",
+          "ilvl": 18,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Excitement",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_increasedcastspeed",
+      "group": "IncreasedCastSpeed",
+      "type": "suffix",
+      "template": "#% increased Cast Speed",
+      "tags": [
+        "caster",
+        "speed"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Prestidigitation",
+          "ilvl": 70,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Legerdemain",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Sortilege",
+          "ilvl": 45,
+          "weight": 1000,
+          "values": [
+            [
+              19,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Expertise",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Nimbleness",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Talent",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_spellcriticalstrikechanceincrease",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance for Spells",
+      "tags": [
+        "caster",
+        "critical"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ruin",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              54,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Calamity",
+          "ilvl": 41,
+          "weight": 500,
+          "values": [
+            [
+              47,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Disaster",
+          "ilvl": 28,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Havoc",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              34,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Menace",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              33
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "#% increased Critical Spell Damage Bonus",
+      "tags": [
+        "caster",
+        "critical"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ferocity",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Fury",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Rage",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Anger",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Ire",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_energyshieldregeneration",
+      "group": "EnergyShieldRegeneration",
+      "type": "suffix",
+      "template": "#% increased Energy Shield Recharge Rate",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Suffusion",
+          "ilvl": 81,
+          "weight": 1000,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ardour",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Buffering",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "foci_prefix_curseeffectiveness",
+      "group": "CurseEffectiveness",
+      "type": "prefix",
+      "template": "#% increased Curse Magnitudes",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_offeringeffect",
+      "group": "OfferingEffect",
+      "type": "prefix",
+      "template": "Offering Skills have #% increased Buff effect",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Minion Skills",
+      "tags": [
+        "minion",
+        "gem",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_weaponcasterdamageprefix",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "Invocated Spells deal #% more Damage",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_spellareaofeffect",
+      "group": "SpellAreaOfEffect",
+      "type": "prefix",
+      "template": "Spell Skills have #% increased Area of Effect",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_cursedelay",
+      "group": "CurseDelay",
+      "type": "suffix",
+      "template": "#% faster Curse Activation",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_manacostefficiency",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Mana Cost Efficiency",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_chancetogainanadditionalinfusion",
+      "group": "ChanceToGainAnAdditionalInfusion",
+      "type": "suffix",
+      "template": "#% chance when collecting an Elemental Infusion to gain an, additional Elemental Infusion of the same type",
+      "tags": [
+        "elemental",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_spellsfire2additionalprojectilechance",
+      "group": "SpellsFire2AdditionalProjectileChance",
+      "type": "suffix",
+      "template": "#% chance for Spell Skills to fire 2 additional Projectiles",
+      "tags": [
+        "caster",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_skilllifecost",
+      "group": "SkillLifeCost",
+      "type": "suffix",
+      "template": "#% of Spell Mana Cost Converted to Life Cost",
+      "tags": [
+        "life",
+        "caster",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_weaponcasterdamageprefix_2",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "#% more Spell Damage while wielding a Melee Weapon",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foci_prefix_additionalspelltotem",
+      "group": "AdditionalSpellTotem",
+      "type": "prefix",
+      "template": "+# to maximum number of Summoned Totems which cast Spells",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Focus"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

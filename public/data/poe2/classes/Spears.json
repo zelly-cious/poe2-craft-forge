@@ -1,0 +1,3926 @@
+{
+  "subClass": "Spear",
+  "category": "weapon",
+  "bases": [
+    {
+      "id": "hardwood_spear",
+      "name": "Hardwood Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "5–9",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Hardwood_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ironhead_spear",
+      "name": "Ironhead Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "9–12",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Ironhead_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "hunting_spear",
+      "name": "Hunting Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "10–17",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Hunting_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "winged_spear",
+      "name": "Winged Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "12–23",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Winged_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "war_spear",
+      "name": "War Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 21,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "16–27",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "War_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "forked_spear",
+      "name": "Forked Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "12–35",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Forked_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "barbed_spear",
+      "name": "Barbed Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "20–38",
+        "Critical Hit Chance": "6%",
+        "Attacks per Second": "1.5",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Barbed_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "broad_spear",
+      "name": "Broad Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "32–48",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.4",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Broad_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "crossblade_spear",
+      "name": "Crossblade Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "26–53",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Crossblade_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "seaglass_spear",
+      "name": "Seaglass Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "26–49",
+        "Critical Hit Chance": "7.5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Seaglass_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bladed_spear",
+      "name": "Bladed Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "33–62",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.5",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Bladed_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "striking_spear",
+      "name": "Striking Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 58,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "13.5–53",
+        "Lightning Damage": "13.5–53",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Striking_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "helix_spear",
+      "name": "Helix Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "38–71",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.45",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Helix_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "steelhead_spear",
+      "name": "Steelhead Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "33–44",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Steelhead_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "coursing_spear",
+      "name": "Coursing Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "31–52",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Coursing_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "swift_spear",
+      "name": "Swift Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "33–55",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Swift_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "branched_spear",
+      "name": "Branched Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "23–69",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Branched_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "jagged_spear",
+      "name": "Jagged Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "33–61",
+        "Critical Hit Chance": "6%",
+        "Attacks per Second": "1.5",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Jagged_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "massive_spear",
+      "name": "Massive Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 62,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "46–69",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.4",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Massive_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_hardwood_spear",
+      "name": "Runeforged Hardwood Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "24–45",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Runeforged_Hardwood_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_ironhead_spear",
+      "name": "Runeforged Ironhead Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "40–54",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Runeforged_Ironhead_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_ironhead_spear",
+      "name": "Runemastered Ironhead Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "94–127",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Runemastered_Ironhead_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_hunting_spear",
+      "name": "Runeforged Hunting Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "65–108",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Runeforged_Hunting_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_winged_spear",
+      "name": "Runeforged Winged Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Lightning Damage": "0–133",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Runeforged_Winged_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_war_spear",
+      "name": "Runeforged War Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "61–101",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Runeforged_War_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_forked_spear",
+      "name": "Runeforged Forked Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "8–57",
+        "Critical Hit Chance": "7%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Runeforged_Forked_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_barbed_spear",
+      "name": "Runeforged Barbed Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "26.52–49.3",
+        "Fire Damage": "51.48–95.7",
+        "Critical Hit Chance": "6%",
+        "Attacks per Second": "1.5",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Runeforged_Barbed_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "orichalcum_spear",
+      "name": "Orichalcum Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 67,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "46–62",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Orichalcum_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "soaring_spear",
+      "name": "Soaring Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "37–69",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Soaring_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "pronged_spear",
+      "name": "Pronged Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 72,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "24–71",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Pronged_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "stalking_spear",
+      "name": "Stalking Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 77,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "47–79",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Stalking_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "flying_spear",
+      "name": "Flying Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 78,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "47–79",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Flying_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "grand_spear",
+      "name": "Grand Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 79,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "56–84",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.4",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Grand_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "spiked_spear",
+      "name": "Spiked Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 77,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "41–77",
+        "Critical Hit Chance": "6%",
+        "Attacks per Second": "1.5",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Spiked_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "guardian_spear",
+      "name": "Guardian Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "38–79",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Guardian_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear09.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "akoyan_spear",
+      "name": "Akoyan Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 78,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "37–69",
+        "Critical Hit Chance": "7.5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Akoyan_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "temple_spear",
+      "name": "Temple Spear",
+      "category": "weapon",
+      "subClass": "Spear",
+      "reqLevel": 76,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spear Throw",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "17–67.5",
+        "Lightning Damage": "17–67.5",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Temple_Spear",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/1HSpear12.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "spears_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 250,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 250,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 250,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 250,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 250,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 250,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 250,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 250,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 750,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 750,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 750,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 750,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 750,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 750,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 750,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_physicaldamage",
+      "group": "PhysicalDamage",
+      "type": "prefix",
+      "template": "Adds # to # Physical Damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flaring",
+          "ilvl": 75,
+          "weight": 100,
+          "values": [
+            [
+              26,
+              39
+            ],
+            [
+              44,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tempered",
+          "ilvl": 65,
+          "weight": 200,
+          "values": [
+            [
+              21,
+              31
+            ],
+            [
+              36,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Razor-sharp",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              16,
+              24
+            ],
+            [
+              28,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Annealed",
+          "ilvl": 54,
+          "weight": 600,
+          "values": [
+            [
+              13,
+              20
+            ],
+            [
+              23,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gleaming",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              15
+            ],
+            [
+              18,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Honed",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              12
+            ],
+            [
+              14,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Polished",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              9
+            ],
+            [
+              11,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Burnished",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              4,
+              6
+            ],
+            [
+              7,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Glinting",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_firedamage",
+      "group": "FireDamage",
+      "type": "prefix",
+      "template": "Adds # to # Fire Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Carbonising",
+          "ilvl": 81,
+          "weight": 90,
+          "values": [
+            [
+              88,
+              101
+            ],
+            [
+              133,
+              154
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Cremating",
+          "ilvl": 75,
+          "weight": 225,
+          "values": [
+            [
+              62,
+              85
+            ],
+            [
+              101,
+              129
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Blasting",
+          "ilvl": 65,
+          "weight": 360,
+          "values": [
+            [
+              47,
+              59
+            ],
+            [
+              74,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Incinerating",
+          "ilvl": 60,
+          "weight": 540,
+          "values": [
+            [
+              35,
+              44
+            ],
+            [
+              56,
+              71
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Scorching",
+          "ilvl": 54,
+          "weight": 900,
+          "values": [
+            [
+              25,
+              33
+            ],
+            [
+              38,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Flaming",
+          "ilvl": 46,
+          "weight": 900,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              32,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Burning",
+          "ilvl": 33,
+          "weight": 900,
+          "values": [
+            [
+              13,
+              19
+            ],
+            [
+              21,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Smoking",
+          "ilvl": 16,
+          "weight": 900,
+          "values": [
+            [
+              7,
+              11
+            ],
+            [
+              13,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Smouldering",
+          "ilvl": 8,
+          "weight": 900,
+          "values": [
+            [
+              4,
+              6
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Heated",
+          "ilvl": 1,
+          "weight": 900,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_colddamage",
+      "group": "ColdDamage",
+      "type": "prefix",
+      "template": "Adds # to # Cold Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Crystalising",
+          "ilvl": 81,
+          "weight": 80,
+          "values": [
+            [
+              72,
+              81
+            ],
+            [
+              110,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Entombing",
+          "ilvl": 75,
+          "weight": 200,
+          "values": [
+            [
+              55,
+              69
+            ],
+            [
+              83,
+              106
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Polar",
+          "ilvl": 65,
+          "weight": 320,
+          "values": [
+            [
+              40,
+              53
+            ],
+            [
+              62,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Glaciated",
+          "ilvl": 60,
+          "weight": 480,
+          "values": [
+            [
+              31,
+              38
+            ],
+            [
+              47,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Frozen",
+          "ilvl": 54,
+          "weight": 800,
+          "values": [
+            [
+              22,
+              29
+            ],
+            [
+              34,
+              44
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Freezing",
+          "ilvl": 46,
+          "weight": 800,
+          "values": [
+            [
+              17,
+              20
+            ],
+            [
+              26,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Frigid",
+          "ilvl": 33,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              15
+            ],
+            [
+              17,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Icy",
+          "ilvl": 16,
+          "weight": 800,
+          "values": [
+            [
+              6,
+              9
+            ],
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Chilled",
+          "ilvl": 8,
+          "weight": 800,
+          "values": [
+            [
+              3,
+              5
+            ],
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Frosted",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_lightningdamage",
+      "group": "LightningDamage",
+      "type": "prefix",
+      "template": "Adds # to # Lightning Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vapourising",
+          "ilvl": 81,
+          "weight": 110,
+          "values": [
+            [
+              1,
+              12
+            ],
+            [
+              202,
+              234
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Electrocuting",
+          "ilvl": 75,
+          "weight": 275,
+          "values": [
+            [
+              1,
+              10
+            ],
+            [
+              157,
+              196
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Discharging",
+          "ilvl": 65,
+          "weight": 440,
+          "values": [
+            [
+              1,
+              8
+            ],
+            [
+              111,
+              152
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Shocking",
+          "ilvl": 60,
+          "weight": 660,
+          "values": [
+            [
+              1,
+              6
+            ],
+            [
+              85,
+              107
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Arcing",
+          "ilvl": 54,
+          "weight": 1100,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              63,
+              82
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Sparking",
+          "ilvl": 46,
+          "weight": 1100,
+          "values": [
+            [
+              1,
+              3
+            ],
+            [
+              55,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Crackling",
+          "ilvl": 33,
+          "weight": 1100,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              36,
+              52
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Snapping",
+          "ilvl": 16,
+          "weight": 1100,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              20,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Buzzing",
+          "ilvl": 8,
+          "weight": 1100,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              13,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Humming",
+          "ilvl": 1,
+          "weight": 1100,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_localphysicaldamagepercent",
+      "group": "LocalPhysicalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Physical Damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Merciless",
+          "ilvl": 82,
+          "weight": 25,
+          "values": [
+            [
+              170,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tyrannical",
+          "ilvl": 75,
+          "weight": 50,
+          "values": [
+            [
+              155,
+              169
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Cruel",
+          "ilvl": 60,
+          "weight": 100,
+          "values": [
+            [
+              135,
+              154
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Bloodthirsty",
+          "ilvl": 46,
+          "weight": 200,
+          "values": [
+            [
+              110,
+              134
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Vicious",
+          "ilvl": 33,
+          "weight": 400,
+          "values": [
+            [
+              85,
+              109
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Wicked",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Serrated",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Heavy",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              49
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_localincreasedphysicaldamagepercentandaccuracyrating",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "type": "prefix",
+      "template": "#% increased Physical Damage, +# to Accuracy Rating",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Dictator's",
+          "ilvl": 81,
+          "weight": 100,
+          "values": [
+            [
+              75,
+              79
+            ],
+            [
+              175,
+              200
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Emperor's",
+          "ilvl": 70,
+          "weight": 200,
+          "values": [
+            [
+              65,
+              74
+            ],
+            [
+              150,
+              174
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Conqueror's",
+          "ilvl": 65,
+          "weight": 400,
+          "values": [
+            [
+              55,
+              64
+            ],
+            [
+              124,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Champion's",
+          "ilvl": 54,
+          "weight": 600,
+          "values": [
+            [
+              45,
+              54
+            ],
+            [
+              98,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Mercenary's",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              44
+            ],
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Reaver's",
+          "ilvl": 23,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ],
+            [
+              47,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Journeyman's",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              21,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Squire's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              16,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Melee Skills",
+      "tags": [
+        "attack",
+        "gem"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of War",
+          "ilvl": 81,
+          "weight": 50,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Battle",
+          "ilvl": 55,
+          "weight": 125,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Conflict",
+          "ilvl": 36,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Dueling",
+          "ilvl": 18,
+          "weight": 375,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_increasesocketedgemlevel_2",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Projectile Skills",
+      "tags": [
+        "gem"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Sniper",
+          "ilvl": 81,
+          "weight": 50,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Marksman",
+          "ilvl": 55,
+          "weight": 125,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sharpshooter",
+          "ilvl": 36,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Fletcher",
+          "ilvl": 18,
+          "weight": 375,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_lifeleech",
+      "group": "LifeLeech",
+      "type": "suffix",
+      "template": "Leeches #% of Physical Damage as Life",
+      "tags": [
+        "life",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Vampire",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              9.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lamprey",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Remora",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Locust",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_manaleech",
+      "group": "ManaLeech",
+      "type": "suffix",
+      "template": "Leeches #% of Physical Damage as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Desperate",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Drought",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Arid",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Parched",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              5.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_lifegainedfromenemydeath",
+      "group": "LifeGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Life per enemy killed",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Legend",
+          "ilvl": 77,
+          "weight": 750,
+          "values": [
+            [
+              69,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Glory",
+          "ilvl": 66,
+          "weight": 750,
+          "values": [
+            [
+              54,
+              68
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Valour",
+          "ilvl": 55,
+          "weight": 750,
+          "values": [
+            [
+              41,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Vanquishing",
+          "ilvl": 44,
+          "weight": 750,
+          "values": [
+            [
+              29,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Conquest",
+          "ilvl": 33,
+          "weight": 750,
+          "values": [
+            [
+              19,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Triumph",
+          "ilvl": 22,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Victory",
+          "ilvl": 11,
+          "weight": 750,
+          "values": [
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_managainedfromenemydeath",
+      "group": "ManaGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Mana per enemy killed",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Assimilation",
+          "ilvl": 78,
+          "weight": 750,
+          "values": [
+            [
+              36,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Devouring",
+          "ilvl": 67,
+          "weight": 750,
+          "values": [
+            [
+              28,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Siphoning",
+          "ilvl": 56,
+          "weight": 750,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Consumption",
+          "ilvl": 45,
+          "weight": 750,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Enveloping",
+          "ilvl": 34,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Infusion",
+          "ilvl": 23,
+          "weight": 750,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Osmosis",
+          "ilvl": 12,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Absorption",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_lifegainpertarget",
+      "group": "LifeGainPerTarget",
+      "type": "suffix",
+      "template": "Grants # Life per Enemy Hit",
+      "tags": [
+        "life",
+        "attack"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nourishment",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Regrowth",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Restoration",
+          "ilvl": 20,
+          "weight": 1000,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rejuvenation",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_increasedattackspeed",
+      "group": "IncreasedAttackSpeed",
+      "type": "suffix",
+      "template": "#% increased Attack Speed",
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Celebration",
+          "ilvl": 77,
+          "weight": 100,
+          "values": [
+            [
+              26,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Infamy",
+          "ilvl": 60,
+          "weight": 200,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fame",
+          "ilvl": 45,
+          "weight": 500,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Acclaim",
+          "ilvl": 37,
+          "weight": 500,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Renown",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Mastery",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Ease",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Skill",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_increasedaccuracy",
+      "group": "IncreasedAccuracy",
+      "type": "prefix",
+      "template": "+# to Accuracy Rating",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amazon's",
+          "ilvl": 76,
+          "weight": 200,
+          "values": [
+            [
+              451,
+              550
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ranger's",
+          "ilvl": 67,
+          "weight": 300,
+          "values": [
+            [
+              347,
+              450
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Hunter's",
+          "ilvl": 58,
+          "weight": 600,
+          "values": [
+            [
+              237,
+              346
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Steady",
+          "ilvl": 48,
+          "weight": 600,
+          "values": [
+            [
+              168,
+              236
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Consistent",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              124,
+              167
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Deliberate",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              85,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Focused",
+          "ilvl": 18,
+          "weight": 800,
+          "values": [
+            [
+              61,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Reliable",
+          "ilvl": 13,
+          "weight": 800,
+          "values": [
+            [
+              33,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Precise",
+          "ilvl": 8,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unmaking",
+          "ilvl": 73,
+          "weight": 1,
+          "values": [
+            [
+              57,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ruin",
+          "ilvl": 59,
+          "weight": 1,
+          "values": [
+            [
+              47,
+              56
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Calamity",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              37,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Disaster",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Havoc",
+          "ilvl": 20,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Menace",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "+#% to Critical Damage Bonus",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Destruction",
+          "ilvl": 73,
+          "weight": 125,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ferocity",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fury",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rage",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Anger",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Ire",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_lightradiusandaccuracy",
+      "group": "LightRadiusAndAccuracy",
+      "type": "suffix",
+      "template": "+# to Accuracy Rating, #% increased Light Radius",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Radiance",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              60
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Light",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              40
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Shining",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              20
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_stundamageincrease",
+      "group": "StunDamageIncrease",
+      "type": "suffix",
+      "template": "Causes #% increased Stun Buildup",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Champion",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Gladiator",
+          "ilvl": 58,
+          "weight": 1000,
+          "values": [
+            [
+              61,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Combatant",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              51,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Boxer",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Brawler",
+          "ilvl": 20,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Pugilist",
+          "ilvl": 5,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_increasedweaponelementaldamagepercent",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Elemental Damage with Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Devastating",
+          "ilvl": 81,
+          "weight": 500,
+          "values": [
+            [
+              87,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Overpowering",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              73,
+              86
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Unleashed",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              63,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Empowering",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              53,
+              62
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Infusing",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              36,
+              52
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Catalysing",
+          "ilvl": 4,
+          "weight": 500,
+          "values": [
+            [
+              19,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_additionalchargechance",
+      "group": "AdditionalChargeChance",
+      "type": "suffix",
+      "template": "#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Frenzy",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_movementvelocitypenalty",
+      "group": "MovementVelocityPenalty",
+      "type": "suffix",
+      "template": "#% reduced Movement Speed Penalty from using Skills while moving",
+      "tags": [
+        "speed"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unencumbrance",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_ailmenteffect",
+      "group": "AilmentEffect",
+      "type": "suffix",
+      "template": "#% increased Magnitude of Damaging Ailments you inflict",
+      "tags": [
+        "ailment"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Degeneration",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Slow Demise",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "spears_prefix_fireresistancepenetration",
+      "group": "FireResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Fire Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_companiondamage",
+      "group": "CompanionDamage",
+      "type": "prefix",
+      "template": "Companions deal #% increased Damage, #% increased Damage while your Companion is in your Presence",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              59
+            ],
+            [
+              40,
+              59
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_increasedattackareaofeffect",
+      "group": "IncreasedAttackAreaOfEffect",
+      "type": "prefix",
+      "template": "#% increased Area of Effect for Attacks",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              23
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_chainfromterrain",
+      "group": "ChainFromTerrain",
+      "type": "prefix",
+      "template": "Projectiles have #% chance to Chain an additional time from terrain",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_coldresistancepenetration",
+      "group": "ColdResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Cold Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_meleedamage",
+      "group": "MeleeDamage",
+      "type": "prefix",
+      "template": "#% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_chancetopierce",
+      "group": "ChanceToPierce",
+      "type": "suffix",
+      "template": "+#% Surpassing chance to Pierce a target",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_spiritreservationefficiency",
+      "group": "SpiritReservationEfficiency",
+      "type": "suffix",
+      "template": "#% increased Spirit Reservation Efficiency of Skills",
+      "tags": [
+        "spirit",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_companionattackspeed",
+      "group": "CompanionAttackSpeed",
+      "type": "suffix",
+      "template": "#% increased Attack Speed, Companions have #% increased Attack Speed",
+      "tags": [
+        "attack",
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ],
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_manacostefficiency",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Cost Efficiency of Attacks",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "Projectiles have #% increased Critical Hit Chance against Enemies further than 6m",
+      "tags": [
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              34
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_immobilise",
+      "group": "Immobilise",
+      "type": "suffix",
+      "template": "#% increased Immobilisation Buildup",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              34
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_additionalprojectiles",
+      "group": "AdditionalProjectiles",
+      "type": "suffix",
+      "template": "Projectile Attacks have a #% chance to fire two additional Projectiles while moving",
+      "tags": [
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_companiondamage",
+      "group": "CompanionDamage",
+      "type": "suffix",
+      "template": "#% increased Attack Speed, #% increased Attack Speed while your Companion is in your Presence",
+      "tags": [
+        "attack",
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              13
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_suffix_lifecost",
+      "group": "LifeCost",
+      "type": "suffix",
+      "template": "#% of Skill Mana Costs Converted to Life Costs",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_lightningresistancepenetration",
+      "group": "LightningResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Lightning Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spears_prefix_projectiledamage",
+      "group": "ProjectileDamage",
+      "type": "prefix",
+      "template": "Projectiles deal #% increased Damage with Hits against Enemies further than 6m",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Spear"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

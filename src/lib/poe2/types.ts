@@ -1,24 +1,57 @@
-export type ItemCategory = "weapon" | "armour" | "jewellery" | "offhand";
+export type ItemCategory =
+  | "weapon"
+  | "armour"
+  | "jewellery"
+  | "offhand"
+  | "jewel"
+  | "waystone"
+  | "tablet";
 
 export type ItemSubClass =
-  | "Bow"
-  | "Crossbow"
-  | "Quarterstaff"
+  // One-Handed Weapons
+  | "Claw"
+  | "Dagger"
   | "Wand"
   | "One Hand Sword"
+  | "One Hand Axe"
+  | "One Hand Mace"
+  | "Sceptre"
+  | "Spear"
+  | "Flail"
+  // Two-Handed Weapons
+  | "Bow"
+  | "Staff"
+  | "Two Hand Sword"
+  | "Two Hand Axe"
   | "Two Hand Mace"
+  | "Quarterstaff"
+  | "Crossbow"
+  | "Trap"
+  | "Talisman"
+  // Off-hand
+  | "Quiver"
+  | "Tower Shield"
+  | "Targe"
+  | "Buckler"
+  | "Crest Shield"
+  | "Focus"
+  // Armour
   | "Body Armour"
   | "Helmet"
   | "Gloves"
   | "Boots"
+  // Jewellery
   | "Ring"
   | "Amulet"
   | "Belt"
-  | "Quiver"
-  | "Focus";
+  // Endgame / Jewels
+  | "Jewel"
+  | "Waystone"
+  | "Tablet";
 
 export type ItemRarity = "Normal" | "Magic" | "Rare" | "Unique";
 export type AffixType = "prefix" | "suffix";
+export type TierDisplayMode = "coe" | "poe2";
 
 export type ModTag =
   | "life"
@@ -43,10 +76,13 @@ export type ModTag =
   | "spirit"
   | "minion"
   | "desecrated"
-  | "ailment";
+  | "ailment"
+  | "waystone"
+  | "tablet"
+  | "jewel";
 
 export interface ModTier {
-  tier: number; // 1 = highest/best tier
+  tier: number; // 1 = highest/best tier (CoE convention)
   name: string;
   ilvl: number;
   weight: number;
@@ -69,7 +105,8 @@ export interface RolledModifier {
   modId: string;
   group: string;
   type: AffixType;
-  tier: number;
+  tier: number; // 1 = best (CoE convention)
+  totalTiers?: number; // used to compute PoE 2 in-game tier display
   tierName: string;
   ilvl: number;
   template: string;
@@ -79,6 +116,7 @@ export interface RolledModifier {
   fractured?: boolean;
   desecrated?: boolean;
   essence?: boolean;
+  bloodforged?: boolean;
 }
 
 export interface BaseItem {
@@ -95,6 +133,8 @@ export interface BaseItem {
   };
   stats: Record<string, string>;
   poe2dbSlug: string;
+  iconUrl?: string;
+  isEndgame?: boolean;
 }
 
 export interface RuneItem {
@@ -104,6 +144,44 @@ export interface RuneItem {
   weaponEffect: string;
   armourEffect: string;
   accent: string;
+  iconUrl?: string;
+}
+
+export type CatalystType =
+  | "flesh"
+  | "neural"
+  | "carapace"
+  | "uul_netol"
+  | "xoph"
+  | "tul"
+  | "esh"
+  | "chayula"
+  | "reaver"
+  | "sibilant"
+  | "skittering"
+  | "adaptive"
+  | "necrotic";
+
+export interface CatalystQuality {
+  type: CatalystType;
+  name: string;
+  tag: ModTag;
+  quality: number;
+  maxQuality: number;
+}
+
+export interface ForgemarkEntry {
+  id: string;
+  tier: "normal" | "greater" | "perfect" | "bloodmark";
+  minModIlvl: number;
+  label: string;
+}
+
+export interface AnointNotable {
+  id: string;
+  name: string;
+  emotions: [string, string, string];
+  effects: string[];
 }
 
 export interface UnrevealedDesecrated {
@@ -128,6 +206,9 @@ export interface CraftedItem {
     ranges: [number, number][];
   };
   enchant?: string;
+  anoint?: AnointNotable;
+  catalyst?: CatalystQuality;
+  forgemarks?: ForgemarkEntry[];
   prefixes: RolledModifier[];
   suffixes: RolledModifier[];
   unrevealedDesecrated?: UnrevealedDesecrated;
@@ -176,14 +257,37 @@ export type CurrencyId =
   | "perfect_essence_caster"
   | "preserved_jawbone"
   | "preserved_rib"
-  | "preserved_collarbone";
+  | "preserved_collarbone"
+  | "preserved_cranium"
+  // PoE 2 1.0 Forgemarks & Reforging
+  | "forgemark"
+  | "greater_forgemark"
+  | "perfect_forgemark"
+  | "bloodmark"
+  | "reforge_bench"
+  // Breach Catalysts
+  | "catalyst_flesh"
+  | "catalyst_neural"
+  | "catalyst_carapace"
+  | "catalyst_uul_netol"
+  | "catalyst_xoph"
+  | "catalyst_tul"
+  | "catalyst_esh"
+  | "catalyst_chayula"
+  | "catalyst_reaver"
+  | "catalyst_sibilant"
+  | "catalyst_skittering"
+  | "catalyst_adaptive"
+  | "catalyst_necrotic";
 
 export type CurrencyGroup =
   | "Basic Orbs"
   | "Tiered Orbs"
   | "Meta & Finishing"
   | "Essences"
-  | "Abyssal Bones";
+  | "Abyssal Bones"
+  | "Forgemarks & Bench"
+  | "Catalysts";
 
 export interface CurrencyDef {
   id: CurrencyId;
@@ -192,13 +296,16 @@ export interface CurrencyDef {
   group: CurrencyGroup;
   description: string;
   restriction: string;
-  costExaltEq: number; // Approximate Exalted Orb equivalent value
+  costExaltEq: number;
   accent: string;
-  minModIlvl?: number; // For Greater / Perfect orbs
+  iconUrl?: string;
+  minModIlvl?: number;
   essenceTag?: ModTag;
   essenceModId?: string;
   isPerfectEssence?: boolean;
   desecrateCategories?: ItemCategory[];
+  catalystType?: CatalystType;
+  catalystTag?: ModTag;
 }
 
 export type OmenId =
@@ -211,6 +318,7 @@ export type OmenId =
   | "sinistral_exaltation"
   | "dextral_exaltation"
   | "homogenising_exaltation"
+  | "catalysing_exaltation"
   | "greater_annulment"
   | "sinistral_annulment"
   | "dextral_annulment"
@@ -222,9 +330,14 @@ export type OmenId =
   | "sinistral_necromancy"
   | "dextral_necromancy"
   | "abyssal_echoes"
+  | "sovereign"
+  | "liege"
+  | "blackblooded"
+  | "putrefaction"
   | "light"
   | "corruption"
-  | "blessed";
+  | "blessed"
+  | "sanctification";
 
 export interface OmenDef {
   id: OmenId;
@@ -234,6 +347,7 @@ export interface OmenDef {
   costExaltEq: number;
   accent: string;
   exclusiveGroup: string;
+  iconUrl?: string;
 }
 
 export interface CraftingLogEntry {
@@ -251,8 +365,19 @@ export interface CraftResult {
   success: boolean;
   item: CraftedItem;
   message: string;
+  errorCode?: string;
+  errorHint?: string;
   omensConsumed: OmenId[];
   costExaltEq: number;
+}
+
+export interface Checkpoint {
+  id: string;
+  name: string;
+  createdAt: number;
+  item: CraftedItem;
+  totalCost: number;
+  stepsCount: number;
 }
 
 export interface SavedCraft {
@@ -298,4 +423,122 @@ export interface PoeAccountSession {
     league: string;
     level: number;
   }[];
+}
+
+export interface DiagnosticEntry {
+  id: string;
+  timestamp: string;
+  severity: "error" | "warning" | "info";
+  source:
+    | "craft"
+    | "api"
+    | "oauth"
+    | "parser"
+    | "data"
+    | "icon"
+    | "storage"
+    | "montecarlo";
+  code: string;
+  message: string;
+  details?: string;
+  hint?: string;
+}
+
+export interface ComputedBaseStatLine {
+  label: string;
+  value: string;
+  augmented: boolean;
+  elementalKind?: "fire" | "cold" | "lightning" | "chaos";
+}
+
+export interface MonteCarloTargetMod {
+  modId: string;
+  maxTierCoe: number; // 1 = T1 only, 2 = T1-T2, etc.
+}
+
+export type MonteCarloRuleCondition =
+  | "always"
+  | "if_normal"
+  | "if_magic"
+  | "if_rare"
+  | "if_open_prefix"
+  | "if_open_suffix"
+  | "if_mods_lt_4"
+  | "if_mods_lt_6"
+  | "if_missing_target";
+
+export interface MonteCarloRuleStep {
+  id: string;
+  currencyId: CurrencyId;
+  omens: OmenId[];
+  condition: MonteCarloRuleCondition;
+  maxRepeats: number;
+}
+
+export type MonteCarloStrategy =
+  | "preset_essence_exalt"
+  | "preset_chaos_whittle"
+  | "preset_omen_exalt"
+  | "preset_alchemy_spam"
+  | "custom_rules";
+
+export interface MonteCarloConfig {
+  base: BaseItem;
+  ilvl: number;
+  targets: MonteCarloTargetMod[];
+  strategy: MonteCarloStrategy;
+  customRules?: MonteCarloRuleStep[];
+  trials: number;
+  maxStepsPerTrial: number;
+  essenceId?: CurrencyId;
+}
+
+export interface MonteCarloHistogramBucket {
+  bucketLabel: string;
+  count: number;
+  minEx: number;
+  maxEx: number;
+}
+
+export interface MonteCarloResult {
+  trialsRun: number;
+  successes: number;
+  successRatePct: number;
+  avgCostEx: number;
+  medianCostEx: number;
+  p90CostEx: number;
+  minCostEx: number;
+  maxCostEx: number;
+  avgSteps: number;
+  currencyUsageAvg: Record<string, number>;
+  histogram: MonteCarloHistogramBucket[];
+  durationMs: number;
+  sampleSuccessItem?: CraftedItem;
+}
+
+export interface Poe2ManifestClassEntry {
+  subClass: ItemSubClass;
+  category: ItemCategory;
+  slug: string;
+  file: string;
+  baseCount: number;
+  modCount: number;
+}
+
+export interface Poe2DataManifest {
+  version: string;
+  syncedAt: string;
+  source: string;
+  totalBases: number;
+  totalMods: number;
+  classes: Poe2ManifestClassEntry[];
+  iconMap: Record<string, string>;
+}
+
+export interface Poe2ClassCatalog {
+  subClass: ItemSubClass;
+  category: ItemCategory;
+  bases: BaseItem[];
+  mods: ModDefinition[];
+  desecratedMods: ModDefinition[];
 }

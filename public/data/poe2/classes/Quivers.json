@@ -1,0 +1,2044 @@
+{
+  "subClass": "Quiver",
+  "category": "offhand",
+  "bases": [
+    {
+      "id": "broadhead_quiver",
+      "name": "Broadhead Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds # to # Physical Damage to Attacks",
+        "values": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "tags": [
+          "physical"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Broadhead_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverBroadhead.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "fire_quiver",
+      "name": "Fire Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 8,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds # to # Fire damage to Attacks",
+        "values": [
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Fire_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverFire.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sacral_quiver",
+      "name": "Sacral Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 16,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Gain # Life per Enemy Hit with Attacks",
+        "values": [
+          [
+            2,
+            3
+          ]
+        ],
+        "tags": [
+          "life"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Sacral_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverSacral.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "two_point_quiver",
+      "name": "Two-Point Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 24,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Accuracy Rating",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Two-Point_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverTwoPoint.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "blunt_quiver",
+      "name": "Blunt Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 33,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Stun Buildup",
+        "values": [
+          [
+            25,
+            40
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Blunt_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverBlunt.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "toxic_quiver",
+      "name": "Toxic Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 39,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Magnitude of Poison you inflict",
+        "values": [
+          [
+            15,
+            25
+          ]
+        ],
+        "tags": [
+          "ailment"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Toxic_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverToxic.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "serrated_quiver",
+      "name": "Serrated Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 44,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Attacks have #% chance to Maim on Hit",
+        "values": [
+          [
+            15,
+            20
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Serrated_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverSerrated.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "primed_quiver",
+      "name": "Primed Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 51,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Attack Speed",
+        "values": [
+          [
+            7,
+            10
+          ]
+        ],
+        "tags": [
+          "attack",
+          "speed"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Primed_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverPrimed.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "penetrating_quiver",
+      "name": "Penetrating Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 54,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% Surpassing chance to Pierce a target",
+        "values": [
+          [
+            100,
+            100
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Penetrating_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverPenetrating.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "volant_quiver",
+      "name": "Volant Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 58,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Arrow Speed",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Volant_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverVolant.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "visceral_quiver",
+      "name": "Visceral Quiver",
+      "category": "offhand",
+      "subClass": "Quiver",
+      "reqLevel": 61,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Critical Hit Chance for Attacks",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "critical"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Visceral_Quiver",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Basetypes/QuiverVisceral.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "quivers_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_prefix_physicaldamage",
+      "group": "PhysicalDamage",
+      "type": "prefix",
+      "template": "Adds # to # Physical Damage to Attacks",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flaring",
+          "ilvl": 75,
+          "weight": 400,
+          "values": [
+            [
+              12,
+              19
+            ],
+            [
+              22,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tempered",
+          "ilvl": 65,
+          "weight": 600,
+          "values": [
+            [
+              10,
+              15
+            ],
+            [
+              18,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Razor-sharp",
+          "ilvl": 60,
+          "weight": 800,
+          "values": [
+            [
+              7,
+              11
+            ],
+            [
+              14,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Annealed",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ],
+            [
+              12,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gleaming",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              7
+            ],
+            [
+              9,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Honed",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Polished",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Burnished",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Glinting",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_prefix_firedamage",
+      "group": "FireDamage",
+      "type": "prefix",
+      "template": "Adds # to # Fire damage to Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Blasting",
+          "ilvl": 65,
+          "weight": 300,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              33,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Incinerating",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              13,
+              19
+            ],
+            [
+              27,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Scorching",
+          "ilvl": 54,
+          "weight": 500,
+          "values": [
+            [
+              11,
+              16
+            ],
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Flaming",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              12,
+              13
+            ],
+            [
+              18,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Burning",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              9,
+              11
+            ],
+            [
+              14,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Smoking",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              6,
+              8
+            ],
+            [
+              10,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Smouldering",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              3,
+              5
+            ],
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Heated",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_prefix_colddamage",
+      "group": "ColdDamage",
+      "type": "prefix",
+      "template": "Adds # to # Cold damage to Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Polar",
+          "ilvl": 65,
+          "weight": 300,
+          "values": [
+            [
+              16,
+              20
+            ],
+            [
+              25,
+              31
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Glaciated",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              14,
+              15
+            ],
+            [
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Frozen",
+          "ilvl": 54,
+          "weight": 500,
+          "values": [
+            [
+              11,
+              13
+            ],
+            [
+              18,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Freezing",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              9,
+              10
+            ],
+            [
+              15,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Frigid",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              7,
+              8
+            ],
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Icy",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              5,
+              6
+            ],
+            [
+              9,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Chilled",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Frosted",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_prefix_lightningdamage",
+      "group": "LightningDamage",
+      "type": "prefix",
+      "template": "Adds # to # Lightning damage to Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Discharging",
+          "ilvl": 65,
+          "weight": 300,
+          "values": [
+            [
+              1,
+              3
+            ],
+            [
+              48,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Shocking",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              41,
+              47
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Arcing",
+          "ilvl": 54,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              33,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Sparking",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              28,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Crackling",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              23,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Snapping",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              16,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Buzzing",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Humming",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Projectile Skills",
+      "tags": [
+        "gem"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Archer",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_lifegainedfromenemydeath",
+      "group": "LifeGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Life per enemy killed",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Valour",
+          "ilvl": 55,
+          "weight": 750,
+          "values": [
+            [
+              41,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Vanquishing",
+          "ilvl": 44,
+          "weight": 750,
+          "values": [
+            [
+              29,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Conquest",
+          "ilvl": 33,
+          "weight": 750,
+          "values": [
+            [
+              19,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Triumph",
+          "ilvl": 22,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Victory",
+          "ilvl": 11,
+          "weight": 750,
+          "values": [
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_managainedfromenemydeath",
+      "group": "ManaGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Mana per enemy killed",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Siphoning",
+          "ilvl": 56,
+          "weight": 750,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Consumption",
+          "ilvl": 45,
+          "weight": 750,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Enveloping",
+          "ilvl": 34,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Infusion",
+          "ilvl": 23,
+          "weight": 750,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Osmosis",
+          "ilvl": 12,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Absorption",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_increasedattackspeed",
+      "group": "IncreasedAttackSpeed",
+      "type": "suffix",
+      "template": "#% increased Attack Speed",
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Renown",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Mastery",
+          "ilvl": 37,
+          "weight": 500,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Ease",
+          "ilvl": 22,
+          "weight": 500,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Skill",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_prefix_increasedaccuracy",
+      "group": "IncreasedAccuracy",
+      "type": "prefix",
+      "template": "+# to Accuracy Rating",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amazon's",
+          "ilvl": 76,
+          "weight": 200,
+          "values": [
+            [
+              451,
+              550
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ranger's",
+          "ilvl": 67,
+          "weight": 400,
+          "values": [
+            [
+              347,
+              450
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Hunter's",
+          "ilvl": 58,
+          "weight": 800,
+          "values": [
+            [
+              237,
+              346
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Steady",
+          "ilvl": 48,
+          "weight": 800,
+          "values": [
+            [
+              168,
+              236
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Consistent",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              124,
+              167
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Deliberate",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              85,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Focused",
+          "ilvl": 18,
+          "weight": 800,
+          "values": [
+            [
+              61,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Reliable",
+          "ilvl": 11,
+          "weight": 800,
+          "values": [
+            [
+              33,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Precise",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance for Attacks",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unmaking",
+          "ilvl": 72,
+          "weight": 125,
+          "values": [
+            [
+              35,
+              38
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ruin",
+          "ilvl": 58,
+          "weight": 250,
+          "values": [
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Calamity",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Disaster",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Havoc",
+          "ilvl": 20,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Menace",
+          "ilvl": 5,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "#% increased Critical Damage Bonus for Attack Damage",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Destruction",
+          "ilvl": 74,
+          "weight": 125,
+          "values": [
+            [
+              35,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ferocity",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fury",
+          "ilvl": 45,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rage",
+          "ilvl": 31,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Anger",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Ire",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_chancetopierce",
+      "group": "ChanceToPierce",
+      "type": "suffix",
+      "template": "+#% Surpassing chance to Pierce a target",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Penetrating",
+          "ilvl": 77,
+          "weight": 500,
+          "values": [
+            [
+              24,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Skewering",
+          "ilvl": 61,
+          "weight": 500,
+          "values": [
+            [
+              21,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Puncturing",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              18,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Drilling",
+          "ilvl": 26,
+          "weight": 500,
+          "values": [
+            [
+              15,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Piercing",
+          "ilvl": 11,
+          "weight": 500,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_additionalarrows",
+      "group": "AdditionalArrows",
+      "type": "suffix",
+      "template": "Bow Attacks have +#% Surpassing chance to fire an additional Projectile",
+      "tags": [
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Splintering",
+          "ilvl": 80,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Surplus",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_prefix_projectilespeed",
+      "group": "ProjectileSpeed",
+      "type": "prefix",
+      "template": "#% increased Projectile Speed",
+      "tags": [
+        "speed"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Nimble",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Rapid",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Quick",
+          "ilvl": 41,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Brisk",
+          "ilvl": 27,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Darting",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_prefix_damagewithweapontypeskill",
+      "group": "DamageWithWeaponTypeSkill",
+      "type": "prefix",
+      "template": "#% increased Damage with Bow Skills",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Impaling",
+          "ilvl": 81,
+          "weight": 500,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Lacerating",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Incisive",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Perforating",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Trenchant",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Acute",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              11,
+              20
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "quivers_prefix_projectiledamage",
+      "group": "ProjectileDamage",
+      "type": "prefix",
+      "template": "Projectiles deal #% increased Damage with Hits against Enemies within 2m",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_prefix_projectiledamage_2",
+      "group": "ProjectileDamage",
+      "type": "prefix",
+      "template": "Projectiles deal #% increased Damage with Hits against Enemies further than 6m",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "Projectiles have #% increased Critical Damage Bonus against Enemies within 2m",
+      "tags": [
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              18,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_manacostefficiency",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Mana Cost Efficiency",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "Projectiles have #% increased Critical Hit Chance against Enemies further than 6m",
+      "tags": [
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              18,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_additionalprojectiles",
+      "group": "AdditionalProjectiles",
+      "type": "suffix",
+      "template": "Projectile Attacks have a #% chance to fire two additional Projectiles while moving",
+      "tags": [
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_suffix_lifecost",
+      "group": "LifeCost",
+      "type": "suffix",
+      "template": "#% of Skill Mana Costs Converted to Life Costs",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quivers_prefix_projectiledamage_3",
+      "group": "ProjectileDamage",
+      "type": "prefix",
+      "template": "Increases and Reductions to Projectile Speed also apply to Damage with Bows",
+      "tags": [
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Quiver"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": []
+        }
+      ]
+    }
+  ]
+}

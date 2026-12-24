@@ -1,9 +1,14 @@
 import type {
   AffixType,
+  AnointNotable,
   BaseItem,
+  CatalystType,
+  ComputedBaseStatLine,
   CraftedItem,
   CraftResult,
+  CurrencyDef,
   CurrencyId,
+  ForgemarkEntry,
   ItemCategory,
   ItemSubClass,
   ModDefinition,
@@ -12,9 +17,15 @@ import type {
   OmenId,
   RolledModifier,
   RuneItem,
+  TierDisplayMode,
 } from "./types";
 import { MOD_POOL, DESECRATED_MOD_POOL } from "./mods";
 import { CURRENCY_MAP, OMEN_MAP } from "./currencies";
+
+export interface ExternalModPool {
+  mods?: ModDefinition[];
+  desecratedMods?: ModDefinition[];
+}
 
 // ---------------------------------------------------------------------------
 // Internal helpers
@@ -49,6 +60,20 @@ function rollValues(ranges: [number, number][]): number[] {
   return ranges.map(([min, max]) => rollValueInRange(min, max));
 }
 
+function rollSanctifiedValues(ranges: [number, number][]): number[] {
+  return ranges.map(([min, max]) => {
+    const base = rollValueInRange(min, max);
+    const mult = 0.8 + Math.random() * 0.4; // 0.8x to 1.2x
+    const scaled = base * mult;
+    if (Number.isInteger(min) && Number.isInteger(max)) {
+      const rounded = Math.round(scaled);
+      return base > 0 ? Math.max(1, rounded) : rounded;
+    }
+    const decimals = Math.max(getDecimalPlaces(min), getDecimalPlaces(max), 2);
+    return Number(scaled.toFixed(decimals));
+  });
+}
+
 function cloneModifier(m: RolledModifier): RolledModifier {
   return {
     ...m,
@@ -79,6 +104,15 @@ function cloneItem(item: CraftedItem): CraftedItem {
           ranges: item.implicitRolled.ranges.map(([a, b]) => [a, b] as [number, number]),
         }
       : undefined,
+    anoint: item.anoint
+      ? {
+          ...item.anoint,
+          emotions: [...item.anoint.emotions] as [string, string, string],
+          effects: [...item.anoint.effects],
+        }
+      : undefined,
+    catalyst: item.catalyst ? { ...item.catalyst } : undefined,
+    forgemarks: item.forgemarks ? item.forgemarks.map((f) => ({ ...f })) : undefined,
     prefixes: item.prefixes.map(cloneModifier),
     suffixes: item.suffixes.map(cloneModifier),
     unrevealedDesecrated: item.unrevealedDesecrated
@@ -110,13 +144,19 @@ function weightedPick<T>(entries: { item: T; weight: number }[]): T | null {
 function makeRolledModifier(
   mod: ModDefinition,
   tier: ModTier,
-  flags?: { fractured?: boolean; desecrated?: boolean; essence?: boolean }
+  flags?: {
+    fractured?: boolean;
+    desecrated?: boolean;
+    essence?: boolean;
+    bloodforged?: boolean;
+  }
 ): RolledModifier {
   return {
     modId: mod.id,
     group: mod.group,
     type: mod.type,
     tier: tier.tier,
+    totalTiers: mod.tiers.length,
     tierName: tier.name,
     ilvl: tier.ilvl,
     template: mod.template,
@@ -126,6 +166,7 @@ function makeRolledModifier(
     ...(flags?.fractured ? { fractured: true } : {}),
     ...(flags?.desecrated || mod.isDesecrated ? { desecrated: true } : {}),
     ...(flags?.essence ? { essence: true } : {}),
+    ...(flags?.bloodforged ? { bloodforged: true } : {}),
   };
 }
 
@@ -161,8 +202,160 @@ function getItemModTags(item: CraftedItem): ModTag[] {
   return Array.from(tagSet);
 }
 
+function resolveModPool(
+  subClass: ItemSubClass,
+  desecratedOnly: boolean,
+  externalPool?: ExternalModPool
+): ModDefinition[] {
+  if (desecratedOnly) {
+    if (externalPool?.desecratedMods && externalPool.desecratedMods.length > 0) {
+      const extForClass = externalPool.desecratedMods.filter((m) =>
+        m.applicableTo.includes(subClass)
+      );
+      if (extForClass.length > 0) {
+        // Merge built-in desecrated mods for this subclass without duplicating ids
+        const seenIds = new Set(extForClass.map((m) => m.id));
+        const extraBuiltin = DESECRATED_MOD_POOL.filter(
+          (m) => m.applicableTo.includes(subClass) && !seenIds.has(m.id)
+        );
+        return [...extForClass, ...extraBuiltin];
+      }
+    }
+    return DESECRATED_MOD_POOL;
+  }
+
+  if (externalPool?.mods && externalPool.mods.length > 0) {
+    const extForClass = externalPool.mods.filter((m) =>
+      m.applicableTo.includes(subClass)
+    );
+    if (extForClass.length > 0) {
+      return extForClass;
+    }
+  }
+  return MOD_POOL;
+}
+
+const CATALYST_META_FALLBACK: Record<
+  string,
+  { type: CatalystType; name: string; tag: ModTag }
+> = {
+  catalyst_flesh: { type: "flesh", name: "Flesh Catalyst", tag: "life" },
+  catalyst_neural: { type: "neural", name: "Neural Catalyst", tag: "mana" },
+  catalyst_carapace: { type: "carapace", name: "Carapace Catalyst", tag: "defence" },
+  catalyst_uul_netol: { type: "uul_netol", name: "Uul-Netol's Catalyst", tag: "physical" },
+  catalyst_xoph: { type: "xoph", name: "Xoph's Catalyst", tag: "fire" },
+  catalyst_tul: { type: "tul", name: "Tul's Catalyst", tag: "cold" },
+  catalyst_esh: { type: "esh", name: "Esh's Catalyst", tag: "lightning" },
+  catalyst_chayula: { type: "chayula", name: "Chayula's Catalyst", tag: "chaos" },
+  catalyst_reaver: { type: "reaver", name: "Reaver Catalyst", tag: "attack" },
+  catalyst_sibilant: { type: "sibilant", name: "Sibilant Catalyst", tag: "caster" },
+  catalyst_skittering: { type: "skittering", name: "Skittering Catalyst", tag: "speed" },
+  catalyst_adaptive: { type: "adaptive", name: "Adaptive Catalyst", tag: "attribute" },
+  catalyst_necrotic: { type: "necrotic", name: "Necrotic Catalyst", tag: "minion" },
+};
+
+function getCurrencyDef(currencyId: CurrencyId): CurrencyDef | undefined {
+  const fromMap = CURRENCY_MAP[currencyId];
+  if (fromMap) return fromMap;
+
+  // Fallback metadata for PoE 2 1.0 currencies if CURRENCY_MAP hasn't been synced yet
+  if (currencyId === "forgemark") {
+    return {
+      id: "forgemark",
+      name: "Forgemark",
+      shortName: "Forgemark",
+      group: "Forgemarks & Bench",
+      description: "Inscribes a Forgemark (ilvl 1+) onto an unfractured item for the Reforging Bench.",
+      restriction: "Non-corrupted, unfractured items",
+      costExaltEq: 5,
+      accent: "#f59e0b",
+      minModIlvl: 1,
+    };
+  }
+  if (currencyId === "greater_forgemark") {
+    return {
+      id: "greater_forgemark",
+      name: "Greater Forgemark",
+      shortName: "Gr. Forgemark",
+      group: "Forgemarks & Bench",
+      description: "Inscribes a Greater Forgemark (ilvl 35+) onto an unfractured item.",
+      restriction: "Non-corrupted, unfractured items",
+      costExaltEq: 25,
+      accent: "#fb923c",
+      minModIlvl: 35,
+    };
+  }
+  if (currencyId === "perfect_forgemark") {
+    return {
+      id: "perfect_forgemark",
+      name: "Perfect Forgemark",
+      shortName: "Perf. Forgemark",
+      group: "Forgemarks & Bench",
+      description: "Inscribes a Perfect Forgemark (ilvl 50+) onto an unfractured item.",
+      restriction: "Non-corrupted, unfractured items",
+      costExaltEq: 75,
+      accent: "#fcd34d",
+      minModIlvl: 50,
+    };
+  }
+  if (currencyId === "bloodmark") {
+    return {
+      id: "bloodmark",
+      name: "Bloodmark",
+      shortName: "Bloodmark",
+      group: "Forgemarks & Bench",
+      description: "Inscribes a Bloodmark (max 1 per item) that reforges into a high-tier Bloodforged fractured mod.",
+      restriction: "Non-corrupted, unfractured items (max 1)",
+      costExaltEq: 120,
+      accent: "#ef4444",
+      minModIlvl: 50,
+    };
+  }
+  if (currencyId === "reforge_bench") {
+    return {
+      id: "reforge_bench",
+      name: "Reforging Bench",
+      shortName: "Reforge",
+      group: "Forgemarks & Bench",
+      description: "Transforms all inscribed Forgemarks and Bloodmarks into Fractured modifiers.",
+      restriction: "Items with at least 1 Forgemark",
+      costExaltEq: 1,
+      accent: "#f97316",
+    };
+  }
+  if (currencyId === "preserved_cranium") {
+    return {
+      id: "preserved_cranium",
+      name: "Preserved Cranium",
+      shortName: "Cranium",
+      group: "Abyssal Bones",
+      description: "Desecrates a Rare Jewel, adding an unrevealed Abyssal modifier.",
+      restriction: "Rare Jewels only",
+      costExaltEq: 30,
+      accent: "#2dd4bf",
+      desecrateCategories: ["jewel"],
+    };
+  }
+  const catMeta = CATALYST_META_FALLBACK[currencyId];
+  if (catMeta) {
+    return {
+      id: currencyId,
+      name: catMeta.name,
+      shortName: catMeta.name.replace(" Catalyst", ""),
+      group: "Catalysts",
+      description: `Adds +5% ${catMeta.name} quality enhancing ${catMeta.tag} modifiers.`,
+      restriction: "Rings, Amulets, and Jewels",
+      costExaltEq: 2,
+      accent: "#c084fc",
+      catalystType: catMeta.type,
+      catalystTag: catMeta.tag,
+    };
+  }
+  return undefined;
+}
+
 function calcTotalCost(currencyId: CurrencyId, omensConsumed: OmenId[]): number {
-  const baseCost = CURRENCY_MAP[currencyId]?.costExaltEq ?? 0;
+  const baseCost = getCurrencyDef(currencyId)?.costExaltEq ?? 0;
   let omenCost = 0;
   for (const o of omensConsumed) {
     omenCost += OMEN_MAP[o]?.costExaltEq ?? 0;
@@ -170,11 +363,27 @@ function calcTotalCost(currencyId: CurrencyId, omensConsumed: OmenId[]): number 
   return Number((baseCost + omenCost).toFixed(2));
 }
 
-function fail(item: CraftedItem, message: string): CraftResult {
+function fail(
+  item: CraftedItem,
+  message: string,
+  errorCode?: string,
+  errorHint?: string
+): CraftResult {
+  const codeMatch = message.match(/^\[([A-Z0-9_]+)\]/);
+  const resolvedCode = errorCode ?? codeMatch?.[1] ?? "CRAFT_ERROR";
+  const fixIdx = message.indexOf("Fix:");
+  const resolvedHint =
+    errorHint ??
+    (fixIdx !== -1
+      ? message.slice(fixIdx + 4).trim()
+      : "Check item rarity, open affix slots, and active Omens.");
+
   return {
     success: false,
     item,
     message,
+    errorCode: resolvedCode,
+    errorHint: resolvedHint,
     omensConsumed: [],
     costExaltEq: 0,
   };
@@ -197,8 +406,12 @@ function pickAndAddMod(
     homogeniseTags?: ModTag[];
     desecratedOnly?: boolean;
     essence?: boolean;
+    fractured?: boolean;
+    bloodforged?: boolean;
     preferHighTier?: boolean;
     forcedModId?: string;
+    weightBoost?: { tag: ModTag; multiplier: number };
+    pool?: ExternalModPool;
   }
 ): RolledModifier | null {
   const maxSlot = getMaxPerSlot(item.rarity);
@@ -220,6 +433,7 @@ function pickAndAddMod(
     requiredTag: options?.requiredTag,
     homogeniseTags: options?.homogeniseTags,
     desecratedOnly: options?.desecratedOnly,
+    pool: options?.pool,
   });
 
   if (options?.forcedModId) {
@@ -249,14 +463,23 @@ function pickAndAddMod(
     }
   }
 
+  const boost = options?.weightBoost;
   const picked = weightedPick(
-    candidates.map((c) => ({ item: c, weight: c.tier.weight }))
+    candidates.map((c) => ({
+      item: c,
+      weight:
+        boost && c.mod.tags.includes(boost.tag)
+          ? c.tier.weight * boost.multiplier
+          : c.tier.weight,
+    }))
   );
   if (!picked) return null;
 
   const rolled = makeRolledModifier(picked.mod, picked.tier, {
     desecrated: options?.desecratedOnly,
     essence: options?.essence,
+    fractured: options?.fractured,
+    bloodforged: options?.bloodforged,
   });
   addRolledMod(item, rolled);
   return rolled;
@@ -265,10 +488,24 @@ function pickAndAddMod(
 function rollDesecratedOptions(
   item: CraftedItem,
   slot: AffixType,
-  excludeModIds: Set<string> = new Set()
+  excludeModIds: Set<string> = new Set(),
+  options?: {
+    lichSource?: "Ulaman" | "Amanamu" | "Kurgal";
+    pool?: ExternalModPool;
+  }
 ): RolledModifier[] {
-  const desecratedCandidates = getEligibleMods(item, slot, { desecratedOnly: true });
-  const fallbackCandidates = getEligibleMods(item, slot);
+  const lichCandidates = options?.lichSource
+    ? getEligibleMods(item, slot, {
+        desecratedOnly: true,
+        lichSource: options.lichSource,
+        pool: options.pool,
+      })
+    : [];
+  const desecratedCandidates = getEligibleMods(item, slot, {
+    desecratedOnly: true,
+    pool: options?.pool,
+  });
+  const fallbackCandidates = getEligibleMods(item, slot, { pool: options?.pool });
 
   // Group eligible tiers by mod.id so we pick 3 distinct modifiers
   const buildModMap = (list: { mod: ModDefinition; tier: ModTier }[]) => {
@@ -289,6 +526,7 @@ function rollDesecratedOptions(
     return map;
   };
 
+  const lichMap = buildModMap(lichCandidates);
   const primaryMap = buildModMap(desecratedCandidates);
   const secondaryMap = buildModMap(fallbackCandidates);
   const chosen: RolledModifier[] = [];
@@ -324,7 +562,11 @@ function rollDesecratedOptions(
     }
   };
 
-  // Prefer fresh desecrated mods, then any desecrated mods, then fallback mods
+  // Prefer targeted Lich desecrated mods, then fresh desecrated mods, then any desecrated mods, then fallback mods
+  if (lichMap.size > 0) {
+    pickFromMap(lichMap, true);
+    pickFromMap(lichMap, false);
+  }
   pickFromMap(primaryMap, true);
   pickFromMap(primaryMap, false);
   pickFromMap(secondaryMap, true);
@@ -398,21 +640,46 @@ const RARE_NAME_PREFIXES = [
 ];
 
 const RARE_NAME_SUFFIXES: Record<ItemSubClass, string[]> = {
-  Bow: ["Arch", "Bane", "Fletcher", "Horn", "Nock", "Reach", "Stinger", "Strike", "Thirst", "Volley"],
-  Crossbow: ["Bolt", "Engine", "Hurler", "Launcher", "Quarrel", "Siege", "Slinger", "Trigger", "Volley"],
-  Quarterstaff: ["Bane", "Branch", "Gnarl", "Pillar", "Pole", "Spire", "Staff", "Stave", "Weaver"],
+  // One-Handed Weapons
+  Claw: ["Bite", "Claw", "Fang", "Gouge", "Nail", "Ripper", "Scratch", "Talon", "Tear"],
+  Dagger: ["Bane", "Barb", "Edge", "Fang", "Needle", "Point", "Razor", "Spike", "Sting"],
   Wand: ["Bane", "Call", "Chant", "Goad", "Horn", "Needle", "Sceptre", "Song", "Spire", "Weaver"],
   "One Hand Sword": ["Bane", "Blade", "Cleaver", "Edge", "Fang", "Reaver", "Render", "Scythe", "Slicer", "Sting"],
+  "One Hand Axe": ["Bane", "Beak", "Bite", "Butcher", "Cleaver", "Edge", "Gnash", "Reaver", "Render", "Slayer"],
+  "One Hand Mace": ["Bane", "Blow", "Breaker", "Crack", "Crusher", "Grinder", "Hammer", "Pounder", "Smasher"],
+  Sceptre: ["Bane", "Call", "Chant", "Crozier", "Goad", "Rod", "Sceptre", "Spire", "Star"],
+  Spear: ["Barb", "Fang", "Impaler", "Lance", "Needle", "Pike", "Point", "Skewer", "Spike", "Sting"],
+  Flail: ["Bane", "Chain", "Crusher", "Lash", "Scourge", "Smasher", "Strike", "Thrash", "Whip"],
+  // Two-Handed Weapons
+  Bow: ["Arch", "Bane", "Fletcher", "Horn", "Nock", "Reach", "Stinger", "Strike", "Thirst", "Volley"],
+  Staff: ["Bane", "Branch", "Call", "Chant", "Gnarl", "Pillar", "Spire", "Staff", "Stave", "Weaver"],
+  "Two Hand Sword": ["Bane", "Blade", "Brand", "Claymore", "Cleaver", "Edge", "Reaver", "Render", "Scythe", "Slayer"],
+  "Two Hand Axe": ["Bane", "Beak", "Butcher", "Cleaver", "Executioner", "Gnash", "Reaver", "Render", "Slayer"],
   "Two Hand Mace": ["Bane", "Breaker", "Crusher", "Grinder", "Hammer", "Maul", "Pounder", "Roar", "Smasher"],
+  Quarterstaff: ["Bane", "Branch", "Gnarl", "Pillar", "Pole", "Spire", "Staff", "Stave", "Weaver"],
+  Crossbow: ["Bolt", "Engine", "Hurler", "Launcher", "Quarrel", "Siege", "Slinger", "Trigger", "Volley"],
+  Trap: ["Clasp", "Fang", "Jaws", "Maw", "Noose", "Snare", "Spike", "Spring", "Vise"],
+  Talisman: ["Charm", "Fetish", "Heart", "Idol", "Omen", "Relic", "Sigil", "Talisman", "Totem"],
+  // Off-hand
+  Quiver: ["Arrow", "Barb", "Dart", "Feather", "Flight", "Nock", "Quill", "Shaft", "Spike", "Sting"],
+  "Tower Shield": ["Aegis", "Bastion", "Bulwark", "Crest", "Guard", "Keep", "Rampart", "Refuge", "Wall", "Ward"],
+  Targe: ["Aegis", "Badge", "Bulwark", "Crest", "Guard", "Keeper", "Mark", "Shield", "Ward"],
+  Buckler: ["Aegis", "Circle", "Crest", "Disc", "Guard", "Parry", "Rim", "Shield", "Ward"],
+  "Crest Shield": ["Aegis", "Bastion", "Crest", "Emblem", "Guard", "Keep", "Sanctuary", "Ward"],
+  Focus: ["Aegis", "Chalice", "Eye", "Gaze", "Heart", "Idol", "Lantern", "Orb", "Relic", "Ward"],
+  // Armour
   "Body Armour": ["Carapace", "Cloak", "Coat", "Hide", "Jack", "Mantle", "Pelt", "Sanctuary", "Shell", "Shroud"],
   Helmet: ["Brow", "Cowl", "Crest", "Crown", "Dome", "Guise", "Horn", "Keep", "Mask", "Visage"],
   Gloves: ["Claw", "Clutch", "Fingers", "Fist", "Grasp", "Grip", "Hold", "Knuckle", "Mitts", "Touch"],
   Boots: ["Goad", "Hoof", "Pace", "Spur", "Stalkers", "Stride", "Track", "Tread", "Turn", "Walk"],
+  // Jewellery
   Ring: ["Band", "Circle", "Coil", "Finger", "Gyre", "Hold", "Knot", "Loop", "Nail", "Spiral", "Turn", "Whorl"],
   Amulet: ["Beads", "Choker", "Clasp", "Collar", "Gorget", "Heart", "Locket", "Noose", "Pendant", "Talisman", "Torc"],
   Belt: ["Bind", "Buckle", "Clasp", "Cord", "Girdle", "Lash", "Leash", "Lock", "Shackle", "Snare", "Strap", "Tether"],
-  Quiver: ["Arrow", "Barb", "Dart", "Feather", "Flight", "Nock", "Quill", "Shaft", "Spike", "Sting"],
-  Focus: ["Aegis", "Chalice", "Eye", "Gaze", "Heart", "Idol", "Lantern", "Orb", "Relic", "Ward"],
+  // Endgame / Jewels
+  Jewel: ["Eye", "Facet", "Gem", "Glimmer", "Heart", "Lustre", "Prism", "Shard", "Spark", "Star"],
+  Waystone: ["Beacon", "Compass", "Key", "Path", "Pillar", "Portal", "Rift", "Sigil", "Way"],
+  Tablet: ["Chronicle", "Decree", "Edict", "Glyph", "Inscription", "Omen", "Script", "Slate", "Tablet"],
 };
 
 const VAAL_ENCHANTS: Record<ItemCategory, string[]> = {
@@ -443,6 +710,24 @@ const VAAL_ENCHANTS: Record<ItemCategory, string[]> = {
     "+20 to Maximum Energy Shield",
     "8% increased Cast Speed",
     "+12% to Chaos Resistance",
+  ],
+  jewel: [
+    "Corrupted Blood cannot be inflicted on you",
+    "6% increased Maximum Energy Shield",
+    "+8% to All Elemental Resistances",
+    "10% increased Critical Hit Chance",
+    "5% increased Attack and Cast Speed",
+  ],
+  waystone: [
+    "25% increased Quantity of Items found in this Area",
+    "20% increased Pack Size",
+    "Area contains an additional Essence",
+    "Area contains an additional Breach",
+  ],
+  tablet: [
+    "20% increased Effect of Precursor Tablet Modifiers",
+    "Affected Maps have +15% increased Pack Size",
+    "Affected Maps contain an additional Shrine",
   ],
 };
 
@@ -492,6 +777,17 @@ export function formatModifierText(template: string, values: number[]): string {
   });
 }
 
+export function formatTierLabel(
+  mod: Pick<RolledModifier, "tier" | "totalTiers">,
+  mode: TierDisplayMode
+): string {
+  if (mode === "coe") {
+    return `T${mod.tier}`;
+  }
+  const total = mod.totalTiers ?? 6;
+  return `T${Math.max(1, total - mod.tier + 1)}`;
+}
+
 export function generateRareName(subClass: ItemSubClass): string {
   const prefix =
     RARE_NAME_PREFIXES[Math.floor(Math.random() * RARE_NAME_PREFIXES.length)] ?? "Dread";
@@ -499,6 +795,46 @@ export function generateRareName(subClass: ItemSubClass): string {
   const suffix =
     suffixPool[Math.floor(Math.random() * suffixPool.length)] ?? "Relic";
   return `${prefix} ${suffix}`;
+}
+
+export function applyAnoint(
+  item: CraftedItem,
+  notable: AnointNotable
+): CraftResult {
+  if (item.corrupted) {
+    return fail(
+      item,
+      `[ITEM_CORRUPTED] Cannot anoint Corrupted ${item.base.name} with "${notable.name}". Fix: Reset to a fresh base or restore an uncorrupted snapshot before anointing.`,
+      "ITEM_CORRUPTED",
+      "Reset to a fresh base or restore an uncorrupted snapshot before anointing."
+    );
+  }
+  if (item.base.subClass !== "Amulet") {
+    return fail(
+      item,
+      `[ANOINT_INVALID_BASE] Delirium Liquid Emotions can only anoint Amulets (current: ${item.base.name} is "${item.base.subClass}"). Fix: Switch to an Amulet base to apply "${notable.name}".`,
+      "ANOINT_INVALID_BASE",
+      "Switch to an Amulet base to apply a Delirium Anoint."
+    );
+  }
+
+  const next = cloneItem(item);
+  const replaced = next.anoint?.name;
+  next.anoint = {
+    ...notable,
+    emotions: [...notable.emotions] as [string, string, string],
+    effects: [...notable.effects],
+  };
+
+  return {
+    success: true,
+    item: next,
+    message: replaced
+      ? `Replaced Anoint "${replaced}" with "${notable.name}" (${notable.emotions.join(" + ")}).`
+      : `Anointed "${notable.name}" (${notable.emotions.join(" + ")}).`,
+    omensConsumed: [],
+    costExaltEq: 0,
+  };
 }
 
 export function getEligibleMods(
@@ -509,9 +845,15 @@ export function getEligibleMods(
     requiredTag?: ModTag;
     homogeniseTags?: ModTag[];
     desecratedOnly?: boolean;
+    lichSource?: "Ulaman" | "Amanamu" | "Kurgal";
+    pool?: ExternalModPool;
   }
 ): { mod: ModDefinition; tier: ModTier }[] {
-  const pool = options?.desecratedOnly ? DESECRATED_MOD_POOL : MOD_POOL;
+  const pool = resolveModPool(
+    item.base.subClass,
+    Boolean(options?.desecratedOnly),
+    options?.pool
+  );
   const existingGroups = new Set<string>([
     ...item.prefixes.map((m) => m.group),
     ...item.suffixes.map((m) => m.group),
@@ -523,6 +865,7 @@ export function getEligibleMods(
     if (!mod.applicableTo.includes(item.base.subClass)) continue;
     if (slot && mod.type !== slot) continue;
     if (existingGroups.has(mod.group)) continue;
+    if (options?.lichSource && mod.lichSource !== options.lichSource) continue;
     if (options?.requiredTag && !mod.tags.includes(options.requiredTag)) continue;
     if (
       options?.homogeniseTags &&
@@ -545,13 +888,14 @@ export function getEligibleMods(
 export function applyCurrency(
   item: CraftedItem,
   currencyId: CurrencyId,
-  activeOmens: OmenId[]
+  activeOmens: OmenId[],
+  pool?: ExternalModPool
 ): CraftResult {
-  const currency = CURRENCY_MAP[currencyId];
+  const currency = getCurrencyDef(currencyId);
   if (!currency) {
     return fail(
       item,
-      `[UNKNOWN_CURRENCY] Unrecognized currency ID "${currencyId}". Fix: Select a valid orb, essence, or Abyssal bone from the currency workbench.`
+      `[UNKNOWN_CURRENCY] Unrecognized currency ID "${currencyId}". Fix: Select a valid orb, essence, catalyst, forgemark, or Abyssal bone from the currency workbench.`
     );
   }
 
@@ -573,7 +917,8 @@ export function applyCurrency(
   if (item.corrupted) {
     return fail(
       item,
-      `[CORRUPTED_ITEM] Cannot apply ${currency.name} to a Corrupted ${item.base.name}. Fix: Click "Reset to Base" to start a fresh Normal craft, or restore an earlier snapshot from the Crafting Log.`
+      `[ITEM_CORRUPTED] Cannot apply ${currency.name} to a Corrupted ${item.base.name}. Fix: Click "Reset to Base" to start a fresh Normal craft, or restore an earlier snapshot from the Crafting Log.`,
+      "ITEM_CORRUPTED"
     );
   }
 
@@ -604,7 +949,7 @@ export function applyCurrency(
       );
     }
     next.rarity = "Magic";
-    const added = pickAndAddMod(next, undefined, { minIlvl });
+    const added = pickAndAddMod(next, undefined, { minIlvl, pool });
     if (!added) {
       return fail(
         item,
@@ -643,7 +988,7 @@ export function applyCurrency(
         `[MAGIC_SLOTS_FULL] Magic ${item.base.name} already has 1 Prefix and 1 Suffix (max 2 affixes). Fix: Apply a Regal Orb or Normal Essence to upgrade to Rare, or an Orb of Annulment to free a slot.`
       );
     }
-    const added = pickAndAddMod(next, undefined, { minIlvl });
+    const added = pickAndAddMod(next, undefined, { minIlvl, pool });
     if (!added) {
       return fail(
         item,
@@ -689,7 +1034,7 @@ export function applyCurrency(
 
     const addedList: RolledModifier[] = [];
     for (const targetSlot of plan) {
-      const m = pickAndAddMod(next, targetSlot);
+      const m = pickAndAddMod(next, targetSlot, { pool });
       if (m) addedList.push(m);
     }
 
@@ -748,6 +1093,7 @@ export function applyCurrency(
     const added = pickAndAddMod(next, forcedSlot, {
       minIlvl,
       homogeniseTags,
+      pool,
     });
     if (!added) {
       return fail(
@@ -770,7 +1116,7 @@ export function applyCurrency(
   }
 
   // -------------------------------------------------------------------------
-  // Exalted / Greater / Perfect (+ Exaltation Omens)
+  // Exalted / Greater / Perfect (+ Exaltation Omens & Catalysing Exaltation)
   // -------------------------------------------------------------------------
   if (
     currencyId === "exalted" ||
@@ -819,6 +1165,16 @@ export function applyCurrency(
       }
     }
 
+    let weightBoost: { tag: ModTag; multiplier: number } | undefined;
+    let catalystNote = "";
+    if (hasOmen("catalysing_exaltation") && next.catalyst && next.catalyst.quality > 0) {
+      const mult = 1 + next.catalyst.quality * 0.25;
+      weightBoost = { tag: next.catalyst.tag, multiplier: mult };
+      catalystNote = ` (consumed ${next.catalyst.quality}% ${next.catalyst.name} for ${mult.toFixed(2)}x "${next.catalyst.tag}" weight)`;
+      next.catalyst = undefined;
+      omensConsumed.push("catalysing_exaltation");
+    }
+
     const count = hasOmen("greater_exaltation") ? 2 : 1;
     if (count === 2) {
       omensConsumed.push("greater_exaltation");
@@ -829,6 +1185,8 @@ export function applyCurrency(
       const m = pickAndAddMod(next, forcedSlot, {
         minIlvl,
         homogeniseTags,
+        weightBoost,
+        pool,
       });
       if (m) addedList.push(m);
     }
@@ -851,7 +1209,7 @@ export function applyCurrency(
     return {
       success: true,
       item: next,
-      message: `Exalted ${summary}.`,
+      message: `Exalted ${summary}${catalystNote}.`,
       omensConsumed,
       costExaltEq: calcTotalCost(currencyId, omensConsumed),
     };
@@ -926,7 +1284,7 @@ export function applyCurrency(
     }
 
     // Add 1 new modifier in any open slot
-    const added = pickAndAddMod(next, undefined, { minIlvl });
+    const added = pickAndAddMod(next, undefined, { minIlvl, pool });
     if (!added) {
       return fail(
         item,
@@ -1042,9 +1400,42 @@ export function applyCurrency(
   }
 
   // -------------------------------------------------------------------------
-  // Divine Orb (+ Omen of the Blessed)
+  // Divine Orb (+ Omen of the Blessed, Omen of Sanctification)
   // -------------------------------------------------------------------------
   if (currencyId === "divine") {
+    if (hasOmen("sanctification")) {
+      if (next.rarity !== "Rare") {
+        return fail(
+          item,
+          `[INVALID_RARITY] Omen of Sanctification with Divine Orb requires a Rare item (current: ${next.rarity}). Fix: Upgrade ${item.base.name} to Rare first, or disable Omen of Sanctification.`,
+          "INVALID_RARITY"
+        );
+      }
+      const rerollable = [...next.prefixes, ...next.suffixes].filter((m) => !m.fractured);
+      if (rerollable.length === 0) {
+        return fail(
+          item,
+          `[NO_DIVINABLE_MODS] Omen of Sanctification requires at least 1 non-fractured explicit modifier (current: ${next.prefixes.length}P / ${next.suffixes.length}S). Fix: Add explicit modifiers before sanctifying.`,
+          "NO_DIVINABLE_MODS"
+        );
+      }
+      omensConsumed.push("sanctification");
+      for (const m of next.prefixes) {
+        if (!m.fractured) m.rolledValues = rollSanctifiedValues(m.ranges);
+      }
+      for (const m of next.suffixes) {
+        if (!m.fractured) m.rolledValues = rollSanctifiedValues(m.ranges);
+      }
+      next.sanctified = true;
+      return {
+        success: true,
+        item: next,
+        message: `Sanctified ${next.customName}! Rerolled ${rerollable.length} modifier(s) with an expanded 0.8x–1.2x multiplier.`,
+        omensConsumed,
+        costExaltEq: calcTotalCost(currencyId, omensConsumed),
+      };
+    }
+
     if (hasOmen("blessed")) {
       if (
         !next.implicitRolled ||
@@ -1128,6 +1519,209 @@ export function applyCurrency(
   }
 
   // -------------------------------------------------------------------------
+  // Forgemarks & Bloodmark
+  // -------------------------------------------------------------------------
+  if (
+    currencyId === "forgemark" ||
+    currencyId === "greater_forgemark" ||
+    currencyId === "perfect_forgemark" ||
+    currencyId === "bloodmark"
+  ) {
+    const hasFractured = [...next.prefixes, ...next.suffixes].some((m) => m.fractured);
+    if (hasFractured) {
+      return fail(
+        item,
+        `[FORGEMARK_BLOCKED_FRACTURED] Cannot inscribe ${currency.name} onto ${item.base.name} because it already has a Fractured modifier. Fix: Use an unfractured base (or click "Reset to Base") before applying Forgemarks or Bloodmarks.`,
+        "FORGEMARK_BLOCKED_FRACTURED",
+        "Use an unfractured base before applying Forgemarks or Bloodmarks."
+      );
+    }
+
+    const currentMarks = next.forgemarks ?? [];
+    if (currencyId === "bloodmark") {
+      const hasBloodmark =
+        currentMarks.some((f) => f.tier === "bloodmark") ||
+        [...next.prefixes, ...next.suffixes].some((m) => m.bloodforged);
+      if (hasBloodmark) {
+        return fail(
+          item,
+          `[BLOODMARK_LIMIT_REACHED] ${item.base.name} already has a Bloodmark inscribed (max 1 Bloodmark per item). Fix: Apply standard Forgemarks or take the item to the Reforging Bench.`,
+          "BLOODMARK_LIMIT_REACHED",
+          "Maximum 1 Bloodmark per item; use the Reforging Bench to transform it."
+        );
+      }
+    }
+
+    if (currentMarks.length >= 6) {
+      return fail(
+        item,
+        `[FORGEMARK_LIMIT_REACHED] ${item.base.name} already has ${currentMarks.length}/6 pending Forgemarks. Fix: Use the Reforging Bench to transform them into Fractured modifiers.`,
+        "FORGEMARK_LIMIT_REACHED",
+        "Use the Reforging Bench to transform pending Forgemarks."
+      );
+    }
+
+    const tier: ForgemarkEntry["tier"] =
+      currencyId === "bloodmark"
+        ? "bloodmark"
+        : currencyId === "perfect_forgemark"
+          ? "perfect"
+          : currencyId === "greater_forgemark"
+            ? "greater"
+            : "normal";
+
+    const entryMinIlvl =
+      currency.minModIlvl ??
+      (tier === "bloodmark" || tier === "perfect" ? 50 : tier === "greater" ? 35 : 1);
+
+    const entry: ForgemarkEntry = {
+      id: `fm_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`,
+      tier,
+      minModIlvl: entryMinIlvl,
+      label: currency.name,
+    };
+
+    next.forgemarks = [...currentMarks, entry];
+
+    return {
+      success: true,
+      item: next,
+      message: `Inscribed ${currency.name} (ilvl ${entryMinIlvl}+) onto ${next.base.name} (${next.forgemarks.length} pending). Use the Reforging Bench to fracture.`,
+      omensConsumed,
+      costExaltEq: calcTotalCost(currencyId, omensConsumed),
+    };
+  }
+
+  // -------------------------------------------------------------------------
+  // Reforging Bench (Transforms pending Forgemarks/Bloodmarks into Fractured mods)
+  // -------------------------------------------------------------------------
+  if (currencyId === "reforge_bench") {
+    const pending = next.forgemarks ?? [];
+    if (pending.length === 0) {
+      return fail(
+        item,
+        `[NO_FORGEMARKS_TO_REFORGE] ${item.base.name} has no pending Forgemarks or Bloodmarks to reforge. Fix: Apply at least one Forgemark, Greater/Perfect Forgemark, or Bloodmark first.`,
+        "NO_FORGEMARKS_TO_REFORGE",
+        "Apply at least one Forgemark or Bloodmark before using the Reforging Bench."
+      );
+    }
+
+    if (next.rarity !== "Rare") {
+      next.rarity = "Rare";
+      next.customName = generateRareName(next.base.subClass);
+    }
+
+    const forgedMods: RolledModifier[] = [];
+    for (const mark of pending) {
+      if (next.prefixes.length >= 3 && next.suffixes.length >= 3) break;
+      const isBlood = mark.tier === "bloodmark";
+      const rolled = pickAndAddMod(next, undefined, {
+        minIlvl: mark.minModIlvl,
+        fractured: true,
+        bloodforged: isBlood,
+        preferHighTier: isBlood,
+        pool,
+      });
+      if (rolled) {
+        forgedMods.push(rolled);
+      }
+    }
+
+    if (forgedMods.length === 0) {
+      return fail(
+        item,
+        `[NO_ELIGIBLE_MODS] Reforging Bench could not transform any Forgemarks on ${item.base.name} (slots: ${next.prefixes.length}P/${next.suffixes.length}S, ilvl ${item.ilvl}). Fix: Free an affix slot with Annulment or increase Item Level to meet Forgemark min ilvl.`,
+        "NO_ELIGIBLE_MODS",
+        "Free an affix slot or increase Item Level to meet Forgemark requirements."
+      );
+    }
+
+    next.forgemarks = [];
+
+    const summary = forgedMods
+      .map(
+        (m) =>
+          `${m.bloodforged ? "Bloodforged " : "Fractured "}T${m.tier} ${m.type} "${formatModifierText(m.template, m.rolledValues)}"`
+      )
+      .join(", ");
+
+    return {
+      success: true,
+      item: next,
+      message: `Reforging Bench forged ${forgedMods.length} modifier(s): ${summary}.`,
+      omensConsumed,
+      costExaltEq: calcTotalCost(currencyId, omensConsumed),
+    };
+  }
+
+  // -------------------------------------------------------------------------
+  // Breach Catalysts (Rings, Amulets, Jewels)
+  // -------------------------------------------------------------------------
+  if (currencyId.startsWith("catalyst_")) {
+    const allowedSubClasses: ItemSubClass[] = ["Ring", "Amulet", "Jewel"];
+    if (!allowedSubClasses.includes(next.base.subClass)) {
+      return fail(
+        item,
+        `[CATALYST_INVALID_BASE] ${currency.name} can only be applied to Rings, Amulets, or Jewels (current: ${next.base.name} is "${next.base.subClass}"). Fix: Switch to a Ring, Amulet, or Jewel base.`,
+        "CATALYST_INVALID_BASE",
+        "Switch to a Ring, Amulet, or Jewel base to apply Breach Catalysts."
+      );
+    }
+
+    const fallbackCat = CATALYST_META_FALLBACK[currencyId];
+    const catalystType: CatalystType =
+      currency.catalystType ?? fallbackCat?.type ?? "flesh";
+    const catalystTag: ModTag =
+      currency.catalystTag ?? fallbackCat?.tag ?? "life";
+    const catalystName = currency.name || fallbackCat?.name || "Catalyst";
+    const isBreachRing =
+      next.base.id === "breach_ring" || /breach\s+ring/i.test(next.base.name);
+    const maxQuality = isBreachRing ? 50 : 20;
+
+    if (next.catalyst && next.catalyst.type === catalystType) {
+      if (next.catalyst.quality >= maxQuality) {
+        return fail(
+          item,
+          `[CATALYST_MAX_QUALITY] ${next.base.name} is already at maximum +${maxQuality}% ${catalystName} quality. Fix: Pair with Omen of Catalysing Exaltation + Exalted Orb to consume the quality for boosted "${catalystTag}" odds, or switch to a different Catalyst.`,
+          "CATALYST_MAX_QUALITY",
+          "Use Omen of Catalysing Exaltation with an Exalted Orb or switch Catalysts."
+        );
+      }
+      next.catalyst = {
+        ...next.catalyst,
+        quality: Math.min(maxQuality, next.catalyst.quality + 5),
+        maxQuality,
+      };
+      return {
+        success: true,
+        item: next,
+        message: `Increased ${catalystName} quality to +${next.catalyst.quality}%/${maxQuality}% ("${catalystTag}" modifiers).`,
+        omensConsumed,
+        costExaltEq: calcTotalCost(currencyId, omensConsumed),
+      };
+    }
+
+    const prevName = next.catalyst?.name;
+    next.catalyst = {
+      type: catalystType,
+      name: catalystName,
+      tag: catalystTag,
+      quality: 5,
+      maxQuality,
+    };
+
+    return {
+      success: true,
+      item: next,
+      message: prevName
+        ? `Switched from ${prevName} to ${catalystName} (+5%/${maxQuality}%, "${catalystTag}" modifiers).`
+        : `Applied ${catalystName} (+5%/${maxQuality}%, "${catalystTag}" modifiers).`,
+      omensConsumed,
+      costExaltEq: calcTotalCost(currencyId, omensConsumed),
+    };
+  }
+
+  // -------------------------------------------------------------------------
   // Artificer's Orb
   // -------------------------------------------------------------------------
   if (currencyId === "artificer") {
@@ -1176,10 +1770,61 @@ export function applyCurrency(
     };
   }
 
+  // Helper for Omen of Putrefaction (replaces all non-fractured mods with up to 6 Desecrated mods & corrupts)
+  const applyPutrefaction = (): CraftResult => {
+    omensConsumed.push("putrefaction");
+    if (next.rarity !== "Rare") {
+      next.rarity = "Rare";
+      next.customName = generateRareName(next.base.subClass);
+    }
+    next.prefixes = next.prefixes.filter((m) => m.fractured);
+    next.suffixes = next.suffixes.filter((m) => m.fractured);
+
+    const added: RolledModifier[] = [];
+    while (next.prefixes.length < 3 || next.suffixes.length < 3) {
+      const targetSlot: AffixType | undefined =
+        next.prefixes.length < 3 && next.suffixes.length < 3
+          ? undefined
+          : next.prefixes.length < 3
+            ? "prefix"
+            : "suffix";
+
+      let rolled = pickAndAddMod(next, targetSlot, {
+        desecratedOnly: true,
+        pool,
+      });
+      if (!rolled) {
+        // Fall back to regular pool marked as desecrated if desecrated pool is exhausted
+        rolled = pickAndAddMod(next, targetSlot, {
+          desecratedOnly: false,
+          pool,
+        });
+        if (rolled) {
+          rolled.desecrated = true;
+        }
+      }
+      if (!rolled) break;
+      added.push(rolled);
+    }
+
+    next.corrupted = true;
+    return {
+      success: true,
+      item: next,
+      message: `Omen of Putrefaction! Replaced all non-fractured modifiers with ${added.length} Desecrated modifier(s) (${next.prefixes.length}P / ${next.suffixes.length}S) and Corrupted ${next.base.name}.`,
+      omensConsumed,
+      costExaltEq: calcTotalCost(currencyId, omensConsumed),
+    };
+  };
+
   // -------------------------------------------------------------------------
-  // Vaal Orb (+ Omen of Corruption)
+  // Vaal Orb (+ Omen of Corruption, Omen of Putrefaction)
   // -------------------------------------------------------------------------
   if (currencyId === "vaal") {
+    if (hasOmen("putrefaction")) {
+      return applyPutrefaction();
+    }
+
     const guaranteedChange = hasOmen("corruption");
     if (guaranteedChange) {
       omensConsumed.push("corruption");
@@ -1202,8 +1847,8 @@ export function applyCurrency(
     }
 
     if (chosen === "enchant") {
-      const pool = VAAL_ENCHANTS[next.base.category] ?? VAAL_ENCHANTS.armour;
-      const enchant = pool[Math.floor(Math.random() * pool.length)]!;
+      const enchantPool = VAAL_ENCHANTS[next.base.category] ?? VAAL_ENCHANTS.armour;
+      const enchant = enchantPool[Math.floor(Math.random() * enchantPool.length)]!;
       next.enchant = enchant;
       return {
         success: true,
@@ -1247,7 +1892,7 @@ export function applyCurrency(
             currentRemovable[Math.floor(Math.random() * currentRemovable.length)]!;
           if (pick.slot === "prefix") next.prefixes.splice(pick.index, 1);
           else next.suffixes.splice(pick.index, 1);
-          pickAndAddMod(next, pick.slot);
+          pickAndAddMod(next, pick.slot, { pool });
         }
         return {
           success: true,
@@ -1259,8 +1904,8 @@ export function applyCurrency(
       }
 
       // If Normal or all fractured, apply a Vaal enchant instead
-      const pool = VAAL_ENCHANTS[next.base.category] ?? VAAL_ENCHANTS.armour;
-      const enchant = pool[Math.floor(Math.random() * pool.length)]!;
+      const enchantPool = VAAL_ENCHANTS[next.base.category] ?? VAAL_ENCHANTS.armour;
+      const enchant = enchantPool[Math.floor(Math.random() * enchantPool.length)]!;
       next.enchant = enchant;
       return {
         success: true,
@@ -1339,6 +1984,7 @@ export function applyCurrency(
       forcedModId: currency.essenceModId,
       essence: true,
       preferHighTier: true,
+      pool,
     });
 
     if (!added) {
@@ -1375,6 +2021,7 @@ export function applyCurrency(
       requiredTag: currency.essenceTag,
       forcedModId: currency.essenceModId,
       essence: true,
+      pool,
     });
 
     if (!added) {
@@ -1394,12 +2041,14 @@ export function applyCurrency(
   }
 
   // -------------------------------------------------------------------------
-  // Abyssal Bones (Preserved Jawbone / Rib / Collarbone)
+  // Abyssal Bones (Preserved Jawbone / Rib / Collarbone / Cranium)
+  // (+ Sovereign / Liege / Blackblooded / Putrefaction / Abyssal Echoes)
   // -------------------------------------------------------------------------
   if (
     currencyId === "preserved_jawbone" ||
     currencyId === "preserved_rib" ||
-    currencyId === "preserved_collarbone"
+    currencyId === "preserved_collarbone" ||
+    currencyId === "preserved_cranium"
   ) {
     if (
       currency.desecrateCategories &&
@@ -1410,12 +2059,19 @@ export function applyCurrency(
           ? "Preserved Jawbone (Weapon/Quiver)"
           : next.base.category === "armour"
             ? "Preserved Rib (Armour)"
-            : "Preserved Collarbone (Jewellery)";
+            : next.base.category === "jewel"
+              ? "Preserved Cranium (Jewel)"
+              : "Preserved Collarbone (Jewellery)";
       return fail(
         item,
         `[INVALID_BONE_CATEGORY] ${currency.name} only works on ${currency.desecrateCategories.join(" / ")} items (current: ${next.base.name} is "${next.base.category}"). Fix: Use ${recommendedBone} instead.`
       );
     }
+
+    if (hasOmen("putrefaction")) {
+      return applyPutrefaction();
+    }
+
     if (next.rarity !== "Rare") {
       return fail(
         item,
@@ -1461,12 +2117,27 @@ export function applyCurrency(
       slot = openSlots[Math.floor(Math.random() * openSlots.length)]!;
     }
 
+    let lichSource: "Ulaman" | "Amanamu" | "Kurgal" | undefined;
+    if (hasOmen("sovereign")) {
+      lichSource = "Ulaman";
+      omensConsumed.push("sovereign");
+    } else if (hasOmen("liege")) {
+      lichSource = "Amanamu";
+      omensConsumed.push("liege");
+    } else if (hasOmen("blackblooded")) {
+      lichSource = "Kurgal";
+      omensConsumed.push("blackblooded");
+    }
+
     const rerollsLeft = hasOmen("abyssal_echoes") ? 1 : 0;
     if (rerollsLeft > 0) {
       omensConsumed.push("abyssal_echoes");
     }
 
-    const options = rollDesecratedOptions(next, slot);
+    const options = rollDesecratedOptions(next, slot, new Set(), {
+      lichSource,
+      pool,
+    });
     if (options.length === 0) {
       return fail(
         item,
@@ -1481,10 +2152,11 @@ export function applyCurrency(
       boneName: currency.name,
     };
 
+    const lichNote = lichSource ? ` (${lichSource} Lich)` : "";
     return {
       success: true,
       item: next,
-      message: `Inscribed ${currency.name} (${slot}). Choose 1 of ${options.length} Desecrated modifiers at the Well of Souls${rerollsLeft > 0 ? " (1 Abyssal Echoes reroll available)" : ""}.`,
+      message: `Inscribed ${currency.name} (${slot}${lichNote}). Choose 1 of ${options.length} Desecrated modifiers at the Well of Souls${rerollsLeft > 0 ? " (1 Abyssal Echoes reroll available)" : ""}.`,
       omensConsumed,
       costExaltEq: calcTotalCost(currencyId, omensConsumed),
     };
@@ -1503,7 +2175,7 @@ export function revealDesecratedChoice(
   if (!item.unrevealedDesecrated) {
     return fail(
       item,
-      `[NO_PENDING_DESECRATION] No unrevealed Desecrated modifier is pending on ${item.base.name}. Fix: Apply an Abyssal Bone (Preserved Jawbone, Rib, or Collarbone) to a Rare item with an open affix slot first.`
+      `[NO_PENDING_DESECRATION] No unrevealed Desecrated modifier is pending on ${item.base.name}. Fix: Apply an Abyssal Bone (Preserved Jawbone, Rib, Collarbone, or Cranium) to a Rare item with an open affix slot first.`
     );
   }
   const { options, boneName } = item.unrevealedDesecrated;
@@ -1529,7 +2201,10 @@ export function revealDesecratedChoice(
   };
 }
 
-export function rerollDesecratedChoices(item: CraftedItem): CraftResult {
+export function rerollDesecratedChoices(
+  item: CraftedItem,
+  pool?: ExternalModPool
+): CraftResult {
   if (!item.unrevealedDesecrated) {
     return fail(
       item,
@@ -1546,10 +2221,14 @@ export function rerollDesecratedChoices(item: CraftedItem): CraftResult {
   const next = cloneItem(item);
   const prev = next.unrevealedDesecrated!;
   const excludeIds = new Set(prev.options.map((o) => o.modId));
-  const freshOptions = rollDesecratedOptions(next, prev.slot, excludeIds);
+  const freshOptions = rollDesecratedOptions(next, prev.slot, excludeIds, { pool });
 
   if (freshOptions.length === 0) {
-    return fail(item, "Could not generate alternate Desecrated choices.");
+    return fail(
+      item,
+      `[NO_DESECRATED_POOL] Could not generate alternate Desecrated choices for ${next.base.name}. Fix: Select one of the existing Well of Souls choices.`,
+      "NO_DESECRATED_POOL"
+    );
   }
 
   next.unrevealedDesecrated = {
@@ -1588,7 +2267,8 @@ export function calculateModOdds(
   ilvl: number,
   targetModId: string,
   existingModGroups: string[],
-  slotFilter?: AffixType
+  slotFilter?: AffixType,
+  externalPool?: ExternalModPool
 ): {
   modChancePct: number;
   t1ChancePct: number;
@@ -1597,8 +2277,10 @@ export function calculateModOdds(
   modWeight: number;
   t1Weight: number;
 } {
-  const isDesecratedTarget = DESECRATED_MOD_POOL.some((m) => m.id === targetModId);
-  const pool = isDesecratedTarget ? DESECRATED_MOD_POOL : MOD_POOL;
+  const isDesecratedTarget =
+    (externalPool?.desecratedMods?.some((m) => m.id === targetModId) ?? false) ||
+    DESECRATED_MOD_POOL.some((m) => m.id === targetModId);
+  const pool = resolveModPool(base.subClass, isDesecratedTarget, externalPool);
   const blockedGroups = new Set(existingModGroups);
 
   let totalWeight = 0;
@@ -1878,3 +2560,273 @@ export function computeItemSummary(
 
   return summary.slice(0, 5);
 }
+
+export function computeAugmentedBaseStats(
+  item: CraftedItem
+): ComputedBaseStatLine[] {
+  const lines: ComputedBaseStatLine[] = [];
+  const handledKeys = new Set<string>();
+
+  // Gather local modifier lines from explicit/fractured/desecrated/essence/bloodforged mods, enchant, and socketed runes
+  const localModLines: string[] = [];
+  if (item.enchant) {
+    localModLines.push(item.enchant);
+  }
+  for (const m of [...item.prefixes, ...item.suffixes]) {
+    localModLines.push(formatModifierText(m.template, m.rolledValues));
+  }
+  for (const rune of item.socketedRunes) {
+    if (!rune) continue;
+    localModLines.push(
+      item.base.category === "weapon" ? rune.weaponEffect : rune.armourEffect
+    );
+  }
+
+  // Weapon top-line stats
+  if (item.base.category === "weapon") {
+    const basePhys = parseRangeStat(item.base.stats["Physical Damage"]);
+    const baseAps = parseSingleNumber(item.base.stats["Attacks per Second"]);
+    const baseCrit = parseSingleNumber(item.base.stats["Critical Hit Chance"]);
+
+    let flatPhysMin = 0;
+    let flatPhysMax = 0;
+    let incPhys = 0;
+    let fireMin = 0;
+    let fireMax = 0;
+    let coldMin = 0;
+    let coldMax = 0;
+    let lightMin = 0;
+    let lightMax = 0;
+    let chaosMin = 0;
+    let chaosMax = 0;
+    let incAps = 0;
+    let flatCrit = 0;
+    let incCrit = 0;
+
+    for (const line of localModLines) {
+      const lower = line.toLowerCase();
+
+      const addDmg = lower.match(
+        /adds\s+(\d+(?:\.\d+)?)\s+to\s+(\d+(?:\.\d+)?)\s+(physical|fire|cold|lightning|chaos)\s+damage/
+      );
+      if (addDmg) {
+        const lo = parseFloat(addDmg[1]!);
+        const hi = parseFloat(addDmg[2]!);
+        const kind = addDmg[3]!;
+        if (kind === "physical") {
+          flatPhysMin += lo;
+          flatPhysMax += hi;
+        } else if (kind === "fire") {
+          fireMin += lo;
+          fireMax += hi;
+        } else if (kind === "cold") {
+          coldMin += lo;
+          coldMax += hi;
+        } else if (kind === "lightning") {
+          lightMin += lo;
+          lightMax += hi;
+        } else if (kind === "chaos") {
+          chaosMin += lo;
+          chaosMax += hi;
+        }
+        continue;
+      }
+
+      const physPct = lower.match(/(\d+(?:\.\d+)?)%\s+increased\s+physical\s+damage/);
+      if (physPct) {
+        incPhys += parseFloat(physPct[1]!);
+      }
+
+      const apsPct = lower.match(/(\d+(?:\.\d+)?)%\s+increased\s+attack\s+speed/);
+      if (apsPct) {
+        incAps += parseFloat(apsPct[1]!);
+      }
+
+      const flatCritMatch = lower.match(
+        /\+(\d+(?:\.\d+)?)%\s+to\s+critical\s+(?:hit\s+|strike\s+)?chance/
+      );
+      if (flatCritMatch) {
+        flatCrit += parseFloat(flatCritMatch[1]!);
+      }
+
+      const incCritMatch = lower.match(
+        /(\d+(?:\.\d+)?)%\s+increased\s+critical\s+(?:hit\s+|strike\s+)?chance/
+      );
+      if (incCritMatch) {
+        incCrit += parseFloat(incCritMatch[1]!);
+      }
+    }
+
+    if (basePhys) {
+      handledKeys.add("Physical Damage");
+      const physMult = (1 + incPhys / 100) * (1 + item.quality / 100);
+      const finalMin = Math.round((basePhys[0] + flatPhysMin) * physMult);
+      const finalMax = Math.round((basePhys[1] + flatPhysMax) * physMult);
+      const augmented =
+        finalMin !== Math.round(basePhys[0]) || finalMax !== Math.round(basePhys[1]);
+      lines.push({
+        label: "Physical Damage",
+        value: `${finalMin}–${finalMax}`,
+        augmented,
+      });
+    }
+
+    if (fireMax > 0) {
+      handledKeys.add("Elemental Damage");
+      lines.push({
+        label: "Elemental Damage",
+        value: `${Math.round(fireMin)}–${Math.round(fireMax)}`,
+        augmented: true,
+        elementalKind: "fire",
+      });
+    }
+    if (coldMax > 0) {
+      handledKeys.add("Elemental Damage");
+      lines.push({
+        label: "Elemental Damage",
+        value: `${Math.round(coldMin)}–${Math.round(coldMax)}`,
+        augmented: true,
+        elementalKind: "cold",
+      });
+    }
+    if (lightMax > 0) {
+      handledKeys.add("Elemental Damage");
+      lines.push({
+        label: "Elemental Damage",
+        value: `${Math.round(lightMin)}–${Math.round(lightMax)}`,
+        augmented: true,
+        elementalKind: "lightning",
+      });
+    }
+    if (chaosMax > 0) {
+      handledKeys.add("Chaos Damage");
+      lines.push({
+        label: "Chaos Damage",
+        value: `${Math.round(chaosMin)}–${Math.round(chaosMax)}`,
+        augmented: true,
+        elementalKind: "chaos",
+      });
+    }
+
+    if (baseCrit > 0) {
+      handledKeys.add("Critical Hit Chance");
+      const finalCrit = (baseCrit + flatCrit) * (1 + incCrit / 100);
+      const augmented = Math.abs(finalCrit - baseCrit) > 0.001;
+      lines.push({
+        label: "Critical Hit Chance",
+        value: `${finalCrit.toFixed(2)}%`,
+        augmented,
+      });
+    }
+
+    if (baseAps > 0) {
+      handledKeys.add("Attacks per Second");
+      const finalAps = baseAps * (1 + incAps / 100);
+      const augmented = Math.abs(finalAps - baseAps) > 0.001;
+      lines.push({
+        label: "Attacks per Second",
+        value: finalAps.toFixed(2),
+        augmented,
+      });
+    }
+  }
+
+  // Armour & Offhand (Shields / Foci) top-line defence stats
+  if (item.base.category === "armour" || item.base.category === "offhand") {
+    const hasBaseArmour = item.base.stats["Armour"] !== undefined;
+    const hasBaseEv =
+      item.base.stats["Evasion Rating"] !== undefined ||
+      item.base.stats["Evasion"] !== undefined;
+    const hasBaseEs = item.base.stats["Energy Shield"] !== undefined;
+
+    const baseArmour = parseSingleNumber(item.base.stats["Armour"]);
+    const baseEv = parseSingleNumber(
+      item.base.stats["Evasion Rating"] ?? item.base.stats["Evasion"]
+    );
+    const baseEs = parseSingleNumber(item.base.stats["Energy Shield"]);
+
+    let flatArmour = 0;
+    let incArmour = 0;
+    let flatEv = 0;
+    let incEv = 0;
+    let flatEs = 0;
+    let incEs = 0;
+
+    for (const line of localModLines) {
+      const lower = line.toLowerCase();
+
+      const fArm = lower.match(/\+(\d+(?:\.\d+)?)\s+to\s+armour/);
+      if (fArm) flatArmour += parseFloat(fArm[1]!);
+      const iArm = lower.match(/(\d+(?:\.\d+)?)%\s+increased\s+armour/);
+      if (iArm) incArmour += parseFloat(iArm[1]!);
+
+      const fEv = lower.match(/\+(\d+(?:\.\d+)?)\s+to\s+evasion/);
+      if (fEv) flatEv += parseFloat(fEv[1]!);
+      const iEv = lower.match(
+        /(\d+(?:\.\d+)?)%\s+increased\s+(?:armour(?:,\s*|\s+and\s+))?evasion/
+      );
+      if (iEv) incEv += parseFloat(iEv[1]!);
+
+      const fEs = lower.match(
+        /\+(\d+(?:\.\d+)?)\s+to\s+(?:maximum\s+)?energy\s+shield/
+      );
+      if (fEs) flatEs += parseFloat(fEs[1]!);
+      const iEs = lower.match(
+        /(\d+(?:\.\d+)?)%\s+increased\s+(?:[\w,\s]+and\s+)?(?:maximum\s+)?energy\s+shield/
+      );
+      if (iEs) incEs += parseFloat(iEs[1]!);
+    }
+
+    const qualMult = 1 + item.quality / 100;
+
+    if (hasBaseArmour || flatArmour > 0) {
+      handledKeys.add("Armour");
+      const totalArmour = Math.round(
+        (baseArmour + flatArmour) * (1 + incArmour / 100) * qualMult
+      );
+      lines.push({
+        label: "Armour",
+        value: String(totalArmour),
+        augmented: totalArmour !== Math.round(baseArmour),
+      });
+    }
+
+    if (hasBaseEv || flatEv > 0) {
+      handledKeys.add("Evasion Rating");
+      handledKeys.add("Evasion");
+      const totalEv = Math.round(
+        (baseEv + flatEv) * (1 + incEv / 100) * qualMult
+      );
+      lines.push({
+        label: "Evasion Rating",
+        value: String(totalEv),
+        augmented: totalEv !== Math.round(baseEv),
+      });
+    }
+
+    if (hasBaseEs || flatEs > 0) {
+      handledKeys.add("Energy Shield");
+      const totalEs = Math.round(
+        (baseEs + flatEs) * (1 + incEs / 100) * qualMult
+      );
+      lines.push({
+        label: "Energy Shield",
+        value: String(totalEs),
+        augmented: totalEs !== Math.round(baseEs),
+      });
+    }
+  }
+
+  // Append any remaining non-computed base stats (Reload Time, Block Chance, Movement Penalty, etc.)
+  for (const [key, val] of Object.entries(item.base.stats)) {
+    if (handledKeys.has(key)) continue;
+    lines.push({
+      label: key,
+      value: val,
+      augmented: false,
+    });
+  }
+
+  return lines;
+}
+

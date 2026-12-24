@@ -1,0 +1,3825 @@
+{
+  "subClass": "Talisman",
+  "category": "weapon",
+  "bases": [
+    {
+      "id": "changeling_talisman",
+      "name": "Changeling Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 1,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "8–13",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Changeling_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/ChangelingTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "nettle_talisman",
+      "name": "Nettle Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 5,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "12–20",
+        "Critical Hit Chance": "11%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Nettle_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/NettleTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cinderbark_talisman",
+      "name": "Cinderbark Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 10,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Flammability Magnitude, local weapon implicit hidden % base damage is fire [30]",
+        "values": [
+          [
+            50,
+            80
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "12.6–25.9",
+        "Fire Damage": "5.4–11.1",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Cinderbark_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/CinderbarkTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "familial_talisman",
+      "name": "Familial Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 16,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Minions deal #% increased Damage",
+        "values": [
+          [
+            30,
+            50
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "22–37",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Familial_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/FamilialTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "frenzied_talisman",
+      "name": "Frenzied Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 22,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "26–44",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.3",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Frenzied_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/FrenziedTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "primal_talisman",
+      "name": "Primal Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 28,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "+#% to Block chance",
+        "values": [
+          [
+            14,
+            18
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "33–49",
+        "Critical Hit Chance": "9%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Primal_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/PrimalTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "rabid_talisman",
+      "name": "Rabid Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 34,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "+# to Maximum Rage",
+        "values": [
+          [
+            7,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "32–59",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Rabid_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/RabidTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "vicious_talisman",
+      "name": "Vicious Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 40,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "43–72",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Vicious_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/ViciousTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "voltfang_talisman",
+      "name": "Voltfang Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 45,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Magnitude of Shock you inflict, local weapon implicit hidden % base damage is lightning [30]",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "lightning",
+          "ailment"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "17.5–99.4",
+        "Lightning Damage": "7.5–42.6",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Voltfang_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/VoltfangTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "lumbering_talisman",
+      "name": "Lumbering Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 52,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "65–98",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.1",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Lumbering_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/LumberingTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "roaring_talisman",
+      "name": "Roaring Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 54,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Warcries grant # Rage per 5 Power of Enemies in range",
+        "values": [
+          [
+            1,
+            2
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "55–92",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Roaring_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/RoaringTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "wingbeat_talisman",
+      "name": "Wingbeat Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 58,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "50–93",
+        "Critical Hit Chance": "7%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Wingbeat_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/WingbeatTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "condemned_talisman",
+      "name": "Condemned Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 61,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Effect of your Mark Skills",
+        "values": [
+          [
+            10,
+            20
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "63–106",
+        "Critical Hit Chance": "9%",
+        "Attacks per Second": "1.15",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Condemned_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/CondemnedTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "howling_talisman",
+      "name": "Howling Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 55,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "+#% to Block chance",
+        "values": [
+          [
+            14,
+            18
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "55–83",
+        "Critical Hit Chance": "9%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Howling_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/PrimalTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "fury_talisman",
+      "name": "Fury Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 59,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "+# to Maximum Rage",
+        "values": [
+          [
+            7,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "53–98",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Fury_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/RabidTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cruel_talisman",
+      "name": "Cruel Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 63,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "70–117",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.15",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Cruel_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/ViciousTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_changeling_talisman",
+      "name": "Runeforged Changeling Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 38,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "83–138",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Runeforged_Changeling_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/ChangelingTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_nettle_talisman",
+      "name": "Runeforged Nettle Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 38,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "47–78",
+        "Critical Hit Chance": "11%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Runeforged_Nettle_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/NettleTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_nettle_talisman",
+      "name": "Runemastered Nettle Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 55,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "62–104",
+        "Critical Hit Chance": "11%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Runemastered_Nettle_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/NettleTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_familial_talisman",
+      "name": "Runeforged Familial Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 38,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Minions deal #% increased Damage",
+        "values": [
+          [
+            30,
+            50
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "53–88",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Runeforged_Familial_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/FamilialTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_familial_talisman",
+      "name": "Runemastered Familial Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 55,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Minions deal #% increased Damage",
+        "values": [
+          [
+            51,
+            100
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "71–118",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Runemastered_Familial_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/FamilialTalisman.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_vicious_talisman",
+      "name": "Runeforged Vicious Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "112–187",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Runeforged_Vicious_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/ViciousTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "spiny_talisman",
+      "name": "Spiny Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 67,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "61–101",
+        "Critical Hit Chance": "11%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Spiny_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/NettleTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ashbark_talisman",
+      "name": "Ashbark Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 72,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Flammability Magnitude, local weapon implicit hidden % base damage is fire [30]",
+        "values": [
+          [
+            50,
+            80
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "51.8–107.1",
+        "Fire Damage": "22.2–45.9",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Ashbark_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/CinderbarkTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "fang_talisman",
+      "name": "Fang Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 77,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Minions deal #% increased Damage",
+        "values": [
+          [
+            30,
+            50
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "74–124",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Fang_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/FamilialTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "fungal_talisman",
+      "name": "Fungal Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 78,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "70–117",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.3",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Fungal_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/FrenziedTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "alpha_talisman",
+      "name": "Alpha Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 75,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "+#% to Block chance",
+        "values": [
+          [
+            14,
+            18
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "71–107",
+        "Critical Hit Chance": "9%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Alpha_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/PrimalTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "maji_talisman",
+      "name": "Maji Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 79,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "+# to Maximum Rage",
+        "values": [
+          [
+            7,
+            10
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "62–115",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Maji_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/RabidTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "wildwood_talisman",
+      "name": "Wildwood Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 70,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "68–114",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Wildwood_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/ViciousTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "thunder_talisman",
+      "name": "Thunder Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 77,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Magnitude of Shock you inflict, local weapon implicit hidden % base damage is lightning [30]",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "lightning",
+          "ailment"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "27.3–155.4",
+        "Lightning Damage": "11.7–66.6",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Thunder_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/VoltfangTalisman.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "jade_talisman",
+      "name": "Jade Talisman",
+      "category": "weapon",
+      "subClass": "Talisman",
+      "reqLevel": 78,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "92–138",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.1",
+        "Weapon Range": "1.2"
+      },
+      "poe2dbSlug": "Jade_Talisman",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/LumberingTalisman.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "talismans_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 600,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 600,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 600,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 600,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 600,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 600,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 600,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 600,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_intelligence",
+      "group": "Intelligence",
+      "type": "suffix",
+      "template": "+# to Intelligence",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Virtuoso",
+          "ilvl": 74,
+          "weight": 400,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Savant",
+          "ilvl": 66,
+          "weight": 400,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sage",
+          "ilvl": 55,
+          "weight": 400,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Philosopher",
+          "ilvl": 44,
+          "weight": 400,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Augur",
+          "ilvl": 33,
+          "weight": 400,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Prodigy",
+          "ilvl": 22,
+          "weight": 400,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Student",
+          "ilvl": 11,
+          "weight": 400,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Pupil",
+          "ilvl": 1,
+          "weight": 400,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_physicaldamage",
+      "group": "PhysicalDamage",
+      "type": "prefix",
+      "template": "Adds # to # Physical Damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flaring",
+          "ilvl": 75,
+          "weight": 100,
+          "values": [
+            [
+              34,
+              51
+            ],
+            [
+              58,
+              86
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tempered",
+          "ilvl": 65,
+          "weight": 200,
+          "values": [
+            [
+              27,
+              41
+            ],
+            [
+              46,
+              69
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Razor-sharp",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              21,
+              32
+            ],
+            [
+              36,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Annealed",
+          "ilvl": 54,
+          "weight": 600,
+          "values": [
+            [
+              17,
+              27
+            ],
+            [
+              30,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gleaming",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              20
+            ],
+            [
+              23,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Honed",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              16
+            ],
+            [
+              18,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Polished",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              11
+            ],
+            [
+              14,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Burnished",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ],
+            [
+              9,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Glinting",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_firedamage",
+      "group": "FireDamage",
+      "type": "prefix",
+      "template": "Adds # to # Fire Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Carbonising",
+          "ilvl": 81,
+          "weight": 110,
+          "values": [
+            [
+              123,
+              143
+            ],
+            [
+              187,
+              216
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Cremating",
+          "ilvl": 75,
+          "weight": 275,
+          "values": [
+            [
+              93,
+              119
+            ],
+            [
+              142,
+              182
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Blasting",
+          "ilvl": 65,
+          "weight": 440,
+          "values": [
+            [
+              67,
+              89
+            ],
+            [
+              102,
+              137
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Incinerating",
+          "ilvl": 60,
+          "weight": 660,
+          "values": [
+            [
+              51,
+              64
+            ],
+            [
+              77,
+              98
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Scorching",
+          "ilvl": 54,
+          "weight": 1100,
+          "values": [
+            [
+              36,
+              49
+            ],
+            [
+              54,
+              74
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Flaming",
+          "ilvl": 46,
+          "weight": 1100,
+          "values": [
+            [
+              27,
+              34
+            ],
+            [
+              41,
+              52
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Burning",
+          "ilvl": 33,
+          "weight": 1100,
+          "values": [
+            [
+              17,
+              25
+            ],
+            [
+              27,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Smoking",
+          "ilvl": 16,
+          "weight": 1100,
+          "values": [
+            [
+              10,
+              16
+            ],
+            [
+              17,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Smouldering",
+          "ilvl": 8,
+          "weight": 1100,
+          "values": [
+            [
+              5,
+              9
+            ],
+            [
+              9,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Heated",
+          "ilvl": 1,
+          "weight": 1100,
+          "values": [
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_colddamage",
+      "group": "ColdDamage",
+      "type": "prefix",
+      "template": "Adds # to # Cold Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Crystalising",
+          "ilvl": 81,
+          "weight": 100,
+          "values": [
+            [
+              102,
+              114
+            ],
+            [
+              154,
+              173
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Entombing",
+          "ilvl": 75,
+          "weight": 250,
+          "values": [
+            [
+              77,
+              98
+            ],
+            [
+              115,
+              148
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Polar",
+          "ilvl": 65,
+          "weight": 400,
+          "values": [
+            [
+              55,
+              74
+            ],
+            [
+              84,
+              111
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Glaciated",
+          "ilvl": 60,
+          "weight": 600,
+          "values": [
+            [
+              42,
+              53
+            ],
+            [
+              64,
+              81
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Frozen",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              29,
+              40
+            ],
+            [
+              45,
+              61
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Freezing",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              23,
+              28
+            ],
+            [
+              35,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Frigid",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              22
+            ],
+            [
+              23,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Icy",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              13
+            ],
+            [
+              14,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Chilled",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Frosted",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_lightningdamage",
+      "group": "LightningDamage",
+      "type": "prefix",
+      "template": "Adds # to # Lightning Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vapourising",
+          "ilvl": 81,
+          "weight": 80,
+          "values": [
+            [
+              1,
+              18
+            ],
+            [
+              283,
+              328
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Electrocuting",
+          "ilvl": 75,
+          "weight": 200,
+          "values": [
+            [
+              1,
+              15
+            ],
+            [
+              219,
+              275
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Discharging",
+          "ilvl": 65,
+          "weight": 360,
+          "values": [
+            [
+              1,
+              12
+            ],
+            [
+              154,
+              212
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Shocking",
+          "ilvl": 60,
+          "weight": 480,
+          "values": [
+            [
+              1,
+              8
+            ],
+            [
+              117,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Arcing",
+          "ilvl": 54,
+          "weight": 800,
+          "values": [
+            [
+              1,
+              6
+            ],
+            [
+              85,
+              112
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Sparking",
+          "ilvl": 46,
+          "weight": 800,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              73,
+              81
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Crackling",
+          "ilvl": 33,
+          "weight": 800,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              48,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Snapping",
+          "ilvl": 16,
+          "weight": 800,
+          "values": [
+            [
+              1,
+              3
+            ],
+            [
+              28,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Buzzing",
+          "ilvl": 8,
+          "weight": 800,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              17,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Humming",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_localphysicaldamagepercent",
+      "group": "LocalPhysicalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Physical Damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Merciless",
+          "ilvl": 82,
+          "weight": 25,
+          "values": [
+            [
+              170,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tyrannical",
+          "ilvl": 75,
+          "weight": 50,
+          "values": [
+            [
+              155,
+              169
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Cruel",
+          "ilvl": 60,
+          "weight": 100,
+          "values": [
+            [
+              135,
+              154
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Bloodthirsty",
+          "ilvl": 46,
+          "weight": 200,
+          "values": [
+            [
+              110,
+              134
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Vicious",
+          "ilvl": 33,
+          "weight": 400,
+          "values": [
+            [
+              85,
+              109
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Wicked",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Serrated",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Heavy",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              49
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_localincreasedphysicaldamagepercentandaccuracyrating",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "type": "prefix",
+      "template": "#% increased Physical Damage, +# to Accuracy Rating",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Dictator's",
+          "ilvl": 81,
+          "weight": 100,
+          "values": [
+            [
+              75,
+              79
+            ],
+            [
+              175,
+              200
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Emperor's",
+          "ilvl": 70,
+          "weight": 200,
+          "values": [
+            [
+              65,
+              74
+            ],
+            [
+              150,
+              174
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Conqueror's",
+          "ilvl": 65,
+          "weight": 400,
+          "values": [
+            [
+              55,
+              64
+            ],
+            [
+              124,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Champion's",
+          "ilvl": 54,
+          "weight": 600,
+          "values": [
+            [
+              45,
+              54
+            ],
+            [
+              98,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Mercenary's",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              44
+            ],
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Reaver's",
+          "ilvl": 23,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ],
+            [
+              47,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Journeyman's",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              21,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Squire's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              16,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Melee Skills",
+      "tags": [
+        "attack",
+        "gem"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of War",
+          "ilvl": 81,
+          "weight": 100,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Battle",
+          "ilvl": 55,
+          "weight": 250,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Conflict",
+          "ilvl": 36,
+          "weight": 500,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Dueling",
+          "ilvl": 18,
+          "weight": 750,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_lifeleech",
+      "group": "LifeLeech",
+      "type": "suffix",
+      "template": "Leeches #% of Physical Damage as Life",
+      "tags": [
+        "life",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Vampire",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              9.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lamprey",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Remora",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Locust",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_manaleech",
+      "group": "ManaLeech",
+      "type": "suffix",
+      "template": "Leeches #% of Physical Damage as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Desperate",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Drought",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Arid",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Parched",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              5.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_lifegainedfromenemydeath",
+      "group": "LifeGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Life per enemy killed",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Legend",
+          "ilvl": 77,
+          "weight": 750,
+          "values": [
+            [
+              69,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Glory",
+          "ilvl": 66,
+          "weight": 750,
+          "values": [
+            [
+              54,
+              68
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Valour",
+          "ilvl": 55,
+          "weight": 750,
+          "values": [
+            [
+              41,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Vanquishing",
+          "ilvl": 44,
+          "weight": 750,
+          "values": [
+            [
+              29,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Conquest",
+          "ilvl": 33,
+          "weight": 750,
+          "values": [
+            [
+              19,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Triumph",
+          "ilvl": 22,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Victory",
+          "ilvl": 11,
+          "weight": 750,
+          "values": [
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_managainedfromenemydeath",
+      "group": "ManaGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Mana per enemy killed",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Assimilation",
+          "ilvl": 78,
+          "weight": 750,
+          "values": [
+            [
+              36,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Devouring",
+          "ilvl": 67,
+          "weight": 750,
+          "values": [
+            [
+              28,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Siphoning",
+          "ilvl": 56,
+          "weight": 750,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Consumption",
+          "ilvl": 45,
+          "weight": 750,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Enveloping",
+          "ilvl": 34,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Infusion",
+          "ilvl": 23,
+          "weight": 750,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Osmosis",
+          "ilvl": 12,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Absorption",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_lifegainpertarget",
+      "group": "LifeGainPerTarget",
+      "type": "suffix",
+      "template": "Grants # Life per Enemy Hit",
+      "tags": [
+        "life",
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nourishment",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Regrowth",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Restoration",
+          "ilvl": 20,
+          "weight": 1000,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rejuvenation",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_increasedattackspeed",
+      "group": "IncreasedAttackSpeed",
+      "type": "suffix",
+      "template": "#% increased Attack Speed",
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Celebration",
+          "ilvl": 77,
+          "weight": 100,
+          "values": [
+            [
+              26,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Infamy",
+          "ilvl": 60,
+          "weight": 200,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fame",
+          "ilvl": 45,
+          "weight": 500,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Acclaim",
+          "ilvl": 37,
+          "weight": 500,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Renown",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Mastery",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Ease",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Skill",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_increasedaccuracy",
+      "group": "IncreasedAccuracy",
+      "type": "prefix",
+      "template": "+# to Accuracy Rating",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amazon's",
+          "ilvl": 76,
+          "weight": 200,
+          "values": [
+            [
+              451,
+              550
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ranger's",
+          "ilvl": 67,
+          "weight": 300,
+          "values": [
+            [
+              347,
+              450
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Hunter's",
+          "ilvl": 58,
+          "weight": 600,
+          "values": [
+            [
+              237,
+              346
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Steady",
+          "ilvl": 48,
+          "weight": 600,
+          "values": [
+            [
+              168,
+              236
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Consistent",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              124,
+              167
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Deliberate",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              85,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Focused",
+          "ilvl": 18,
+          "weight": 800,
+          "values": [
+            [
+              61,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Reliable",
+          "ilvl": 13,
+          "weight": 800,
+          "values": [
+            [
+              33,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Precise",
+          "ilvl": 8,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unmaking",
+          "ilvl": 73,
+          "weight": 1,
+          "values": [
+            [
+              57,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ruin",
+          "ilvl": 59,
+          "weight": 1,
+          "values": [
+            [
+              47,
+              56
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Calamity",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              37,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Disaster",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Havoc",
+          "ilvl": 20,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Menace",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "+#% to Critical Damage Bonus",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Destruction",
+          "ilvl": 73,
+          "weight": 125,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ferocity",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fury",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rage",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Anger",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Ire",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_lightradiusandaccuracy",
+      "group": "LightRadiusAndAccuracy",
+      "type": "suffix",
+      "template": "+# to Accuracy Rating, #% increased Light Radius",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Radiance",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              60
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Light",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              40
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Shining",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              20
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_stundamageincrease",
+      "group": "StunDamageIncrease",
+      "type": "suffix",
+      "template": "Causes #% increased Stun Buildup",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Champion",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Gladiator",
+          "ilvl": 58,
+          "weight": 1000,
+          "values": [
+            [
+              61,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Combatant",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              51,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Boxer",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Brawler",
+          "ilvl": 20,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Pugilist",
+          "ilvl": 5,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_increasedweaponelementaldamagepercent",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Elemental Damage with Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Devastating",
+          "ilvl": 81,
+          "weight": 500,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Overpowering",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Unleashed",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              86,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Empowering",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              72,
+              85
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Infusing",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              48,
+              71
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Catalysing",
+          "ilvl": 4,
+          "weight": 500,
+          "values": [
+            [
+              34,
+              47
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_maximumrage",
+      "group": "MaximumRage",
+      "type": "suffix",
+      "template": "+# to Maximum Rage",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Berserking",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Raging",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_glorygeneration",
+      "group": "GloryGeneration",
+      "type": "suffix",
+      "template": "Generate # Glory when you kill an enemy",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Champion",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Arena",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_warcriesexertanadditionalattack",
+      "group": "WarcriesExertAnAdditionalAttack",
+      "type": "suffix",
+      "template": "Warcries Empower # additional Attacks",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Roaring",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_additionalchargechance",
+      "group": "AdditionalChargeChance",
+      "type": "suffix",
+      "template": "#% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Endurance",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_additionalchargechance_2",
+      "group": "AdditionalChargeChance",
+      "type": "suffix",
+      "template": "#% chance when you gain a Power Charge to gain an additional Power Charge",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Power",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_druidshapeshifteffect",
+      "group": "DruidShapeshiftEffect",
+      "type": "suffix",
+      "template": "#% increased bonuses gained from Shapeshifting forms",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ezomyr",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Pelt",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "talismans_prefix_increasedminiondamageifyouhitenemy",
+      "group": "IncreasedMinionDamageIfYouHitEnemy",
+      "type": "prefix",
+      "template": "Minions deal #% increased Damage if you've Hit Recently",
+      "tags": [
+        "attack",
+        "minion",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_fireresistancepenetration",
+      "group": "FireResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Fire Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_companiondamage",
+      "group": "CompanionDamage",
+      "type": "prefix",
+      "template": "Companions deal #% increased Damage, #% increased Damage while your Companion is in your Presence",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              59
+            ],
+            [
+              40,
+              59
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_warcriesexertanadditionalattack",
+      "group": "WarcriesExertAnAdditionalAttack",
+      "type": "prefix",
+      "template": "Warcries Empower # additional Attacks",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_exertedattackdamage",
+      "group": "ExertedAttackDamage",
+      "type": "prefix",
+      "template": "Empowered Attacks deal #% increased Damage",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              86,
+              99
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_coldresistancepenetration",
+      "group": "ColdResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Cold Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_spiritreservationefficiency",
+      "group": "SpiritReservationEfficiency",
+      "type": "suffix",
+      "template": "#% increased Spirit Reservation Efficiency of Skills",
+      "tags": [
+        "spirit",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_companionattackspeed",
+      "group": "CompanionAttackSpeed",
+      "type": "suffix",
+      "template": "#% increased Attack Speed, Companions have #% increased Attack Speed",
+      "tags": [
+        "attack",
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ],
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_fissurechance",
+      "group": "FissureChance",
+      "type": "suffix",
+      "template": "Skills which create Fissures have a #% chance to create an additional Fissure",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_manacostefficiency",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Cost Efficiency of Attacks",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_warcrycooldownspeed",
+      "group": "WarcryCooldownSpeed",
+      "type": "suffix",
+      "template": "#% increased Warcry Cooldown Recovery Rate",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_markcritical",
+      "group": "MarkCritical",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance against Marked Enemies",
+      "tags": [
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              39,
+              51
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_rageonhit",
+      "group": "RageOnHit",
+      "type": "suffix",
+      "template": "Gain # Rage on Melee Hit",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_lifecost",
+      "group": "LifeCost",
+      "type": "suffix",
+      "template": "#% of Skill Mana Costs Converted to Life Costs",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_suffix_summontotemcastspeed",
+      "group": "SummonTotemCastSpeed",
+      "type": "suffix",
+      "template": "#% increased Totem Placement speed",
+      "tags": [
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_lightningresistancepenetration",
+      "group": "LightningResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Lightning Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_additionaltotems",
+      "group": "AdditionalTotems",
+      "type": "prefix",
+      "template": "+# to maximum number of Summoned Totems which use Melee Attacks",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talismans_prefix_totemdamage",
+      "group": "TotemDamage",
+      "type": "prefix",
+      "template": "#% increased Damage while you have a Totem",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Talisman"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              86,
+              99
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

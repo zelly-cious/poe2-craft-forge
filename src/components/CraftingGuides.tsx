@@ -2,10 +2,13 @@
 
 import React, { useMemo, useState } from "react";
 import {
+  Anvil,
   ArrowRight,
   BookOpen,
   Coins,
+  Droplets,
   Flame,
+  Gem,
   Lightbulb,
   Search,
   Skull,
@@ -14,11 +17,130 @@ import {
 } from "lucide-react";
 import { BASE_ITEMS } from "@/lib/poe2/bases";
 import { CRAFTING_GUIDES } from "@/lib/poe2/guides";
-import type { CraftingGuide } from "@/lib/poe2/types";
+import type { CraftingGuide, ItemSubClass } from "@/lib/poe2/types";
 
-interface CraftingGuidesProps {
-  onLoadBaseInSimulator: (baseId: string, ilvl: number) => void;
+interface ExtendedCraftingGuide extends CraftingGuide {
+  targetSubClass?: ItemSubClass;
+  targetBaseLabel?: string;
 }
+
+export interface CraftingGuidesProps {
+  onLoadBaseInSimulator: (
+    baseId: string,
+    ilvl: number,
+    subClass?: ItemSubClass
+  ) => void;
+}
+
+const V2_EXTRA_GUIDES: ExtendedCraftingGuide[] = [
+  {
+    id: "endgame_forgemark_bloodmark_reforge",
+    title: "Forgemarks & Bloodmarks Reforging Mastery",
+    subtitle:
+      "Stack Perfect Forgemarks + 1 Bloodmark before hitting the Reforging Bench to lock Fractured & Bloodforged endgame cores",
+    difficulty: "Endgame",
+    estimatedBudget: "320–750 Exalts",
+    targetBaseId: "dualstring_bow",
+    targetSubClass: "Bow",
+    targetBaseLabel: "Dualstring Bow / Expert Vaal Cuirass",
+    targetIlvl: 82,
+    tags: ["Forgemarks", "Bloodmark", "Reforging Bench", "Endgame", "Bow", "Body Armour"],
+    summary:
+      "In PoE 2 1.0, Forgemarks let you pre-stamp high-ilvl modifier anchors onto an unfractured Dualstring Bow or Expert Vaal Cuirass before triggering the Reforging Bench. Combining Perfect Forgemarks (ilvl 50+ floor) with a single Bloodmark creates a permanent Fractured + Bloodforged foundation you can finish with Omens and Abyssal Desecration.",
+    steps: [
+      {
+        title: "Prepare an Unfractured ilvl 82+ Base",
+        currency: "Quality (+20%) & Artificer's Orb",
+        explanation:
+          "Start with an uncorrupted, unfractured Dualstring Bow (or Expert Vaal Cuirass) at ilvl 82+. Forgemarks and Bloodmarks are blocked on items that already have a Fractured modifier, so always stamp your marks first.",
+        tip: "Set a Checkpoint in the Simulator before stamping your Bloodmark so you can compare multiple Reforging Bench outcomes.",
+      },
+      {
+        title: "Stack Perfect Forgemarks for High-Tier Floors",
+        currency: "Perfect Forgemark (×2)",
+        explanation:
+          "Apply Perfect Forgemarks (min mod ilvl 50+) to queue high-tier anchors onto the item. Each Forgemark sits as an unfinished mark on the tooltip until you trigger the Reforging Bench.",
+        tip: "Budget crafters can substitute Greater Forgemarks (ilvl 35+) on mid-tier bases, but endgame weapons strongly favor Perfect Forgemarks.",
+      },
+      {
+        title: "Stamp a Single Bloodmark (Max 1 Per Item)",
+        currency: "Bloodmark",
+        explanation:
+          "Apply 1 Bloodmark on top of your pending Forgemarks. You can only carry one Bloodmark per item, and it guarantees a potent crimson Bloodforged modifier when reforged.",
+      },
+      {
+        title: "Trigger the Reforging Bench to Lock Anchors",
+        currency: "Reforging Bench",
+        explanation:
+          "Use the Reforging Bench to consume all pending Forgemarks and your Bloodmark in one strike, transforming them into locked Fractured and Bloodforged modifiers on the Rare base.",
+        tip: "If the reforged prefixes/suffixes miss your target synergy, restore your pre-bench Checkpoint or start a fresh base.",
+      },
+      {
+        title: "Finish Open Slots with Omens & Abyssal Desecration",
+        currency: "Perfect Exalted Orb & Preserved Jawbone / Rib",
+        omen: "Omen of Homogenising Exaltation + Omen of Whittling",
+        explanation:
+          "Because your Forgemark anchors are locked, you can safely sculpt the remaining affixes with Sinistral/Dextral Exaltation, Omen of Whittling + Perfect Chaos, and a final Well of Souls Desecrated unveil.",
+      },
+    ],
+  },
+  {
+    id: "intermediate_t15_waystone_juicing",
+    title: "Endgame T15 Waystone & Tablet Juicing",
+    subtitle:
+      "Roll high Pack Size, Item Rarity, and safe Prefix/Suffix ratios on Tier 15 Waystones & Precursor Tablets",
+    difficulty: "Intermediate",
+    estimatedBudget: "12–40 Exalts",
+    targetBaseId: "waystone_tier_15",
+    targetSubClass: "Waystone",
+    targetBaseLabel: "Waystone (Tier 15)",
+    targetIlvl: 82,
+    tags: ["Waystone", "Tablet", "Atlas", "Pack Size", "Rarity", "Omens"],
+    summary:
+      "Juicing Tier 15 Waystones is the fastest way to scale Atlas currency, Breach splinters, and Delirium Liquid Emotions. Use Alchemy/Regal upgrades paired with Omens of Chaotic Rarity and Chaotic Quantity to push pack size and rarity while avoiding build-bricking suffix combinations.",
+    steps: [
+      {
+        title: "Upgrade Your T15 Waystone to 4+ Modifiers",
+        currency: "Orb of Alchemy (or Transmute → Augment → Regal)",
+        explanation:
+          "Start with a Normal Waystone (Tier 15) and upgrade it to Rare. Check the rolled suffixes immediately for lethal build-breakers (such as Temporal Chains, Ele Weakness, or Monster Crit + Penetration stacks).",
+        tip: "Prefixes grant monster density and loot upside; Suffixes add monster lethality and Waystone Drop Chance.",
+      },
+      {
+        title: "Bias Rarity or Quantity Safely with Chaotic Omens",
+        currency: "Chaos Orb / Greater Chaos Orb",
+        omen: "Omen of Chaotic Rarity / Omen of Chaotic Quantity",
+        explanation:
+          "When rerolling a bad Waystone modifier, pair your Chaos Orb with an Omen of Chaotic Rarity or Chaotic Quantity (or Sinistral/Dextral Erasure in the workbench) to steer rolls toward high Item Rarity and Pack Size.",
+      },
+      {
+        title: "Exalt to 6 Modifiers for Peak Pack Size",
+        currency: "Exalted Orb (×2)",
+        omen: "Omen of Greater Exaltation",
+        explanation:
+          "Fill the remaining open slots on strong 4-mod T15 Waystones to maximize Waystone Drop Chance and Pack Size multipliers before slotting them alongside juiced Precursor Tablets.",
+      },
+      {
+        title: "Pair with Rolled Precursor Tablets",
+        currency: "Orb of Transmutation & Orb of Augmentation",
+        explanation:
+          "Switch to the Tablet subclass in the Simulator to practice rolling +Monster Pack Size, +Item Quantity, and +Breach/Delirium density on your Atlas Tower Precursor Tablets before running the Waystone.",
+      },
+      {
+        title: "Optional Vaal Slam for Tier 16 Upgrade",
+        currency: "Vaal Orb",
+        omen: "Omen of Corruption",
+        explanation:
+          "Once you have a healthy T15 Waystone pool, Vaal Orb your highest-rarity 6-mod Waystones to gamble for a corrupted Tier 16 upgrade (8-mod or +1 Tier). Keep a backup stash in case it bricks into an unrunnable suffix.",
+      },
+    ],
+  },
+];
+
+const ALL_GUIDES: ExtendedCraftingGuide[] = [
+  ...CRAFTING_GUIDES,
+  ...V2_EXTRA_GUIDES,
+];
 
 const DIFFICULTY_STYLES: Record<CraftingGuide["difficulty"], string> = {
   Beginner: "bg-emerald-950/70 text-emerald-300 border-emerald-500/40",
@@ -28,9 +150,13 @@ const DIFFICULTY_STYLES: Record<CraftingGuide["difficulty"], string> = {
 
 export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
   const [section, setSection] = useState<"recipes" | "cheatsheet">("recipes");
-  const [difficulty, setDifficulty] = useState<"All" | CraftingGuide["difficulty"]>("All");
+  const [difficulty, setDifficulty] = useState<
+    "All" | CraftingGuide["difficulty"]
+  >("All");
   const [search, setSearch] = useState<string>("");
-  const [selectedGuideId, setSelectedGuideId] = useState<string>(CRAFTING_GUIDES[0]?.id ?? "");
+  const [selectedGuideId, setSelectedGuideId] = useState<string>(
+    ALL_GUIDES[0]?.id ?? ""
+  );
 
   const baseMap = useMemo(() => {
     const map = new Map(BASE_ITEMS.map((b) => [b.id, b]));
@@ -39,7 +165,7 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
 
   const filteredGuides = useMemo(() => {
     const q = search.trim().toLowerCase();
-    return CRAFTING_GUIDES.filter((g) => {
+    return ALL_GUIDES.filter((g) => {
       if (difficulty !== "All" && g.difficulty !== difficulty) return false;
       if (!q) return true;
       return (
@@ -57,15 +183,23 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
     });
   }, [difficulty, search]);
 
-  const activeGuide: CraftingGuide | undefined = useMemo(() => {
+  const activeGuide: ExtendedCraftingGuide | undefined = useMemo(() => {
     return (
       filteredGuides.find((g) => g.id === selectedGuideId) ??
       filteredGuides[0] ??
-      CRAFTING_GUIDES[0]
+      ALL_GUIDES[0]
     );
   }, [filteredGuides, selectedGuideId]);
 
-  const activeBase = activeGuide ? baseMap.get(activeGuide.targetBaseId) : undefined;
+  const activeBase = activeGuide
+    ? baseMap.get(activeGuide.targetBaseId)
+    : undefined;
+
+  const handleLoadGuideBase = (guide: ExtendedCraftingGuide) => {
+    const subClass =
+      guide.targetSubClass ?? baseMap.get(guide.targetBaseId)?.subClass;
+    onLoadBaseInSimulator(guide.targetBaseId, guide.targetIlvl, subClass);
+  };
 
   return (
     <div className="space-y-5">
@@ -79,27 +213,28 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-[#9e9689] mt-0.5">
-            Step-by-step deterministic workflows using Tiered Orbs, Perfect Essences, Omens, and Abyssal Desecration.
+            Step-by-step deterministic workflows using Tiered Orbs, Perfect
+            Essences, Omens, Forgemarks, Catalysts, and Abyssal Desecration.
           </p>
         </div>
 
-        <div className="inline-flex rounded-lg border border-[#c89b54]/25 bg-[#0d0d14] p-1 self-start md:self-auto">
+        <div className="inline-flex rounded-lg border border-[#c89b54]/25 bg-[#0d0d14] p-1 self-start md:self-auto shrink-0">
           <button
             type="button"
             onClick={() => setSection("recipes")}
-            className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-all cursor-pointer ${
+            className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-all cursor-pointer whitespace-nowrap ${
               section === "recipes"
                 ? "bg-[#c89b54]/20 text-[#f3d9a4] border border-[#c89b54]/50"
                 : "text-[#9e9689] hover:text-[#e6dfd3] border border-transparent"
             }`}
           >
             <Wand2 className="w-3.5 h-3.5" />
-            Crafting Recipes ({CRAFTING_GUIDES.length})
+            Crafting Recipes ({ALL_GUIDES.length})
           </button>
           <button
             type="button"
             onClick={() => setSection("cheatsheet")}
-            className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-all cursor-pointer ${
+            className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-all cursor-pointer whitespace-nowrap ${
               section === "cheatsheet"
                 ? "bg-[#c89b54]/20 text-[#f3d9a4] border border-[#c89b54]/50"
                 : "text-[#9e9689] hover:text-[#e6dfd3] border border-transparent"
@@ -118,23 +253,25 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
           {/* Filter Bar */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="flex flex-wrap items-center gap-1.5">
-              {(["All", "Beginner", "Intermediate", "Endgame"] as const).map((diff) => {
-                const active = difficulty === diff;
-                return (
-                  <button
-                    key={diff}
-                    type="button"
-                    onClick={() => setDifficulty(diff)}
-                    className={`rounded-lg px-3 py-1.5 text-xs font-semibold border transition-all cursor-pointer ${
-                      active
-                        ? "bg-[#c89b54]/20 text-[#f3d9a4] border-[#c89b54]/60"
-                        : "bg-[#12121b] text-[#9e9689] border-white/10 hover:text-[#e6dfd3]"
-                    }`}
-                  >
-                    {diff}
-                  </button>
-                );
-              })}
+              {(["All", "Beginner", "Intermediate", "Endgame"] as const).map(
+                (diff) => {
+                  const active = difficulty === diff;
+                  return (
+                    <button
+                      key={diff}
+                      type="button"
+                      onClick={() => setDifficulty(diff)}
+                      className={`rounded-lg px-3 py-1.5 text-xs font-semibold border transition-all cursor-pointer whitespace-nowrap ${
+                        active
+                          ? "bg-[#c89b54]/20 text-[#f3d9a4] border-[#c89b54]/60"
+                          : "bg-[#12121b] text-[#9e9689] border-white/10 hover:text-[#e6dfd3]"
+                      }`}
+                    >
+                      {diff}
+                    </button>
+                  );
+                }
+              )}
             </div>
 
             <div className="relative w-full sm:w-72">
@@ -143,7 +280,7 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
                 type="text"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                placeholder="Search recipes, Omens, bases..."
+                placeholder="Search recipes, Omens, Forgemarks..."
                 className="w-full rounded-lg border border-[#c89b54]/25 bg-[#0d0d14] pl-9 pr-3 py-1.5 text-sm text-[#e6dfd3] placeholder:text-[#666057] focus:border-[#c89b54] focus:outline-none"
               />
             </div>
@@ -189,12 +326,18 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
                       <h3 className="font-display text-base font-semibold text-[#f3dfb8] leading-snug">
                         {guide.title}
                       </h3>
-                      <p className="text-xs text-[#a79f91] mt-1 line-clamp-2">{guide.subtitle}</p>
+                      <p className="text-xs text-[#a79f91] mt-1 line-clamp-2">
+                        {guide.subtitle}
+                      </p>
 
                       <div className="mt-3 flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-white/5">
                         <span className="text-[11px] text-[#c89b54] font-medium">
-                          {targetBase?.name ?? guide.targetBaseId}{" "}
-                          <span className="font-mono text-[#8e8679]">(ilvl {guide.targetIlvl})</span>
+                          {guide.targetBaseLabel ??
+                            targetBase?.name ??
+                            guide.targetBaseId}{" "}
+                          <span className="font-mono text-[#8e8679]">
+                            (ilvl {guide.targetIlvl})
+                          </span>
                         </span>
                         <span className="font-mono text-[11px] text-[#8e8679]">
                           {guide.steps.length} steps
@@ -226,9 +369,7 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
 
                     <button
                       type="button"
-                      onClick={() =>
-                        onLoadBaseInSimulator(activeGuide.targetBaseId, activeGuide.targetIlvl)
-                      }
+                      onClick={() => handleLoadGuideBase(activeGuide)}
                       className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-[#b8863b] via-[#c89b54] to-[#a97830] px-4 py-2 text-xs sm:text-sm font-semibold text-[#0b0b10] shadow-lg shadow-[#c89b54]/20 hover:brightness-110 active:scale-[0.99] transition-all cursor-pointer"
                     >
                       Load Target Base in Simulator
@@ -240,7 +381,9 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
                     <h3 className="font-display text-xl sm:text-2xl font-bold text-[#f6e3bc]">
                       {activeGuide.title}
                     </h3>
-                    <p className="text-sm text-[#c89b54] mt-0.5">{activeGuide.subtitle}</p>
+                    <p className="text-sm text-[#c89b54] mt-0.5">
+                      {activeGuide.subtitle}
+                    </p>
                     <p className="text-sm text-[#cfc7b9] mt-2.5 leading-relaxed">
                       {activeGuide.summary}
                     </p>
@@ -253,9 +396,15 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
                         Target Crafting Base
                       </div>
                       <div className="text-sm font-semibold text-[#f0d8a8]">
-                        {activeBase?.name ?? activeGuide.targetBaseId}{" "}
+                        {activeGuide.targetBaseLabel ??
+                          activeBase?.name ??
+                          activeGuide.targetBaseId}{" "}
                         <span className="text-xs font-normal text-[#9e9689]">
-                          ({activeBase?.subClass ?? "Base"})
+                          (
+                          {activeGuide.targetSubClass ??
+                            activeBase?.subClass ??
+                            "Base"}
+                          )
                         </span>
                       </div>
                     </div>
@@ -318,7 +467,10 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
                           <div className="ml-8.5 rounded-lg border border-[#c89b54]/25 bg-[#c89b54]/[0.06] px-3 py-2 flex items-start gap-2 text-xs text-[#e3cfa6]">
                             <Lightbulb className="w-3.5 h-3.5 text-[#e8c786] shrink-0 mt-0.5" />
                             <span>
-                              <strong className="text-[#f3d9a4]">Pro Tip:</strong> {step.tip}
+                              <strong className="text-[#f3d9a4]">
+                                Pro Tip:
+                              </strong>{" "}
+                              {step.tip}
                             </span>
                           </div>
                         )}
@@ -329,9 +481,7 @@ export function CraftingGuides({ onLoadBaseInSimulator }: CraftingGuidesProps) {
                   <div className="pt-2 flex justify-end">
                     <button
                       type="button"
-                      onClick={() =>
-                        onLoadBaseInSimulator(activeGuide.targetBaseId, activeGuide.targetIlvl)
-                      }
+                      onClick={() => handleLoadGuideBase(activeGuide)}
                       className="inline-flex items-center gap-2 rounded-lg border border-[#c89b54]/50 bg-[#c89b54]/15 px-4 py-2 text-xs sm:text-sm font-semibold text-[#f3d9a4] hover:bg-[#c89b54]/25 transition-colors cursor-pointer"
                     >
                       Practice this Craft in Simulator
@@ -360,7 +510,8 @@ function CraftingCheatSheet() {
           </h3>
         </div>
         <p className="text-xs text-[#9e9689]">
-          In PoE 2 1.0, Greater and Perfect orbs enforce a minimum modifier level floor, cutting low-tier junk out of the weight pool.
+          In PoE 2 1.0, Greater and Perfect orbs enforce a minimum modifier
+          level floor, cutting low-tier junk out of the weight pool.
         </p>
         <div className="rounded-lg border border-white/10 bg-[#0b0b12] overflow-x-auto">
           <table className="w-full text-left text-xs">
@@ -373,19 +524,36 @@ function CraftingCheatSheet() {
             </thead>
             <tbody className="divide-y divide-white/5 text-[#d7cfc2]">
               <tr>
-                <td className="py-2 px-3 font-semibold text-[#c8c8c8]">Normal Orbs</td>
+                <td className="py-2 px-3 font-semibold text-[#c8c8c8]">
+                  Normal Orbs
+                </td>
                 <td className="py-2 px-3 font-mono text-[#9e9689]">ilvl 1+</td>
-                <td className="py-2 px-3">Cheap early progression, filling throwaway bases.</td>
+                <td className="py-2 px-3">
+                  Cheap early progression, filling throwaway bases.
+                </td>
               </tr>
               <tr className="bg-[#8888ff]/[0.04]">
-                <td className="py-2 px-3 font-semibold text-[#9bb4ff]">Greater Orbs</td>
-                <td className="py-2 px-3 font-mono text-[#9bb4ff]">ilvl 35–55+</td>
-                <td className="py-2 px-3">Mid-budget Regal/Exalt/Chaos slams eliminating bottom tiers.</td>
+                <td className="py-2 px-3 font-semibold text-[#9bb4ff]">
+                  Greater Orbs
+                </td>
+                <td className="py-2 px-3 font-mono text-[#9bb4ff]">
+                  ilvl 35–55+
+                </td>
+                <td className="py-2 px-3">
+                  Mid-budget Regal/Exalt/Chaos slams eliminating bottom tiers.
+                </td>
               </tr>
               <tr className="bg-[#c89b54]/[0.06]">
-                <td className="py-2 px-3 font-semibold text-[#f0d8a8]">Perfect Orbs</td>
-                <td className="py-2 px-3 font-mono text-[#f0d8a8]">ilvl 50–70+</td>
-                <td className="py-2 px-3">Endgame meta-crafts paired with Homogenising or Whittling Omens.</td>
+                <td className="py-2 px-3 font-semibold text-[#f0d8a8]">
+                  Perfect Orbs
+                </td>
+                <td className="py-2 px-3 font-mono text-[#f0d8a8]">
+                  ilvl 50–70+
+                </td>
+                <td className="py-2 px-3">
+                  Endgame meta-crafts paired with Homogenising or Whittling
+                  Omens.
+                </td>
               </tr>
             </tbody>
           </table>
@@ -401,28 +569,143 @@ function CraftingCheatSheet() {
           </h3>
         </div>
         <p className="text-xs text-[#9e9689]">
-          Essences work differently in PoE 2 than in PoE 1 — they upgrade or surgically swap mods instead of full-rerolling Rares.
+          Essences work differently in PoE 2 than in PoE 1 — they upgrade or
+          surgically swap mods instead of full-rerolling Rares.
         </p>
         <div className="space-y-2.5 text-xs">
           <div className="rounded-lg border border-indigo-400/20 bg-indigo-950/20 p-3 space-y-1">
-            <div className="font-semibold text-indigo-200">Normal &amp; Greater Essences</div>
+            <div className="font-semibold text-indigo-200">
+              Normal &amp; Greater Essences
+            </div>
             <p className="text-[#c5bdb0]">
-              Upgrade a <span className="text-[#8888ff] font-medium">Magic</span> item to{" "}
-              <span className="text-[#ffff77] font-medium">Rare</span> while guaranteeing a modifier matching the Essence&apos;s tag (e.g., Physical, Speed, Life). Ideal after hitting 1–2 great Magic mods.
+              Upgrade a <span className="text-[#8888ff] font-medium">Magic</span>{" "}
+              item to <span className="text-[#ffff77] font-medium">Rare</span>{" "}
+              while guaranteeing a modifier matching the Essence&apos;s tag
+              (e.g., Physical, Speed, Life). Ideal after hitting 1–2 great Magic
+              mods.
             </p>
           </div>
           <div className="rounded-lg border border-purple-400/30 bg-purple-950/25 p-3 space-y-1">
-            <div className="font-semibold text-purple-200">Perfect Essences (Endgame)</div>
+            <div className="font-semibold text-purple-200">
+              Perfect Essences (Endgame)
+            </div>
             <p className="text-[#c5bdb0]">
-              Apply directly to a <span className="text-[#ffff77] font-medium">Rare</span> item: removes 1 random non-fractured modifier and adds a guaranteed high-tier signature mod. Pair with{" "}
-              <span className="text-purple-300 font-medium">Omen of Sinistral / Dextral Crystallisation</span>{" "}
+              Apply directly to a{" "}
+              <span className="text-[#ffff77] font-medium">Rare</span> item:
+              removes 1 random non-fractured modifier and adds a guaranteed
+              high-tier signature mod. Pair with{" "}
+              <span className="text-purple-300 font-medium">
+                Omen of Sinistral / Dextral Crystallisation
+              </span>{" "}
               to control whether a Prefix or Suffix is removed!
             </p>
           </div>
         </div>
       </div>
 
-      {/* 3. Abyssal Desecration */}
+      {/* 3. Forgemarks & Bloodmarks */}
+      <div className="poe-card rounded-xl p-5 space-y-3">
+        <div className="flex items-center gap-2 text-[#f5c878]">
+          <Anvil className="w-4 h-4 text-[#e09f3e]" />
+          <h3 className="font-display text-base font-semibold">
+            Forgemarks &amp; Bloodmarks (Reforging Bench)
+          </h3>
+        </div>
+        <p className="text-xs text-[#9e9689]">
+          Stamp pending Forgemarks onto unfractured gear, then commit them at
+          the Reforging Bench to forge locked Fractured &amp; Bloodforged
+          anchors.
+        </p>
+        <ul className="space-y-2 text-xs text-[#cfc7b9]">
+          <li className="rounded-lg border border-[#c89b54]/25 bg-[#c89b54]/[0.06] px-3 py-2">
+            <strong className="text-[#f0d8a8]">Forgemark Tiers:</strong> Normal
+            (<span className="font-mono">ilvl 1+</span>), Greater (
+            <span className="font-mono">ilvl 35+</span>), and Perfect (
+            <span className="font-mono">ilvl 50+</span>) enforce minimum tier
+            floors when reforged into Fractured modifiers.
+          </li>
+          <li className="rounded-lg border border-rose-500/30 bg-rose-950/25 px-3 py-2">
+            <strong className="text-rose-300">Bloodmark (Max 1):</strong> Only{" "}
+            <em>one</em> Bloodmark may be stamped per item. At the Reforging
+            Bench it produces a high-tier{" "}
+            <span className="text-rose-200 font-medium">Bloodforged</span>{" "}
+            anchor alongside your Forgemarks.
+          </li>
+          <li className="rounded-lg border border-white/10 bg-[#0d0d14] px-3 py-2">
+            <strong className="text-[#e8c786]">Fracture Rule:</strong> Cannot be
+            applied to items that already have a Fractured modifier — always
+            stamp and Reforge before any Fracturing Orb steps.
+          </li>
+        </ul>
+      </div>
+
+      {/* 4. Breach Catalysts + Catalysing Exaltation */}
+      <div className="poe-card rounded-xl p-5 space-y-3">
+        <div className="flex items-center gap-2 text-[#e8a8ff]">
+          <Gem className="w-4 h-4 text-[#c77dff]" />
+          <h3 className="font-display text-base font-semibold">
+            Breach Catalysts + Catalysing Exaltation
+          </h3>
+        </div>
+        <p className="text-xs text-[#9e9689]">
+          13 Breach Catalysts add tag-specific quality to Rings, Amulets, and
+          Jewels — boosting matching rolls or fueling targeted Exalt slams.
+        </p>
+        <div className="space-y-2 text-xs text-[#cfc7b9]">
+          <div className="rounded-lg border border-purple-400/25 bg-purple-950/20 px-3 py-2">
+            <strong className="text-purple-200">Quality Caps:</strong> Each
+            Catalyst adds <span className="font-mono">+5%</span> quality up to{" "}
+            <span className="font-mono">20%</span> on Rings, Amulets &amp;
+            Jewels — and up to <span className="font-mono text-[#f0d8a8]">50%</span>{" "}
+            on <strong className="text-[#f0d8a8]">Breach Rings</strong>.
+            Switching Catalyst type resets quality to 5%.
+          </div>
+          <div className="rounded-lg border border-fuchsia-400/30 bg-fuchsia-950/25 px-3 py-2">
+            <strong className="text-fuchsia-200">
+              Omen of Catalysing Exaltation:
+            </strong>{" "}
+            Consumes your active Catalyst quality on your next Exalted Orb to
+            multiply matching tag modifier weight by{" "}
+            <span className="font-mono text-fuchsia-100">
+              1 + quality × 0.25
+            </span>
+            × (up to <span className="font-mono font-semibold">6×</span> at 20%,
+            or <span className="font-mono font-semibold">13.5×</span> on a 50%
+            Breach Ring!).
+          </div>
+        </div>
+      </div>
+
+      {/* 5. Delirium Liquid Emotions (Amulet Anointing) */}
+      <div className="poe-card rounded-xl p-5 space-y-3">
+        <div className="flex items-center gap-2 text-[#b4b4ff]">
+          <Droplets className="w-4 h-4 text-[#9aa8ff]" />
+          <h3 className="font-display text-base font-semibold">
+            Delirium Liquid Emotions (Amulet Anointing)
+          </h3>
+        </div>
+        <p className="text-xs text-[#9e9689]">
+          Combine 3 Distilled Liquid Emotions (from Ire up to Isolation) to
+          permanently allocate a Passive Skill Tree Notable onto any
+          non-corrupted Amulet.
+        </p>
+        <div className="space-y-2 text-xs text-[#cfc7b9]">
+          <div className="rounded-lg border border-indigo-400/25 bg-indigo-950/25 px-3 py-2">
+            <strong className="text-[#b4b4ff]">10 Emotion Tiers:</strong> Ire →
+            Guilt → Greed → Paranoia → Envy → Disgust → Despair → Fear →
+            Suffering → Isolation. Higher-tier combinations unlock build-defining
+            keystones and notables.
+          </div>
+          <div className="rounded-lg border border-white/10 bg-[#0d0d14] px-3 py-2">
+            <strong className="text-[#e8c786]">Anoint Order:</strong> Anointing
+            can be overwritten freely with a new 3-emotion recipe at any time —{" "}
+            <em>until</em> you Vaal Orb the Amulet. Always anoint before
+            corrupting!
+          </div>
+        </div>
+      </div>
+
+      {/* 6. Abyssal Desecration */}
       <div className="poe-card rounded-xl p-5 space-y-3">
         <div className="flex items-center gap-2 text-[#52d681]">
           <Skull className="w-4 h-4 text-[#52d681]" />
@@ -431,29 +714,41 @@ function CraftingCheatSheet() {
           </h3>
         </div>
         <p className="text-xs text-[#9e9689]">
-          Desecrated modifiers add exclusive Lich-themed affixes (Ulaman, Amanamu, Kurgal) via a 1-of-3 reveal choice.
+          Desecrated modifiers add exclusive Lich-themed affixes (Ulaman,
+          Amanamu, Kurgal) via a 1-of-3 reveal choice.
         </p>
         <ul className="space-y-2 text-xs text-[#cfc7b9]">
           <li className="rounded-lg border border-[#52d681]/20 bg-[#52d681]/[0.05] px-3 py-2">
             <strong className="text-[#52d681]">Preserved Bones:</strong>{" "}
             <span className="text-[#e6dfd3]">Jawbone</span> (Weapons),{" "}
             <span className="text-[#e6dfd3]">Rib</span> (Armour),{" "}
-            <span className="text-[#e6dfd3]">Collarbone</span> (Jewellery).
+            <span className="text-[#e6dfd3]">Collarbone</span> (Jewellery),{" "}
+            <span className="text-[#e6dfd3]">Cranium</span> (Jewels).
           </li>
           <li className="rounded-lg border border-white/10 bg-[#0d0d14] px-3 py-2">
-            <strong className="text-[#f0d8a8]">Sinistral / Dextral Necromancy:</strong> Forces the Desecrated modifier into a Prefix (Sinistral) or Suffix (Dextral) slot.
+            <strong className="text-[#f0d8a8]">
+              Sinistral / Dextral Necromancy:
+            </strong>{" "}
+            Forces the Desecrated modifier into a Prefix (Sinistral) or Suffix
+            (Dextral) slot.
           </li>
           <li className="rounded-lg border border-white/10 bg-[#0d0d14] px-3 py-2">
-            <strong className="text-[#f0d8a8]">Omen of Abyssal Echoes:</strong> Grants 1 free reroll of the 3 reveal choices at the Well of Souls.
+            <strong className="text-[#f0d8a8]">
+              Omen of Abyssal Echoes &amp; Lich Omens:
+            </strong>{" "}
+            Abyssal Echoes grants 1 free reroll; Sovereign / Liege /
+            Blackblooded target Ulaman, Amanamu, or Kurgal mods specifically.
           </li>
           <li className="rounded-lg border border-white/10 bg-[#0d0d14] px-3 py-2">
-            <strong className="text-[#f0d8a8]">Omen of Light:</strong> Makes your next Orb of Annulment remove <em>only</em> the Desecrated mod — letting you safely retry until you hit the exact Lich mod!
+            <strong className="text-[#f0d8a8]">Omen of Light:</strong> Makes
+            your next Orb of Annulment remove <em>only</em> the Desecrated mod —
+            letting you safely retry until you hit the exact Lich mod!
           </li>
         </ul>
       </div>
 
-      {/* 4. Essential Meta-Crafting Omens */}
-      <div className="poe-card rounded-xl p-5 space-y-3">
+      {/* 7. Essential Meta-Crafting Omens */}
+      <div className="poe-card rounded-xl p-5 space-y-3 lg:col-span-2">
         <div className="flex items-center gap-2 text-[#f0d8a8]">
           <Sparkles className="w-4 h-4 text-[#c89b54]" />
           <h3 className="font-display text-base font-semibold">
@@ -461,9 +756,11 @@ function CraftingCheatSheet() {
           </h3>
         </div>
         <p className="text-xs text-[#9e9689]">
-          Activate Omens in your inventory before clicking an orb. Remember: <strong>Sinistral = Prefix</strong>, <strong>Dextral = Suffix</strong>.
+          Activate Omens in your inventory before clicking an orb. Remember:{" "}
+          <strong>Sinistral = Prefix</strong>,{" "}
+          <strong>Dextral = Suffix</strong>.
         </p>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
           {[
             {
               name: "Omen of Whittling",
@@ -474,6 +771,11 @@ function CraftingCheatSheet() {
               name: "Homogenising Exaltation",
               orb: "Exalted Orb",
               desc: "Added mod must share at least one tag with existing mods.",
+            },
+            {
+              name: "Catalysing Exaltation",
+              orb: "Exalted Orb",
+              desc: "Consumes Breach Catalyst quality to heavily weight matching tag mods.",
             },
             {
               name: "Greater Exaltation",
@@ -491,6 +793,16 @@ function CraftingCheatSheet() {
               desc: "Safely strips only a Prefix or Suffix without touching the other half.",
             },
             {
+              name: "Omen of Sanctification",
+              orb: "Divine Orb",
+              desc: "Rerolls Rare values with a 0.8×–1.2× Sanctified multiplier.",
+            },
+            {
+              name: "Omen of Putrefaction",
+              orb: "Abyssal Bone",
+              desc: "Replaces non-fractured mods with up to 6 Desecrated mods & corrupts.",
+            },
+            {
               name: "Omen of Corruption",
               orb: "Vaal Orb",
               desc: "Removes the 'no change' outcome from Vaal corruption.",
@@ -503,8 +815,12 @@ function CraftingCheatSheet() {
               <div className="flex items-center justify-between gap-1">
                 <span className="font-semibold text-[#e8c786]">{o.name}</span>
               </div>
-              <div className="font-mono text-[10px] text-purple-300">{o.orb}</div>
-              <p className="text-[11px] text-[#a79f91] leading-snug">{o.desc}</p>
+              <div className="font-mono text-[10px] text-purple-300">
+                {o.orb}
+              </div>
+              <p className="text-[11px] text-[#a79f91] leading-snug">
+                {o.desc}
+              </p>
             </div>
           ))}
         </div>

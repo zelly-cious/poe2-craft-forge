@@ -1,0 +1,3197 @@
+{
+  "subClass": "Staff",
+  "category": "weapon",
+  "bases": [
+    {
+      "id": "ashen_staff",
+      "name": "Ashen Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 1,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Firebolt",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Ashen_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "gelid_staff",
+      "name": "Gelid Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 2,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Freezing Shards",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Gelid_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "voltaic_staff",
+      "name": "Voltaic Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 2,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Lightning Bolt",
+        "values": [],
+        "tags": [
+          "lightning"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Voltaic_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "druidic_staff",
+      "name": "Druidic Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 11,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Crushing Earth",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Druidic_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "pyrophyte_staff",
+      "name": "Pyrophyte Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 16,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Solar Orb",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Pyrophyte_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "chiming_staff",
+      "name": "Chiming Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 25,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Sigil of Power",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Chiming_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "rending_staff",
+      "name": "Rending Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 33,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Soulrend",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Rending_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "reaping_staff",
+      "name": "Reaping Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 38,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Reap",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Reaping_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "icicle_staff",
+      "name": "Icicle Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 45,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Firebolt",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Icicle_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "roaring_staff",
+      "name": "Roaring Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 49,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Unleash",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Roaring_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "paralysing_staff",
+      "name": "Paralysing Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 54,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Enervating Nova",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Paralysing_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sanctified_staff",
+      "name": "Sanctified Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 58,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Consecrate",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Sanctified_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "dark_staff",
+      "name": "Dark Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 61,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Dark Pact",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Dark_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ravenous_staff",
+      "name": "Ravenous Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Feast of Flesh",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Ravenous_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "permafrost_staff",
+      "name": "Permafrost Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 75,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Heart of Ice",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Permafrost_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "dnt_unused_unused_staff",
+      "name": "[DNT-UNUSED] Unused Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Firebolt",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "DNT-UNUSED_Unused_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "reflecting_staff",
+      "name": "Reflecting Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 70,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Mirror of Refraction",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Reflecting_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "perching_staff",
+      "name": "Perching Staff",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Spiralling Conspiracy",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Perching_Staff",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "rotwood_oar",
+      "name": "Rotwood Oar",
+      "category": "weapon",
+      "subClass": "Staff",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Abyssal Pact",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Rotwood_Oar",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "staves_suffix_intelligence",
+      "group": "Intelligence",
+      "type": "suffix",
+      "template": "+# to Intelligence",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Virtuoso",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Savant",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sage",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Philosopher",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Augur",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Prodigy",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Student",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Pupil",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_increasedmana",
+      "group": "IncreasedMana",
+      "type": "prefix",
+      "template": "+# to maximum Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Blue",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              299,
+              328
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Mazarine",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              249,
+              298
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Chalybeous",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              209,
+              248
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Gentian",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              179,
+              208
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Opalescent",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              159,
+              178
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Aqua",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              129,
+              158
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Cerulean",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              109,
+              128
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Sapphire",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              69,
+              108
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Azure",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              49,
+              68
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Cobalt",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              29,
+              48
+            ]
+          ]
+        },
+        {
+          "tier": 11,
+          "name": "Beryl",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              28
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_weaponcasterdamageprefix",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "#% more Spell Damage",
+      "tags": [
+        "caster"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Runic",
+          "ilvl": 80,
+          "weight": 1,
+          "values": [
+            [
+              88,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Glyphic",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              77,
+              87
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Incanter's",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              67,
+              76
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Occultist's",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              58,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Professor's",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              51,
+              57
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Scholar's",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              44,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Adept's",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              38,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Apprentice's",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              32,
+              37
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_spelldamageandmana",
+      "group": "SpellDamageAndMana",
+      "type": "prefix",
+      "template": "#% more Spell Damage, +# to maximum Mana",
+      "tags": [
+        "mana",
+        "caster"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lich's",
+          "ilvl": 79,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              40
+            ],
+            [
+              83,
+              90
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Archmage's",
+          "ilvl": 63,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              34
+            ],
+            [
+              75,
+              82
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Mage's",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              30
+            ],
+            [
+              67,
+              74
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Warlock's",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              22,
+              25
+            ],
+            [
+              57,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Wizard's",
+          "ilvl": 23,
+          "weight": 1,
+          "values": [
+            [
+              19,
+              21
+            ],
+            [
+              49,
+              56
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Conjuror's",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              18
+            ],
+            [
+              41,
+              48
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Caster's",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              14
+            ],
+            [
+              34,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Spell Skills",
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Sorceror's",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Evoker's",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Enchanter's",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Mage's",
+          "ilvl": 5,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_increasesocketedgemlevel_2",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Fire Spell Skills",
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Infernal",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Immolating",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Blazing",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Searing",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Scorching",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_increasesocketedgemlevel_3",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Cold Spell Skills",
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Winter's",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Glacial",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Frostbitten",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Snowing",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Icy",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_increasesocketedgemlevel_4",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Lightning Spell Skills",
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Thunderous",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Storming",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Electric",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Static",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Sparking",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_increasesocketedgemlevel_5",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Chaos Spell Skills",
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Apocalyptic",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Annihilating",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Cataclysmic",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Ruinous",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Chaotic",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_increasesocketedgemlevel_6",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Physical Spell Skills",
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ravaging",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Desolating",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Tormenting",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Torturous",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Agonising",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_manaregeneration",
+      "group": "ManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nirvana",
+          "ilvl": 79,
+          "weight": 1000,
+          "values": [
+            [
+              90,
+              104
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Euphoria",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              75,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Bliss",
+          "ilvl": 42,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              74
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Elation",
+          "ilvl": 29,
+          "weight": 1000,
+          "values": [
+            [
+              45,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Joy",
+          "ilvl": 18,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              44
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Excitement",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              29
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_lifegainedfromenemydeath",
+      "group": "LifeGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Life per enemy killed",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Legend",
+          "ilvl": 77,
+          "weight": 750,
+          "values": [
+            [
+              69,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Glory",
+          "ilvl": 66,
+          "weight": 750,
+          "values": [
+            [
+              54,
+              68
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Valour",
+          "ilvl": 55,
+          "weight": 750,
+          "values": [
+            [
+              41,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Vanquishing",
+          "ilvl": 44,
+          "weight": 750,
+          "values": [
+            [
+              29,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Conquest",
+          "ilvl": 33,
+          "weight": 750,
+          "values": [
+            [
+              19,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Triumph",
+          "ilvl": 22,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Victory",
+          "ilvl": 11,
+          "weight": 750,
+          "values": [
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_managainedfromenemydeath",
+      "group": "ManaGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Mana per enemy killed",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Assimilation",
+          "ilvl": 78,
+          "weight": 750,
+          "values": [
+            [
+              36,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Devouring",
+          "ilvl": 67,
+          "weight": 750,
+          "values": [
+            [
+              28,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Siphoning",
+          "ilvl": 56,
+          "weight": 750,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Consumption",
+          "ilvl": 45,
+          "weight": 750,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Enveloping",
+          "ilvl": 34,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Infusion",
+          "ilvl": 23,
+          "weight": 750,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Osmosis",
+          "ilvl": 12,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Absorption",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_increasedcastspeed",
+      "group": "IncreasedCastSpeed",
+      "type": "suffix",
+      "template": "#% increased Cast Speed",
+      "tags": [
+        "caster",
+        "speed"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Finesse",
+          "ilvl": 80,
+          "weight": 250,
+          "values": [
+            [
+              43,
+              48
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Prestidigitation",
+          "ilvl": 70,
+          "weight": 500,
+          "values": [
+            [
+              38,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Legerdemain",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              34,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Sortilege",
+          "ilvl": 45,
+          "weight": 1000,
+          "values": [
+            [
+              29,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Expertise",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              24,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Nimbleness",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              19,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Talent",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_spellcriticalstrikechanceincrease",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance for Spells",
+      "tags": [
+        "caster",
+        "critical"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unmaking",
+          "ilvl": 76,
+          "weight": 125,
+          "values": [
+            [
+              90,
+              109
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ruin",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              80,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Calamity",
+          "ilvl": 41,
+          "weight": 500,
+          "values": [
+            [
+              70,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Disaster",
+          "ilvl": 28,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              69
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Havoc",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Menace",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              49
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "#% increased Critical Spell Damage Bonus",
+      "tags": [
+        "caster",
+        "critical"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Destruction",
+          "ilvl": 73,
+          "weight": 125,
+          "values": [
+            [
+              53,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ferocity",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              45,
+              51
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fury",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              38,
+              44
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rage",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Anger",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              23,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Ire",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              21
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_lightradiusandmanaregeneration",
+      "group": "LightRadiusAndManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate, #% increased Light Radius",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Hearth",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              22
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Kindling",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              17
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Warmth",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              12
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_ignitechanceincrease",
+      "group": "IgniteChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Flammability Magnitude",
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Conflagration",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              91,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Combustion",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              81,
+              90
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Incineration",
+          "ilvl": 45,
+          "weight": 1000,
+          "values": [
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Scorching",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              61,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Ignition",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              51,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_freezedamageincrease",
+      "group": "FreezeDamageIncrease",
+      "type": "suffix",
+      "template": "#% increased Freeze Buildup",
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Arctic",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Hyperboreal",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              61,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Glacier",
+          "ilvl": 45,
+          "weight": 1000,
+          "values": [
+            [
+              51,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Bleakness",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Freezing",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_shockchanceincrease",
+      "group": "ShockChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased chance to Shock",
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Thunderbolt",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              91,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Voltages",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              81,
+              90
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Electrocution",
+          "ilvl": 45,
+          "weight": 1000,
+          "values": [
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Zapping",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              61,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Shocking",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              51,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_firedamage",
+      "group": "FireDamage",
+      "type": "prefix",
+      "template": "Gain #% of Damage as Extra Fire Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flamebound",
+          "ilvl": 80,
+          "weight": 500,
+          "values": [
+            [
+              55,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Infernal",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              49,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Zealot's",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              43,
+              48
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fanatic's",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              37,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Ardent",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              31,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Fervent",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_colddamage",
+      "group": "ColdDamage",
+      "type": "prefix",
+      "template": "Gain #% of Damage as Extra Cold Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Frostbound",
+          "ilvl": 80,
+          "weight": 500,
+          "values": [
+            [
+              55,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ruthless",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              49,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Malicious",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              43,
+              48
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Destructive",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              37,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Pernicious",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              31,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Malignant",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_lightningdamage",
+      "group": "LightningDamage",
+      "type": "prefix",
+      "template": "Gain #% of Damage as Extra Lightning Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Stormbound",
+          "ilvl": 80,
+          "weight": 500,
+          "values": [
+            [
+              55,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Electrifying",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              49,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Vorpal",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              43,
+              48
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fatal",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              37,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Lethal",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              31,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Deadly",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_additionalchargechance",
+      "group": "AdditionalChargeChance",
+      "type": "suffix",
+      "template": "#% chance when you gain a Power Charge to gain an additional Power Charge",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Power",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_curseeffectiveness",
+      "group": "CurseEffectiveness",
+      "type": "suffix",
+      "template": "#% increased Curse Magnitudes",
+      "tags": [
+        "caster"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Torment",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              19,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Affliction",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_witheredeffect",
+      "group": "WitheredEffect",
+      "type": "suffix",
+      "template": "#% increased Withered Magnitude",
+      "tags": [
+        "chaos"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Entropy",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Turmoil",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              19,
+              29
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_increaseddecay",
+      "group": "IncreasedDecay",
+      "type": "suffix",
+      "template": "#% increased Decay inflicted",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Putrefaction",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              57
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Rot",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              37
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_exposureeffect",
+      "group": "ExposureEffect",
+      "type": "suffix",
+      "template": "#% increased Exposure Effect",
+      "tags": [
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Storms",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Decline",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_elementalinfusion",
+      "group": "ElementalInfusion",
+      "type": "suffix",
+      "template": "+# to maximum number of Elemental Infusions",
+      "tags": [
+        "elemental"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Hording",
+          "ilvl": 79,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Collection",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_spellsfire2additionalprojectilechance",
+      "group": "SpellsFire2AdditionalProjectileChance",
+      "type": "suffix",
+      "template": "#% chance for Spell Skills to fire 2 additional Projectiles",
+      "tags": [
+        "caster",
+        "fire"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Abundance",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Splintering",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "staves_prefix_chaosdamage",
+      "group": "ChaosDamage",
+      "type": "prefix",
+      "template": "Gain #% of Damage as Extra Chaos Damage",
+      "tags": [
+        "chaos",
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_basespirit",
+      "group": "BaseSpirit",
+      "type": "prefix",
+      "template": "+# to Spirit",
+      "tags": [
+        "spirit",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_weaponcasterdamageprefix",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "#% more Spell Damage with Spells that cost Life",
+      "tags": [
+        "life",
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              71,
+              81
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_elementalinfusion",
+      "group": "ElementalInfusion",
+      "type": "prefix",
+      "template": "+# to maximum number of Elemental Infusions",
+      "tags": [
+        "elemental",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_weaponcasterdamageprefix_2",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "#% increased Spell Damage per 100 maximum Mana",
+      "tags": [
+        "life",
+        "mana",
+        "attack",
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_archonduration",
+      "group": "ArchonDuration",
+      "type": "suffix",
+      "template": "#% increased Archon Buff duration",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_additionalblock",
+      "group": "AdditionalBlock",
+      "type": "suffix",
+      "template": "+#% to Block chance",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_skilllifecost",
+      "group": "SkillLifeCost",
+      "type": "suffix",
+      "template": "#% of Spell Mana Cost Converted to Life Cost",
+      "tags": [
+        "life",
+        "caster",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_archondelayrecovery",
+      "group": "ArchonDelayRecovery",
+      "type": "suffix",
+      "template": "Archon recovery period expires #% faster",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_maximumpuppeteerstacks",
+      "group": "MaximumPuppeteerStacks",
+      "type": "suffix",
+      "template": "+# maximum stacks of Puppet Master",
+      "tags": [
+        "minion",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_spellsfire2additionalprojectilechance",
+      "group": "SpellsFire2AdditionalProjectileChance",
+      "type": "suffix",
+      "template": "#% chance for Spell Skills to fire 2 additional Projectiles",
+      "tags": [
+        "caster",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_suffix_castspeedonlowlife",
+      "group": "CastSpeedOnLowLife",
+      "type": "suffix",
+      "template": "#% increased Cast Speed when on Low Life",
+      "tags": [
+        "caster",
+        "speed",
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_weaponcasterdamageprefix_3",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "#% increased Spell Damage per 100 Maximum Life",
+      "tags": [
+        "life",
+        "attack",
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "staves_prefix_ailmenteffect",
+      "group": "AilmentEffect",
+      "type": "prefix",
+      "template": "#% increased Magnitude of Damaging Ailments you inflict",
+      "tags": [
+        "ailment",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Staff"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              64
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

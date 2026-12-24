@@ -1,0 +1,3711 @@
+{
+  "subClass": "Crest Shield",
+  "category": "offhand",
+  "bases": [
+    {
+      "id": "blazon_crest_shield",
+      "name": "Blazon Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "10",
+        "Energy Shield": "6",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Blazon_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sigil_crest_shield",
+      "name": "Sigil Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 7,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "20",
+        "Energy Shield": "9",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Sigil_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "emblem_crest_shield",
+      "name": "Emblem Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "34",
+        "Energy Shield": "12",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Emblem_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "jingling_crest_shield",
+      "name": "Jingling Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "53",
+        "Energy Shield": "17",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Jingling_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sectarian_crest_shield",
+      "name": "Sectarian Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "61",
+        "Energy Shield": "19",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Sectarian_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "omen_crest_shield",
+      "name": "Omen Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 36,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "66",
+        "Energy Shield": "20",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Omen_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "wayward_crest_shield",
+      "name": "Wayward Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "80",
+        "Energy Shield": "23",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Wayward_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "seer_crest_shield",
+      "name": "Seer Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "88",
+        "Energy Shield": "25",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Seer_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "stoic_crest_shield",
+      "name": "Stoic Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "94",
+        "Energy Shield": "27",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Stoic_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "empyreal_crest_shield",
+      "name": "Empyreal Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 57,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "99",
+        "Energy Shield": "28",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Empyreal_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "deified_crest_shield",
+      "name": "Deified Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "105",
+        "Energy Shield": "29",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Deified_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "painted_crest_shield",
+      "name": "Painted Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "80",
+        "Energy Shield": "23",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Painted_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "engraved_crest_shield",
+      "name": "Engraved Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "85",
+        "Energy Shield": "24",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Engraved_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "descry_crest_shield",
+      "name": "Descry Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "89",
+        "Energy Shield": "26",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Descry_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "dekharan_crest_shield",
+      "name": "Dekharan Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "94",
+        "Energy Shield": "27",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Dekharan_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "quartered_crest_shield",
+      "name": "Quartered Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "102",
+        "Energy Shield": "29",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Quartered_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "glowering_crest_shield",
+      "name": "Glowering Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 62,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "107",
+        "Energy Shield": "30",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Glowering_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "intricate_crest_shield",
+      "name": "Intricate Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "112",
+        "Energy Shield": "31",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Intricate_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "sekheman_crest_shield",
+      "name": "Sekheman Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "123",
+        "Energy Shield": "34",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Sekheman_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "vaal_crest_shield",
+      "name": "Vaal Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "134",
+        "Energy Shield": "37",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Vaal_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "blacksteel_crest_shield",
+      "name": "Blacksteel Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "145",
+        "Energy Shield": "40",
+        "Base Movement Speed": "-0.015"
+      },
+      "poe2dbSlug": "Blacksteel_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_blazon_crest_shield",
+      "name": "Runeforged Blazon Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "10",
+        "Energy Shield": "6",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "12"
+      },
+      "poe2dbSlug": "Runeforged_Blazon_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_sigil_crest_shield",
+      "name": "Runeforged Sigil Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 7,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "20",
+        "Energy Shield": "9",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "16"
+      },
+      "poe2dbSlug": "Runeforged_Sigil_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_emblem_crest_shield",
+      "name": "Runeforged Emblem Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "34",
+        "Energy Shield": "12",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "22"
+      },
+      "poe2dbSlug": "Runeforged_Emblem_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_jingling_crest_shield",
+      "name": "Runeforged Jingling Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "53",
+        "Energy Shield": "17",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runeforged_Jingling_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_sectarian_crest_shield",
+      "name": "Runeforged Sectarian Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "61",
+        "Energy Shield": "19",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "33"
+      },
+      "poe2dbSlug": "Runeforged_Sectarian_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_omen_crest_shield",
+      "name": "Runeforged Omen Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 36,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "66",
+        "Energy Shield": "20",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runeforged_Omen_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_wayward_crest_shield",
+      "name": "Runeforged Wayward Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "80",
+        "Energy Shield": "23",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "38"
+      },
+      "poe2dbSlug": "Runeforged_Wayward_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_seer_crest_shield",
+      "name": "Runeforged Seer Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "88",
+        "Energy Shield": "25",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "40"
+      },
+      "poe2dbSlug": "Runeforged_Seer_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_stoic_crest_shield",
+      "name": "Runeforged Stoic Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "94",
+        "Energy Shield": "27",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Stoic_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_empyreal_crest_shield",
+      "name": "Runeforged Empyreal Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 57,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "89",
+        "Energy Shield": "25",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Empyreal_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_deified_crest_shield",
+      "name": "Runeforged Deified Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "84",
+        "Energy Shield": "24",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "83"
+      },
+      "poe2dbSlug": "Runeforged_Deified_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_dekharan_crest_shield",
+      "name": "Runeforged Dekharan Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "79",
+        "Energy Shield": "22",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runeforged_Dekharan_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_quartered_crest_shield",
+      "name": "Runeforged Quartered Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "94",
+        "Energy Shield": "26",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "41"
+      },
+      "poe2dbSlug": "Runeforged_Quartered_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_glowering_crest_shield",
+      "name": "Runeforged Glowering Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 62,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "86",
+        "Energy Shield": "24",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "59"
+      },
+      "poe2dbSlug": "Runeforged_Glowering_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_intricate_crest_shield",
+      "name": "Runeforged Intricate Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "106",
+        "Energy Shield": "29",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "44"
+      },
+      "poe2dbSlug": "Runeforged_Intricate_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_sekheman_crest_shield",
+      "name": "Runeforged Sekheman Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "86",
+        "Energy Shield": "24",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "106"
+      },
+      "poe2dbSlug": "Runeforged_Sekheman_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_vaal_crest_shield",
+      "name": "Runeforged Vaal Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "126",
+        "Energy Shield": "35",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Vaal_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_blacksteel_crest_shield",
+      "name": "Runeforged Blacksteel Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "52",
+        "Energy Shield": "15",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "194"
+      },
+      "poe2dbSlug": "Runeforged_Blacksteel_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_blazon_crest_shield",
+      "name": "Runemastered Blazon Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "43",
+        "Energy Shield": "13",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "47"
+      },
+      "poe2dbSlug": "Runemastered_Blazon_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_sigil_crest_shield",
+      "name": "Runemastered Sigil Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "65",
+        "Energy Shield": "19",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "12"
+      },
+      "poe2dbSlug": "Runemastered_Sigil_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_emblem_crest_shield",
+      "name": "Runemastered Emblem Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "48",
+        "Energy Shield": "14",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runemastered_Emblem_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_jingling_crest_shield",
+      "name": "Runemastered Jingling Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "41",
+        "Energy Shield": "12",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runemastered_Jingling_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_omen_crest_shield",
+      "name": "Runemastered Omen Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "42",
+        "Energy Shield": "12",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "82"
+      },
+      "poe2dbSlug": "Runemastered_Omen_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_intricate_crest_shield",
+      "name": "Runemastered Intricate Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%",
+        "Armour": "78",
+        "Energy Shield": "22",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "62"
+      },
+      "poe2dbSlug": "Runemastered_Intricate_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_deified_crest_shield",
+      "name": "Runemastered Deified Crest Shield",
+      "category": "offhand",
+      "subClass": "Crest Shield",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Armour": "56",
+        "Energy Shield": "16",
+        "Base Movement Speed": "-0.015",
+        "Runic Ward": "150"
+      },
+      "poe2dbSlug": "Runemastered_Deified_Crest_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest11.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "crest_shields_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_intelligence",
+      "group": "Intelligence",
+      "type": "suffix",
+      "template": "+# to Intelligence",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Virtuoso",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Savant",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sage",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Philosopher",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Augur",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Prodigy",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Student",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Pupil",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_allresistances",
+      "group": "AllResistances",
+      "type": "suffix",
+      "template": "+#% to all Elemental Resistances",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Span",
+          "ilvl": 80,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Rainbow",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Variegation",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Kaleidoscope",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Prism",
+          "ilvl": 26,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Crystal",
+          "ilvl": 12,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_prefix_increasedlife",
+      "group": "IncreasedLife",
+      "type": "prefix",
+      "template": "+# to maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vigorous",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              180,
+              199
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Fecund",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              160,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Athlete's",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              140,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Virile",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Rotund",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Robust",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              80,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Stout",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Stalwart",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Sanguine",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Healthy",
+          "ilvl": 6,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 11,
+          "name": "Hale",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_prefix_baselocaldefences",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to Armour, +# to maximum Energy Shield",
+      "tags": [
+        "defence",
+        "armour",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Saintly",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              128,
+              149
+            ],
+            [
+              37,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Consecrated",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              103,
+              127
+            ],
+            [
+              30,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Beatified",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              86,
+              102
+            ],
+            [
+              26,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Hallowed",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              72,
+              85
+            ],
+            [
+              22,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Sanctified",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              47,
+              71
+            ],
+            [
+              16,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Anointed",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              46
+            ],
+            [
+              9,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Blessed",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              16
+            ],
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_prefix_defencespercent",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Armour and Energy Shield",
+      "tags": [
+        "defence",
+        "armour",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Interpermeated",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              101,
+              110
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Inspired",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Interpolated",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Inculcated",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Infused",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Instilled",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Ingrained",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Infixed",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_prefix_defencespercentandstunthreshold",
+      "group": "DefencesPercentAndStunThreshold",
+      "type": "prefix",
+      "template": "#% increased Armour and Energy Shield, +# to Stun Threshold",
+      "tags": [
+        "armour",
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Sentinel's",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              95,
+              136
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Warden's",
+          "ilvl": 63,
+          "weight": 1,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              64,
+              94
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Guardian's",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              41,
+              63
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Keeper's",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              25,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Protector's",
+          "ilvl": 19,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              14,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Defender's",
+          "ilvl": 10,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_stunthreshold",
+      "group": "StunThreshold",
+      "type": "suffix",
+      "template": "+# to Stun Threshold",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Obsidian Skin",
+          "ilvl": 72,
+          "weight": 1,
+          "values": [
+            [
+              254,
+              304
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Corundum Skin",
+          "ilvl": 63,
+          "weight": 1,
+          "values": [
+            [
+              207,
+              253
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Adamantite Skin",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              164,
+              206
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Platinum Skin",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              125,
+              163
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Granite Skin",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              98,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Steel Skin",
+          "ilvl": 29,
+          "weight": 1,
+          "values": [
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Iron Skin",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              50,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Stone Skin",
+          "ilvl": 15,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of Reinforced Skin",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "of Thick Skin",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_prefix_thorns",
+      "group": "Thorns",
+      "type": "prefix",
+      "template": "# to # Physical Thorns damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Jagged",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              101,
+              151
+            ],
+            [
+              152,
+              220
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Edged",
+          "ilvl": 63,
+          "weight": 1,
+          "values": [
+            [
+              64,
+              97
+            ],
+            [
+              98,
+              145
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Spiked",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              60
+            ],
+            [
+              61,
+              92
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Pointed",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              24,
+              35
+            ],
+            [
+              36,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Barbed",
+          "ilvl": 19,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              16
+            ],
+            [
+              17,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Spiny",
+          "ilvl": 10,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Thorny",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_prefix_increasedshieldblockpercentage",
+      "group": "IncreasedShieldBlockPercentage",
+      "type": "prefix",
+      "template": "#% increased Block chance",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Adamant",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Unrelenting",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Steadfast",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_maximumfireresist",
+      "group": "MaximumFireResist",
+      "type": "suffix",
+      "template": "+#% to Maximum Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Solar Storm",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Molten Core",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Bushfire",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_maximumcoldresist",
+      "group": "MaximumColdResist",
+      "type": "suffix",
+      "template": "+#% to Maximum Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Mammoth",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Tundra",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Furs",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_maximumlightningresistance",
+      "group": "MaximumLightningResistance",
+      "type": "suffix",
+      "template": "+#% to Maximum Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Lightning Rod",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Shockproofing",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Impedance",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_maximumchaosresistance",
+      "group": "MaximumChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Maximum Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Harmony",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Concord",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Regularity",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_maximumresistances",
+      "group": "MaximumResistances",
+      "type": "suffix",
+      "template": "+#% to all Maximum Elemental Resistances",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Everlasting",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Deathless",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_energyshieldregeneration",
+      "group": "EnergyShieldRegeneration",
+      "type": "suffix",
+      "template": "#% increased Energy Shield Recharge Rate",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Suffusion",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ardour",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Buffering",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_armourappliestoelementaldamage",
+      "group": "ArmourAppliesToElementalDamage",
+      "type": "suffix",
+      "template": "+#% of Armour also applies to Elemental Damage",
+      "tags": [
+        "defence",
+        "armour",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Thermokryptance",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              44,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Furring",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              38,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Padding",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              32,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Lining",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              31
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Sheathing",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Covering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              19
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "crest_shields_suffix_maximumresistances",
+      "group": "MaximumResistances",
+      "type": "suffix",
+      "template": "+#% to all maximum Resistances",
+      "tags": [
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_heavystundecayrate",
+      "group": "HeavyStunDecayRate",
+      "type": "suffix",
+      "template": "Your Heavy Stun buildup empties #% faster",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_shieldskillsstunningalsofullybreaksarmour",
+      "group": "ShieldSkillsStunningAlsoFullyBreaksArmour",
+      "type": "suffix",
+      "template": "Shield Skills fully Break Armour when they Heavy Stun targets",
+      "tags": [
+        "armour",
+        "defence",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_reducedcurseeffect",
+      "group": "ReducedCurseEffect",
+      "type": "suffix",
+      "template": "#% reduced effect of Curses on you",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_damagetakengainedaslife",
+      "group": "DamageTakenGainedAsLife",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Life",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_energyshieldrechargerateifblockedrecently",
+      "group": "EnergyShieldRechargeRateIfBlockedRecently",
+      "type": "suffix",
+      "template": "#% increased Energy Shield Recharge Rate if you've Blocked Recently",
+      "tags": [
+        "defence",
+        "energy_shield",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_gainmanaonblock",
+      "group": "GainManaOnBlock",
+      "type": "suffix",
+      "template": "# Mana gained when you Block",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_armourappliestochaosdamage",
+      "group": "ArmourAppliesToChaosDamage",
+      "type": "suffix",
+      "template": "+#% of Armour also applies to Chaos Damage",
+      "tags": [
+        "armour",
+        "defence",
+        "chaos",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              23,
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_percentdamagegoestomana",
+      "group": "PercentDamageGoesToMana",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_elementaldamagetakenrecoupedasenergyshield",
+      "group": "ElementalDamageTakenRecoupedAsEnergyShield",
+      "type": "suffix",
+      "template": "#% of Elemental Damage taken Recouped as Energy Shield",
+      "tags": [
+        "energy_shield",
+        "defence",
+        "elemental",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_physicaldamagetakenaslightningwhileactiveblocking",
+      "group": "PhysicalDamageTakenAsLightningWhileActiveBlocking",
+      "type": "suffix",
+      "template": "#% of Physical damage taken as Lightning damage while Blocking, You take +#% of damage from Blocked Hits while Blocking",
+      "tags": [
+        "physical",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              40
+            ],
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_maximumblockchance",
+      "group": "MaximumBlockChance",
+      "type": "suffix",
+      "template": "+#% to maximum Block chance",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_chancetotakecriticalstrike",
+      "group": "ChanceToTakeCriticalStrike",
+      "type": "suffix",
+      "template": "Hits have #% reduced Critical Hit Chance against you",
+      "tags": [
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crest_shields_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crest Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

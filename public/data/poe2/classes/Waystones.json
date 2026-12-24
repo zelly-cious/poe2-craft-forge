@@ -1,0 +1,3938 @@
+{
+  "subClass": "Waystone",
+  "category": "waystone",
+  "bases": [
+    {
+      "id": "waystone_tier_1",
+      "name": "Waystone (Tier 1)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "65"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_1%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap1.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_2",
+      "name": "Waystone (Tier 2)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "66"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_2%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap2.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_3",
+      "name": "Waystone (Tier 3)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "67"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_3%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap3.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_4",
+      "name": "Waystone (Tier 4)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "68"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_4%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap4.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_5",
+      "name": "Waystone (Tier 5)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "69"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_5%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap5.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_6",
+      "name": "Waystone (Tier 6)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "70"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_6%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap6.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_7",
+      "name": "Waystone (Tier 7)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "71"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_7%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap7.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_8",
+      "name": "Waystone (Tier 8)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "72"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_8%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap8.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_9",
+      "name": "Waystone (Tier 9)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "73"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_9%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap9.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_10",
+      "name": "Waystone (Tier 10)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "74"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_10%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_11",
+      "name": "Waystone (Tier 11)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "75"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_11%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_12",
+      "name": "Waystone (Tier 12)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "76"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_12%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap12.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_13",
+      "name": "Waystone (Tier 13)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "77"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_13%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_14",
+      "name": "Waystone (Tier 14)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "78"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_14%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap14.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_15",
+      "name": "Waystone (Tier 15)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "79"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_15%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap15.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "waystone_tier_16",
+      "name": "Waystone (Tier 16)",
+      "category": "waystone",
+      "subClass": "Waystone",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {
+        "Area Level": "80"
+      },
+      "poe2dbSlug": "Waystone_%28Tier_16%29",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/EndgameMaps/EndgameMap16.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "waystones_suffix_rare_monsters_have_1_additional_modi",
+      "group": "rare_monsters_have_1_additional_modi",
+      "type": "suffix",
+      "template": "Rare Monsters have # additional Modifiers, #% increased Waystones found in Area, #% increased Rare Monsters",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              25,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_5_9_of_damage_as_extra",
+      "group": "monsters_deal_5_9_of_damage_as_extra",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Fire, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "fire"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              9
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_10_14_of_damage_as_ext",
+      "group": "monsters_deal_10_14_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Fire, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "fire"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_15_19_of_damage_as_ext",
+      "group": "monsters_deal_15_19_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Fire, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "fire"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_20_24_of_damage_as_ext",
+      "group": "monsters_deal_20_24_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Fire, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "fire"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_5_9_of_damage_as_extra_2",
+      "group": "monsters_deal_5_9_of_damage_as_extra",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Cold, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "cold"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              9
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_10_14_of_damage_as_ext_2",
+      "group": "monsters_deal_10_14_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Cold, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "cold"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_15_19_of_damage_as_ext_2",
+      "group": "monsters_deal_15_19_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Cold, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "cold"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_20_24_of_damage_as_ext_2",
+      "group": "monsters_deal_20_24_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Cold, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "cold"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_5_9_of_damage_as_extra_3",
+      "group": "monsters_deal_5_9_of_damage_as_extra",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Lightning, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              9
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_10_14_of_damage_as_ext_3",
+      "group": "monsters_deal_10_14_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Lightning, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_15_19_of_damage_as_ext_3",
+      "group": "monsters_deal_15_19_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Lightning, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_20_24_of_damage_as_ext_3",
+      "group": "monsters_deal_20_24_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Lightning, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_5_9_increased_monster_damage_25_more",
+      "group": "5_9_increased_monster_damage_25_more",
+      "type": "prefix",
+      "template": "#% increased Monster Damage, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              9
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_10_14_increased_monster_damage_25_mo",
+      "group": "10_14_increased_monster_damage_25_mo",
+      "type": "prefix",
+      "template": "#% increased Monster Damage, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_15_19_increased_monster_damage_25_mo",
+      "group": "15_19_increased_monster_damage_25_mo",
+      "type": "prefix",
+      "template": "#% increased Monster Damage, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_20_24_increased_monster_damage_25_mo",
+      "group": "20_24_increased_monster_damage_25_mo",
+      "type": "prefix",
+      "template": "#% increased Monster Damage, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_10_15_increased_attack",
+      "group": "monsters_have_10_15_increased_attack",
+      "type": "prefix",
+      "template": "Monsters have #% increased Attack, Cast and Movement Speed, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "attack",
+        "speed"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              15
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              25,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_80_120_increased_criti",
+      "group": "monsters_have_80_120_increased_criti",
+      "type": "prefix",
+      "template": "Monsters have #% increased Critical Hit Chance, Monsters have +#% Critical Damage Bonus, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "critical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              120
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_140_180_increased_crit",
+      "group": "monsters_have_140_180_increased_crit",
+      "type": "prefix",
+      "template": "Monsters have #% increased Critical Hit Chance, Monsters have +#% Critical Damage Bonus, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "critical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              140,
+              180
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_200_240_increased_crit",
+      "group": "monsters_have_200_240_increased_crit",
+      "type": "prefix",
+      "template": "Monsters have #% increased Critical Hit Chance, Monsters have +#% Critical Damage Bonus, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "critical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              200,
+              240
+            ],
+            [
+              21,
+              25
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_260_300_increased_crit",
+      "group": "monsters_have_260_300_increased_crit",
+      "type": "prefix",
+      "template": "Monsters have #% increased Critical Hit Chance, Monsters have +#% Critical Damage Bonus, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "critical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              260,
+              300
+            ],
+            [
+              26,
+              30
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_10_14_more_monster_life_23_more_magi",
+      "group": "10_14_more_monster_life_23_more_magi",
+      "type": "prefix",
+      "template": "#% more Monster Life, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "life"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_15_19_more_monster_life_23_more_magi",
+      "group": "15_19_more_monster_life_23_more_magi",
+      "type": "prefix",
+      "template": "#% more Monster Life, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "life"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_20_25_more_monster_life_23_more_magi",
+      "group": "20_25_more_monster_life_23_more_magi",
+      "type": "prefix",
+      "template": "#% more Monster Life, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "life"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              25
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_26_30_more_monster_life_23_more_magi",
+      "group": "26_30_more_monster_life_23_more_magi",
+      "type": "prefix",
+      "template": "#% more Monster Life, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "life"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_20_24_monster_elemental_resistances",
+      "group": "20_24_monster_elemental_resistances_",
+      "type": "suffix",
+      "template": "+#% Monster Elemental Resistances, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_25_29_monster_elemental_resistances",
+      "group": "25_29_monster_elemental_resistances_",
+      "type": "suffix",
+      "template": "+#% Monster Elemental Resistances, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              29
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_30_34_monster_elemental_resistances",
+      "group": "30_34_monster_elemental_resistances_",
+      "type": "suffix",
+      "template": "+#% Monster Elemental Resistances, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              34
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_35_40_monster_elemental_resistances",
+      "group": "35_40_monster_elemental_resistances_",
+      "type": "suffix",
+      "template": "+#% Monster Elemental Resistances, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              40
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monsters_are_armoured_18_more_magic",
+      "group": "monsters_are_armoured_18_more_magic_",
+      "type": "suffix",
+      "template": "Monsters are Armoured, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monsters_are_evasive_6_more_pack_siz",
+      "group": "monsters_are_evasive_6_more_pack_siz",
+      "type": "suffix",
+      "template": "Monsters are Evasive, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monsters_gain_12_25_of_maximum_life",
+      "group": "monsters_gain_12_25_of_maximum_life_",
+      "type": "suffix",
+      "template": "Monsters gain #% of maximum Life as Extra maximum Energy Shield, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "life",
+        "energy_shield",
+        "defence"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              25
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_13_19_chance_to_poison",
+      "group": "monsters_have_13_19_chance_to_poison",
+      "type": "prefix",
+      "template": "Monsters have #% chance to Poison on Hit, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              19
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_20_26_chance_to_poison",
+      "group": "monsters_have_20_26_chance_to_poison",
+      "type": "prefix",
+      "template": "Monsters have #% chance to Poison on Hit, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              26
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_27_33_chance_to_poison",
+      "group": "monsters_have_27_33_chance_to_poison",
+      "type": "prefix",
+      "template": "Monsters have #% chance to Poison on Hit, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              33
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_34_40_chance_to_poison",
+      "group": "monsters_have_34_40_chance_to_poison",
+      "type": "prefix",
+      "template": "Monsters have #% chance to Poison on Hit, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              34,
+              40
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_5_10_chance_to_inflict",
+      "group": "monsters_have_5_10_chance_to_inflict",
+      "type": "prefix",
+      "template": "Monsters have #% chance to inflict Bleeding on Hit, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_10_15_chance_to_inflic",
+      "group": "monsters_have_10_15_chance_to_inflic",
+      "type": "prefix",
+      "template": "Monsters have #% chance to inflict Bleeding on Hit, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              15
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_15_20_chance_to_inflic",
+      "group": "monsters_have_15_20_chance_to_inflic",
+      "type": "prefix",
+      "template": "Monsters have #% chance to inflict Bleeding on Hit, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              20
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_20_25_chance_to_inflic",
+      "group": "monsters_have_20_25_chance_to_inflic",
+      "type": "prefix",
+      "template": "Monsters have #% chance to inflict Bleeding on Hit, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              25
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monsters_have_30_39_increased_ailmen",
+      "group": "monsters_have_30_39_increased_ailmen",
+      "type": "suffix",
+      "template": "Monsters have #% increased Ailment Threshold, Monsters have #% increased Stun Threshold, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ],
+            [
+              30,
+              39
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monsters_have_50_59_increased_ailmen",
+      "group": "monsters_have_50_59_increased_ailmen",
+      "type": "suffix",
+      "template": "Monsters have #% increased Ailment Threshold, Monsters have #% increased Stun Threshold, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              59
+            ],
+            [
+              40,
+              49
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monsters_have_70_79_increased_ailmen",
+      "group": "monsters_have_70_79_increased_ailmen",
+      "type": "suffix",
+      "template": "Monsters have #% increased Ailment Threshold, Monsters have #% increased Stun Threshold, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              70,
+              79
+            ],
+            [
+              70,
+              79
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              70,
+              79
+            ],
+            [
+              60,
+              69
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_break_armour_equal_to_15_20",
+      "group": "monsters_break_armour_equal_to_15_20",
+      "type": "prefix",
+      "template": "Monsters Break Armour equal to #% of Physical Damage dealt, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "armour",
+        "defence",
+        "physical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              20
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_break_armour_equal_to_20_25",
+      "group": "monsters_break_armour_equal_to_20_25",
+      "type": "prefix",
+      "template": "Monsters Break Armour equal to #% of Physical Damage dealt, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "armour",
+        "defence",
+        "physical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              25
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_break_armour_equal_to_25_30",
+      "group": "monsters_break_armour_equal_to_25_30",
+      "type": "prefix",
+      "template": "Monsters Break Armour equal to #% of Physical Damage dealt, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "armour",
+        "defence",
+        "physical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              30
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_break_armour_equal_to_30_45",
+      "group": "monsters_break_armour_equal_to_30_45",
+      "type": "prefix",
+      "template": "Monsters Break Armour equal to #% of Physical Damage dealt, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "armour",
+        "defence",
+        "physical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              45
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_10_20_increased_accura",
+      "group": "monsters_have_10_20_increased_accura",
+      "type": "prefix",
+      "template": "Monsters have #% increased Accuracy Rating, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "attack"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              20
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_20_30_increased_accura",
+      "group": "monsters_have_20_30_increased_accura",
+      "type": "prefix",
+      "template": "Monsters have #% increased Accuracy Rating, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "attack"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              30
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_30_40_increased_accura",
+      "group": "monsters_have_30_40_increased_accura",
+      "type": "prefix",
+      "template": "Monsters have #% increased Accuracy Rating, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "attack"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              40
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_40_50_increased_accura",
+      "group": "monsters_have_40_50_increased_accura",
+      "type": "prefix",
+      "template": "Monsters have #% increased Accuracy Rating, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "attack"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              50
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_5_9_of_damage_as_extra_4",
+      "group": "monsters_deal_5_9_of_damage_as_extra",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Chaos, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "chaos"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              9
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_10_14_of_damage_as_ext_4",
+      "group": "monsters_deal_10_14_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Chaos, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "chaos"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_15_19_of_damage_as_ext_4",
+      "group": "monsters_deal_15_19_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Chaos, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "chaos"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_deal_20_24_of_damage_as_ext_4",
+      "group": "monsters_deal_20_24_of_damage_as_ext",
+      "type": "prefix",
+      "template": "Monsters deal #% of Damage as Extra Chaos, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "chaos"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_50_60_increased_stun_b",
+      "group": "monsters_have_50_60_increased_stun_b",
+      "type": "prefix",
+      "template": "Monsters have #% increased Stun Buildup, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              60
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_70_80_increased_stun_b",
+      "group": "monsters_have_70_80_increased_stun_b",
+      "type": "prefix",
+      "template": "Monsters have #% increased Stun Buildup, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              70,
+              80
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_90_100_increased_stun",
+      "group": "monsters_have_90_100_increased_stun_",
+      "type": "prefix",
+      "template": "Monsters have #% increased Stun Buildup, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              90,
+              100
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_have_100_110_increased_stun",
+      "group": "monsters_have_100_110_increased_stun",
+      "type": "prefix",
+      "template": "Monsters have #% increased Stun Buildup, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              100,
+              110
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monster_have_60_79_increased_element",
+      "group": "monster_have_60_79_increased_element",
+      "type": "suffix",
+      "template": "Monster have #% increased Elemental Ailment Application, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              79
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monster_have_80_99_increased_element",
+      "group": "monster_have_80_99_increased_element",
+      "type": "suffix",
+      "template": "Monster have #% increased Elemental Ailment Application, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              99
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monster_have_100_119_increased_eleme",
+      "group": "monster_have_100_119_increased_eleme",
+      "type": "suffix",
+      "template": "Monster have #% increased Elemental Ailment Application, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              100,
+              119
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monster_have_120_130_increased_eleme",
+      "group": "monster_have_120_130_increased_eleme",
+      "type": "suffix",
+      "template": "Monster have #% increased Elemental Ailment Application, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              120,
+              130
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_fire_2_additional_projectil",
+      "group": "monsters_fire_2_additional_projectil",
+      "type": "prefix",
+      "template": "Monsters fire # additional Projectiles, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "fire"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              25,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monsters_fire_3_additional_projectil",
+      "group": "monsters_fire_3_additional_projectil",
+      "type": "prefix",
+      "template": "Monsters fire # additional Projectiles, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "fire"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              3,
+              3
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              25,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monsters_have_50_increased_area_of_e",
+      "group": "monsters_have_50_increased_area_of_e",
+      "type": "suffix",
+      "template": "Monsters have #% increased Area of Effect, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              50
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_are_periodically_cursed_with",
+      "group": "players_are_periodically_cursed_with",
+      "type": "suffix",
+      "template": "Players are periodically Cursed with Enfeeble, Monsters have #% more Effectiveness, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_are_periodically_cursed_with_2",
+      "group": "players_are_periodically_cursed_with",
+      "type": "suffix",
+      "template": "Players are periodically Cursed with Temporal Chains, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              8
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_are_periodically_cursed_with_3",
+      "group": "players_are_periodically_cursed_with",
+      "type": "suffix",
+      "template": "Players are periodically Cursed with Elemental Weakness, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              13
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_ignited_ground_m",
+      "group": "area_has_patches_of_ignited_ground_m",
+      "type": "suffix",
+      "template": "Area has patches of Ignited Ground, Monsters have #% more Effectiveness, #% more Waystones found in Area, ground fire art variation [1033], map ground effect patches per 100 tiles [4], map ground effect radius [20]",
+      "tags": [
+        "waystone",
+        "fire"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_ignited_ground_m_2",
+      "group": "area_has_patches_of_ignited_ground_m",
+      "type": "suffix",
+      "template": "Area has patches of Ignited Ground, Monsters have #% more Effectiveness, #% more Waystones found in Area, ground fire art variation [1033], map ground effect patches per 100 tiles [5], map ground effect radius [20]",
+      "tags": [
+        "waystone",
+        "fire"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_ignited_ground_m_3",
+      "group": "area_has_patches_of_ignited_ground_m",
+      "type": "suffix",
+      "template": "Area has patches of Ignited Ground, Monsters have #% more Effectiveness, #% more Waystones found in Area, ground fire art variation [1033], map ground effect patches per 100 tiles [6], map ground effect radius [20]",
+      "tags": [
+        "waystone",
+        "fire"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_ignited_ground_m_4",
+      "group": "area_has_patches_of_ignited_ground_m",
+      "type": "suffix",
+      "template": "Area has patches of Ignited Ground, Monsters have #% more Effectiveness, #% more Waystones found in Area, ground fire art variation [1033], map ground effect patches per 100 tiles [7], map ground effect radius [20]",
+      "tags": [
+        "waystone",
+        "fire"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_chilled_ground_1",
+      "group": "area_has_patches_of_chilled_ground_1",
+      "type": "suffix",
+      "template": "Area has patches of Chilled Ground, #% more Rarity of Items found in this Area, #% more Waystones found in Area, ground ice art variation [1014], map ground effect patches per 100 tiles [3], map ground effect radius [26]",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_chilled_ground_1_2",
+      "group": "area_has_patches_of_chilled_ground_1",
+      "type": "suffix",
+      "template": "Area has patches of Chilled Ground, #% more Rarity of Items found in this Area, #% more Waystones found in Area, ground ice art variation [1014], map ground effect patches per 100 tiles [4], map ground effect radius [26]",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_chilled_ground_1_3",
+      "group": "area_has_patches_of_chilled_ground_1",
+      "type": "suffix",
+      "template": "Area has patches of Chilled Ground, #% more Rarity of Items found in this Area, #% more Waystones found in Area, ground ice art variation [1014], map ground effect patches per 100 tiles [5], map ground effect radius [26]",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_chilled_ground_1_4",
+      "group": "area_has_patches_of_chilled_ground_1",
+      "type": "suffix",
+      "template": "Area has patches of Chilled Ground, #% more Rarity of Items found in this Area, #% more Waystones found in Area, ground ice art variation [1014], map ground effect patches per 100 tiles [6], map ground effect radius [26]",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_shocked_ground_7",
+      "group": "area_has_patches_of_shocked_ground_7",
+      "type": "suffix",
+      "template": "Area has patches of Shocked Ground, #% more Pack size, #% more Waystones found in Area, ground lightning art variation [1011], map ground effect patches per 100 tiles [5], map ground effect radius [17]",
+      "tags": [
+        "waystone",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_shocked_ground_7_2",
+      "group": "area_has_patches_of_shocked_ground_7",
+      "type": "suffix",
+      "template": "Area has patches of Shocked Ground, #% more Pack size, #% more Waystones found in Area, ground lightning art variation [1011], map ground effect patches per 100 tiles [6], map ground effect radius [17]",
+      "tags": [
+        "waystone",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_shocked_ground_7_3",
+      "group": "area_has_patches_of_shocked_ground_7",
+      "type": "suffix",
+      "template": "Area has patches of Shocked Ground, #% more Pack size, #% more Waystones found in Area, ground lightning art variation [1011], map ground effect patches per 100 tiles [7], map ground effect radius [17]",
+      "tags": [
+        "waystone",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_area_has_patches_of_shocked_ground_7_4",
+      "group": "area_has_patches_of_shocked_ground_7",
+      "type": "suffix",
+      "template": "Area has patches of Shocked Ground, #% more Pack size, #% more Waystones found in Area, ground lightning art variation [1011], map ground effect patches per 100 tiles [8], map ground effect radius [17]",
+      "tags": [
+        "waystone",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monster_damage_penetrates_6_8_elemen",
+      "group": "monster_damage_penetrates_6_8_elemen",
+      "type": "prefix",
+      "template": "Monster Damage Penetrates #% Elemental Resistances, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              8
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monster_damage_penetrates_9_11_eleme",
+      "group": "monster_damage_penetrates_9_11_eleme",
+      "type": "prefix",
+      "template": "Monster Damage Penetrates #% Elemental Resistances, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              11
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monster_damage_penetrates_12_14_elem",
+      "group": "monster_damage_penetrates_12_14_elem",
+      "type": "prefix",
+      "template": "Monster Damage Penetrates #% Elemental Resistances, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              14
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_prefix_monster_damage_penetrates_14_16_elem",
+      "group": "monster_damage_penetrates_14_16_elem",
+      "type": "prefix",
+      "template": "Monster Damage Penetrates #% Elemental Resistances, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prefix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              16
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_4_3_maximum_player_resistances_10_mo",
+      "group": "4_3_maximum_player_resistances_10_mo",
+      "type": "suffix",
+      "template": "#% maximum Player Resistances, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              -4,
+              -3
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              25,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_6_4_maximum_player_resistances_10_mo",
+      "group": "6_4_maximum_player_resistances_10_mo",
+      "type": "suffix",
+      "template": "#% maximum Player Resistances, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              -6,
+              -4
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              25,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_8_6_maximum_player_resistances_10_mo",
+      "group": "8_6_maximum_player_resistances_10_mo",
+      "type": "suffix",
+      "template": "#% maximum Player Resistances, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              -8,
+              -6
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              25,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_10_8_maximum_player_resistances_10_m",
+      "group": "10_8_maximum_player_resistances_10_m",
+      "type": "suffix",
+      "template": "#% maximum Player Resistances, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              -10,
+              -8
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              25,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_gain_24_20_reduced_flask_cha",
+      "group": "players_gain_24_20_reduced_flask_cha",
+      "type": "suffix",
+      "template": "Players gain #% reduced Flask Charges, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_gain_29_25_reduced_flask_cha",
+      "group": "players_gain_29_25_reduced_flask_cha",
+      "type": "suffix",
+      "template": "Players gain #% reduced Flask Charges, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              29
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_gain_35_30_reduced_flask_cha",
+      "group": "players_gain_35_30_reduced_flask_cha",
+      "type": "suffix",
+      "template": "Players gain #% reduced Flask Charges, #% more Pack size, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              35
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_have_29_20_less_recovery_rat",
+      "group": "players_have_29_20_less_recovery_rat",
+      "type": "suffix",
+      "template": "Players have #% less Recovery Rate of Life and Energy Shield, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "life",
+        "energy_shield",
+        "defence"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_have_35_30_less_recovery_rat",
+      "group": "players_have_35_30_less_recovery_rat",
+      "type": "suffix",
+      "template": "Players have #% less Recovery Rate of Life and Energy Shield, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "life",
+        "energy_shield",
+        "defence"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              35
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_have_40_36_less_recovery_rat",
+      "group": "players_have_40_36_less_recovery_rat",
+      "type": "suffix",
+      "template": "Players have #% less Recovery Rate of Life and Energy Shield, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "life",
+        "energy_shield",
+        "defence"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_have_20_15_less_cooldown_rec",
+      "group": "players_have_20_15_less_cooldown_rec",
+      "type": "suffix",
+      "template": "Players have #% less Cooldown Recovery Rate, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              20
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_have_25_20_less_cooldown_rec",
+      "group": "players_have_25_20_less_cooldown_rec",
+      "type": "suffix",
+      "template": "Players have #% less Cooldown Recovery Rate, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              25
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_players_have_30_25_less_cooldown_rec",
+      "group": "players_have_30_25_less_cooldown_rec",
+      "type": "suffix",
+      "template": "Players have #% less Cooldown Recovery Rate, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              30
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monsters_take_15_19_reduced_extra_da",
+      "group": "monsters_take_15_19_reduced_extra_da",
+      "type": "suffix",
+      "template": "Monsters take #% reduced Extra Damage from Critical Hits, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "critical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monsters_take_20_25_reduced_extra_da",
+      "group": "monsters_take_20_25_reduced_extra_da",
+      "type": "suffix",
+      "template": "Monsters take #% reduced Extra Damage from Critical Hits, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "critical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              25
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_monsters_take_26_30_reduced_extra_da",
+      "group": "monsters_take_26_30_reduced_extra_da",
+      "type": "suffix",
+      "template": "Monsters take #% reduced Extra Damage from Critical Hits, #% more Magic and Rare Monsters, Rare Monsters have #% more chance of Monster Modifiers, #% more Waystones found in Area",
+      "tags": [
+        "waystone",
+        "critical"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_30_20_less_effect_of_curses_on_monst",
+      "group": "30_20_less_effect_of_curses_on_monst",
+      "type": "suffix",
+      "template": "#% less effect of Curses on Monsters, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              30
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_40_30_less_effect_of_curses_on_monst",
+      "group": "40_30_less_effect_of_curses_on_monst",
+      "type": "suffix",
+      "template": "#% less effect of Curses on Monsters, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              40
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waystones_suffix_50_40_less_effect_of_curses_on_monst",
+      "group": "50_40_less_effect_of_curses_on_monst",
+      "type": "suffix",
+      "template": "#% less effect of Curses on Monsters, #% more Rarity of Items found in this Area, #% more Waystones found in Area",
+      "tags": [
+        "waystone"
+      ],
+      "applicableTo": [
+        "Waystone"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Suffix",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              50
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": []
+}

@@ -1,0 +1,4385 @@
+{
+  "subClass": "Ring",
+  "category": "jewellery",
+  "bases": [
+    {
+      "id": "golden_hoop",
+      "name": "Golden Hoop",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 12,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to all Attributes",
+        "values": [
+          [
+            8,
+            12
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Golden_Hoop",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/DemigodsBand.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "iron_ring",
+      "name": "Iron Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds # to # Physical Damage to Attacks",
+        "values": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "tags": [
+          "physical"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Iron_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/IronRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "lazuli_ring",
+      "name": "Lazuli Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to maximum Mana",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "mana"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Lazuli_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/LazuliRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ruby_ring",
+      "name": "Ruby Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 8,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% to Fire Resistance",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "fire",
+          "resistance"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Ruby_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/RubyRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sapphire_ring",
+      "name": "Sapphire Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 12,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% to Cold Resistance",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "cold",
+          "resistance"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Sapphire_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/SapphireRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "topaz_ring",
+      "name": "Topaz Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 16,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% to Lightning Resistance",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "lightning",
+          "resistance"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Topaz_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/TopazRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "amethyst_ring",
+      "name": "Amethyst Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 20,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% to Chaos Resistance",
+        "values": [
+          [
+            7,
+            13
+          ]
+        ],
+        "tags": [
+          "chaos",
+          "resistance"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Amethyst_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/AmethystRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "emerald_ring",
+      "name": "Emerald Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 26,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to Accuracy Rating",
+        "values": [
+          [
+            120,
+            160
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Emerald_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/EmeraldRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "pearl_ring",
+      "name": "Pearl Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 32,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Cast Speed",
+        "values": [
+          [
+            7,
+            10
+          ]
+        ],
+        "tags": [
+          "caster",
+          "speed"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Pearl_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/PearlRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "prismatic_ring",
+      "name": "Prismatic Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 35,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% to all Elemental Resistances",
+        "values": [
+          [
+            7,
+            10
+          ]
+        ],
+        "tags": [
+          "elemental"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Prismatic_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/PrismaticRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "gold_ring",
+      "name": "Gold Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 40,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Rarity of Items found",
+        "values": [
+          [
+            6,
+            15
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Gold_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/GoldRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "unset_ring",
+      "name": "Unset Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 44,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Grants # additional Skill Slots",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Unset_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/UnsetRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "abyssal_signet",
+      "name": "Abyssal Signet",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 40,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Inflict Abyssal Wasting on Hit",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Abyssal_Signet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/IronRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "two_stone_ring",
+      "name": "Two-Stone Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 35,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% to Fire and Cold Resistances",
+        "values": [
+          [
+            12,
+            16
+          ]
+        ],
+        "tags": [
+          "fire",
+          "cold"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Two-Stone_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/IronRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "biostatic_ring",
+      "name": "Biostatic Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 52,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% to all maximum Resistances",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Biostatic_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Tul.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "vitalic_ring",
+      "name": "Vitalic Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 40,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased maximum Life",
+        "values": [
+          [
+            4,
+            6
+          ]
+        ],
+        "tags": [
+          "life"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Vitalic_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Xoph.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "mnemonic_ring",
+      "name": "Mnemonic Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 40,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased maximum Mana",
+        "values": [
+          [
+            4,
+            6
+          ]
+        ],
+        "tags": [
+          "mana"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Mnemonic_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Esh.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "kinetic_ring",
+      "name": "Kinetic Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 40,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Adds # to # Physical Damage to Attacks",
+        "values": [
+          [
+            6,
+            9
+          ],
+          [
+            11,
+            15
+          ]
+        ],
+        "tags": [
+          "physical"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Kinetic_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_UulNetol.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "oneiric_ring",
+      "name": "Oneiric Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 47,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Chaos Damage",
+        "values": [
+          [
+            11,
+            23
+          ]
+        ],
+        "tags": [
+          "chaos"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Oneiric_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Chayula.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "grasping_ring",
+      "name": "Grasping Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 40,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "This item gains bonuses from Socketed Items as though it was Gloves",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Grasping_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Formless.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ring",
+      "name": "Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {},
+      "poe2dbSlug": "Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/MirrorRing.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "dusk_ring",
+      "name": "Dusk Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# Prefix Modifier allowed, -# Suffix Modifier allowed",
+        "values": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Dusk_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/LakeRing1.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "gloam_ring",
+      "name": "Gloam Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "-# Prefix Modifier allowed, +# Suffix Modifier allowed",
+        "values": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Gloam_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/LakeRing2.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "penumbra_ring",
+      "name": "Penumbra Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# Prefix Modifiers allowed, -# Suffix Modifiers allowed",
+        "values": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Penumbra_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/LakeRing3.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "tenebrous_ring",
+      "name": "Tenebrous Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "-# Prefix Modifiers allowed, +# Suffix Modifiers allowed",
+        "values": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Tenebrous_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/LakeRing4.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "breach_ring",
+      "name": "Breach Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 40,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% to Maximum Quality",
+        "values": [
+          [
+            20,
+            20
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Breach_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "refined_breach_ring",
+      "name": "Refined Breach Ring",
+      "category": "jewellery",
+      "subClass": "Ring",
+      "reqLevel": 40,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% to Maximum Quality",
+        "values": [
+          [
+            25,
+            25
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Refined_Breach_Ring",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "rings_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_intelligence",
+      "group": "Intelligence",
+      "type": "suffix",
+      "template": "+# to Intelligence",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Virtuoso",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Savant",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sage",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Philosopher",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Augur",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Prodigy",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Student",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Pupil",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_allattributes",
+      "group": "AllAttributes",
+      "type": "suffix",
+      "template": "+# to all Attributes",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Comet",
+          "ilvl": 33,
+          "weight": 400,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Meteor",
+          "ilvl": 22,
+          "weight": 400,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sky",
+          "ilvl": 11,
+          "weight": 400,
+          "values": [
+            [
+              5,
+              7
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Clouds",
+          "ilvl": 1,
+          "weight": 400,
+          "values": [
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_allresistances",
+      "group": "AllResistances",
+      "type": "suffix",
+      "template": "+#% to all Elemental Resistances",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Rainbow",
+          "ilvl": 68,
+          "weight": 800,
+          "values": [
+            [
+              15,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Variegation",
+          "ilvl": 54,
+          "weight": 800,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Kaleidoscope",
+          "ilvl": 40,
+          "weight": 800,
+          "values": [
+            [
+              9,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Prism",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              6,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Crystal",
+          "ilvl": 12,
+          "weight": 800,
+          "values": [
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 250,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 250,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 250,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 250,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_increasedlife",
+      "group": "IncreasedLife",
+      "type": "prefix",
+      "template": "+# to maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Virile",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Rotund",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Robust",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Stout",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Stalwart",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Sanguine",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Healthy",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Hale",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_increasedmana",
+      "group": "IncreasedMana",
+      "type": "prefix",
+      "template": "+# to maximum Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Zaffre",
+          "ilvl": 75,
+          "weight": 1000,
+          "values": [
+            [
+              165,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Blue",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              150,
+              164
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Mazarine",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              125,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Chalybeous",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              105,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gentian",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              90,
+              104
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Opalescent",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Aqua",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Cerulean",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              55,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Teal",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Azure",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 11,
+          "name": "Cobalt",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 12,
+          "name": "Beryl",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_increasedevasionrating",
+      "group": "IncreasedEvasionRating",
+      "type": "prefix",
+      "template": "+# to Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Adroit",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              203,
+              233
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Elusory",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              175,
+              202
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Vaporous",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              142,
+              174
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Phased",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              108,
+              141
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Blurred",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              107
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Fleet",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              52,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Acrobat's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              51
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Dancer's",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              38
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Agile",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_physicaldamage",
+      "group": "PhysicalDamage",
+      "type": "prefix",
+      "template": "Adds # to # Physical Damage to Attacks",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flaring",
+          "ilvl": 75,
+          "weight": 400,
+          "values": [
+            [
+              12,
+              19
+            ],
+            [
+              22,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tempered",
+          "ilvl": 65,
+          "weight": 600,
+          "values": [
+            [
+              10,
+              15
+            ],
+            [
+              18,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Razor-sharp",
+          "ilvl": 60,
+          "weight": 800,
+          "values": [
+            [
+              7,
+              11
+            ],
+            [
+              14,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Annealed",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ],
+            [
+              12,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gleaming",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              7
+            ],
+            [
+              9,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Honed",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Polished",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Burnished",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Glinting",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_firedamage",
+      "group": "FireDamage",
+      "type": "prefix",
+      "template": "Adds # to # Fire damage to Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Cremating",
+          "ilvl": 75,
+          "weight": 200,
+          "values": [
+            [
+              25,
+              29
+            ],
+            [
+              37,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Blasting",
+          "ilvl": 65,
+          "weight": 300,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              33,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Incinerating",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              13,
+              19
+            ],
+            [
+              27,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Scorching",
+          "ilvl": 54,
+          "weight": 500,
+          "values": [
+            [
+              11,
+              16
+            ],
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Flaming",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              12,
+              13
+            ],
+            [
+              18,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Burning",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              9,
+              11
+            ],
+            [
+              14,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Smoking",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              6,
+              8
+            ],
+            [
+              10,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Smouldering",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              3,
+              5
+            ],
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Heated",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_colddamage",
+      "group": "ColdDamage",
+      "type": "prefix",
+      "template": "Adds # to # Cold damage to Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Entombing",
+          "ilvl": 75,
+          "weight": 200,
+          "values": [
+            [
+              21,
+              24
+            ],
+            [
+              32,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Polar",
+          "ilvl": 65,
+          "weight": 300,
+          "values": [
+            [
+              16,
+              20
+            ],
+            [
+              25,
+              31
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Glaciated",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              14,
+              15
+            ],
+            [
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Frozen",
+          "ilvl": 54,
+          "weight": 500,
+          "values": [
+            [
+              11,
+              13
+            ],
+            [
+              18,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Freezing",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              9,
+              10
+            ],
+            [
+              15,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Frigid",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              7,
+              8
+            ],
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Icy",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              5,
+              6
+            ],
+            [
+              9,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Chilled",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Frosted",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_lightningdamage",
+      "group": "LightningDamage",
+      "type": "prefix",
+      "template": "Adds # to # Lightning damage to Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Electrocuting",
+          "ilvl": 75,
+          "weight": 200,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              60,
+              71
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Discharging",
+          "ilvl": 65,
+          "weight": 300,
+          "values": [
+            [
+              1,
+              3
+            ],
+            [
+              48,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Shocking",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              41,
+              47
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Arcing",
+          "ilvl": 54,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              33,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Sparking",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              28,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Crackling",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              23,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Snapping",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              16,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Buzzing",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Humming",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_liferegeneration",
+      "group": "LifeRegeneration",
+      "type": "suffix",
+      "template": "# Life Regeneration per second",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Convalescence",
+          "ilvl": 47,
+          "weight": 1000,
+          "values": [
+            [
+              13.1,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Troll",
+          "ilvl": 35,
+          "weight": 1000,
+          "values": [
+            [
+              9.1,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Hydra",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              6.1,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Starfish",
+          "ilvl": 17,
+          "weight": 1000,
+          "values": [
+            [
+              4.1,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Flatworm",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              3.1,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lizard",
+          "ilvl": 5,
+          "weight": 1000,
+          "values": [
+            [
+              2.1,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Newt",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_manaregeneration",
+      "group": "ManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nirvana",
+          "ilvl": 79,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              69
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Euphoria",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Bliss",
+          "ilvl": 42,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Elation",
+          "ilvl": 29,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Joy",
+          "ilvl": 18,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Excitement",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_lifeleech",
+      "group": "LifeLeech",
+      "type": "suffix",
+      "template": "Leech #% of Physical Attack Damage as Life",
+      "tags": [
+        "life",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Remora",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Locust",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_manaleech",
+      "group": "ManaLeech",
+      "type": "suffix",
+      "template": "Leech #% of Physical Attack Damage as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Arid",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Parched",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              5.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_lifegainedfromenemydeath",
+      "group": "LifeGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Life per enemy killed",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Valour",
+          "ilvl": 55,
+          "weight": 750,
+          "values": [
+            [
+              41,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Vanquishing",
+          "ilvl": 44,
+          "weight": 750,
+          "values": [
+            [
+              29,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Conquest",
+          "ilvl": 33,
+          "weight": 750,
+          "values": [
+            [
+              19,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Triumph",
+          "ilvl": 22,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Victory",
+          "ilvl": 11,
+          "weight": 750,
+          "values": [
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_managainedfromenemydeath",
+      "group": "ManaGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Mana per enemy killed",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Siphoning",
+          "ilvl": 56,
+          "weight": 750,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Consumption",
+          "ilvl": 45,
+          "weight": 750,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Enveloping",
+          "ilvl": 34,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Infusion",
+          "ilvl": 23,
+          "weight": 750,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Osmosis",
+          "ilvl": 12,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Absorption",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_increasedaccuracy",
+      "group": "IncreasedAccuracy",
+      "type": "prefix",
+      "template": "+# to Accuracy Rating",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ranger's",
+          "ilvl": 67,
+          "weight": 400,
+          "values": [
+            [
+              347,
+              450
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Hunter's",
+          "ilvl": 58,
+          "weight": 800,
+          "values": [
+            [
+              237,
+              346
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Steady",
+          "ilvl": 48,
+          "weight": 800,
+          "values": [
+            [
+              168,
+              236
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Consistent",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              124,
+              167
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Deliberate",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              85,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Focused",
+          "ilvl": 18,
+          "weight": 800,
+          "values": [
+            [
+              61,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Reliable",
+          "ilvl": 11,
+          "weight": 800,
+          "values": [
+            [
+              33,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Precise",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_itemfoundrarityincrease",
+      "group": "ItemFoundRarityIncrease",
+      "type": "suffix",
+      "template": "#% increased Rarity of Items found",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Archaeology",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Raiding",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Plunder",
+          "ilvl": 3,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_itemfoundrarityincreaseprefix",
+      "group": "ItemFoundRarityIncreasePrefix",
+      "type": "prefix",
+      "template": "#% increased Rarity of Items found",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Hoarder's",
+          "ilvl": 47,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Collector's",
+          "ilvl": 29,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Magpie's",
+          "ilvl": 10,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_lightradiusandmanaregeneration",
+      "group": "LightRadiusAndManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate, #% increased Light Radius",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Hearth",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              22
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Kindling",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              17
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Warmth",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              12
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_firedamagepercentage",
+      "group": "FireDamagePercentage",
+      "type": "prefix",
+      "template": "#% increased Fire Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Magmatic",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              35,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Volcanic",
+          "ilvl": 65,
+          "weight": 500,
+          "values": [
+            [
+              29,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Cauterising",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              24,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Blistering",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              19,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Sizzling",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Searing",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_colddamagepercentage",
+      "group": "ColdDamagePercentage",
+      "type": "prefix",
+      "template": "#% increased Cold Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Crystalline",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              35,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Hailing",
+          "ilvl": 65,
+          "weight": 500,
+          "values": [
+            [
+              29,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Snowy",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              24,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Alpine",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              19,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Biting",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Bitter",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_lightningdamagepercentage",
+      "group": "LightningDamagePercentage",
+      "type": "prefix",
+      "template": "#% increased Lightning Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Smiting",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              35,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Striking",
+          "ilvl": 65,
+          "weight": 500,
+          "values": [
+            [
+              29,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Coursing",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              24,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Bolting",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              19,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Hissing",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Charged",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_increasedchaosdamage",
+      "group": "IncreasedChaosDamage",
+      "type": "prefix",
+      "template": "#% increased Chaos Damage",
+      "tags": [
+        "chaos",
+        "attack"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vile",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              35,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Malignant",
+          "ilvl": 65,
+          "weight": 500,
+          "values": [
+            [
+              29,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Darkened",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              24,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Clouded",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              19,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Tainted",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Impure",
+          "ilvl": 8,
+          "weight": 500,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_increasedcastspeed",
+      "group": "IncreasedCastSpeed",
+      "type": "suffix",
+      "template": "#% increased Cast Speed",
+      "tags": [
+        "caster",
+        "speed"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Legerdemain",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              19,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Sortilege",
+          "ilvl": 51,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expertise",
+          "ilvl": 35,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Nimbleness",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Talent",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "rings_prefix_remnanteffect",
+      "group": "RemnantEffect",
+      "type": "prefix",
+      "template": "Remnants you create have #% increased effect",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_increasedminiondamageifyouhitenemy",
+      "group": "IncreasedMinionDamageIfYouHitEnemy",
+      "type": "prefix",
+      "template": "Minions deal #% increased Damage if you've Hit Recently",
+      "tags": [
+        "attack",
+        "minion",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_elementalailmenteffect",
+      "group": "ElementalAilmentEffect",
+      "type": "prefix",
+      "template": "#% increased Magnitude of Ignite if you've consumed an Endurance Charge Recently",
+      "tags": [
+        "ailment",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_elementalailmenteffect_2",
+      "group": "ElementalAilmentEffect",
+      "type": "prefix",
+      "template": "#% increased Freeze Buildup if you've consumed an Power Charge Recently",
+      "tags": [
+        "ailment",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_increasedspelldamageonfullenergyshield",
+      "group": "IncreasedSpellDamageOnFullEnergyShield",
+      "type": "prefix",
+      "template": "#% increased Spell Damage while on Full Energy Shield",
+      "tags": [
+        "attack",
+        "caster",
+        "energy_shield",
+        "defence",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_remnantpickupradius",
+      "group": "RemnantPickupRadius",
+      "type": "suffix",
+      "template": "Remnants can be collected from #% further away",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_lifeleech",
+      "group": "LifeLeech",
+      "type": "suffix",
+      "template": "#% increased amount of Life Leeched",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_skilleffectduration",
+      "group": "SkillEffectDuration",
+      "type": "suffix",
+      "template": "#% increased Skill Effect Duration",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_cooldownrecovery",
+      "group": "CooldownRecovery",
+      "type": "suffix",
+      "template": "#% increased Cooldown Recovery Rate",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_exposureeffect",
+      "group": "ExposureEffect",
+      "type": "suffix",
+      "template": "#% increased Exposure Effect",
+      "tags": [
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_managainedonkillpercentage",
+      "group": "ManaGainedOnKillPercentage",
+      "type": "suffix",
+      "template": "Recover #% of maximum Mana on Kill",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_manaleechamount",
+      "group": "ManaLeechAmount",
+      "type": "suffix",
+      "template": "#% increased amount of Mana Leeched",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_recoverpercentmaxlifeonkill",
+      "group": "RecoverPercentMaxLifeOnKill",
+      "type": "suffix",
+      "template": "Recover #% of maximum Life on Kill",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_increasedspeed",
+      "group": "IncreasedSpeed",
+      "type": "suffix",
+      "template": "#% increased Skill Speed",
+      "tags": [
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_elementalailmenteffect_3",
+      "group": "ElementalAilmentEffect",
+      "type": "prefix",
+      "template": "#% increased Magnitude of Shock if you've consumed a Frenzy Charge Recently",
+      "tags": [
+        "ailment",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rings_prefix_attackdamage",
+      "group": "AttackDamage",
+      "type": "prefix",
+      "template": "#% increased Attack Damage while on Low Life",
+      "tags": [
+        "attack",
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Ring"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

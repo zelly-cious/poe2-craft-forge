@@ -1,0 +1,3128 @@
+{
+  "subClass": "Wand",
+  "category": "weapon",
+  "bases": [
+    {
+      "id": "withered_wand",
+      "name": "Withered Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Chaos Bolt",
+        "values": [],
+        "tags": [
+          "chaos"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Withered_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bone_wand",
+      "name": "Bone Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 2,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Bone Blast",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Bone_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "attuned_wand",
+      "name": "Attuned Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 2,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Mana Drain",
+        "values": [],
+        "tags": [
+          "mana"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Attuned_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "siphoning_wand",
+      "name": "Siphoning Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Power Siphon",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Siphoning_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "volatile_wand",
+      "name": "Volatile Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Volatile Dead",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Volatile_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "galvanic_wand",
+      "name": "Galvanic Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 25,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Galvanic Field",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Galvanic_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "acrid_wand",
+      "name": "Acrid Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Decompose",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Acrid_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "offering_wand",
+      "name": "Offering Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Exsanguinate",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Offering_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "frigid_wand",
+      "name": "Frigid Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Shard of Winter",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Frigid_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "searing_wand",
+      "name": "Searing Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Burning Effigy",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Searing_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand10b.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "torture_wand",
+      "name": "Torture Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 49,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Chaos Bolt",
+        "values": [],
+        "tags": [
+          "chaos"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Torture_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "critical_wand",
+      "name": "Critical Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Chaos Bolt",
+        "values": [],
+        "tags": [
+          "chaos"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Critical_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "primordial_wand",
+      "name": "Primordial Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 57,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Wither",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Primordial_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "dueling_wand",
+      "name": "Dueling Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Spellslinger",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Dueling_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "twisted_wand",
+      "name": "Twisted Wand",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Coiling Bolts",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Twisted_Wand",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runic_fork",
+      "name": "Runic Fork",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {},
+      "poe2dbSlug": "Runic_Fork",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_runic_fork",
+      "name": "Runemastered Runic Fork",
+      "category": "weapon",
+      "subClass": "Wand",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% chance for Spell Skills to fire 2 additional Projectiles",
+        "values": [
+          [
+            30,
+            50
+          ]
+        ],
+        "tags": [
+          "fire",
+          "caster"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Runemastered_Runic_Fork",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Basetypes/Wand01.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "wands_suffix_intelligence",
+      "group": "Intelligence",
+      "type": "suffix",
+      "template": "+# to Intelligence",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Virtuoso",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Savant",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sage",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Philosopher",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Augur",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Prodigy",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Student",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Pupil",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_increasedmana",
+      "group": "IncreasedMana",
+      "type": "prefix",
+      "template": "+# to maximum Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Blue",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              150,
+              164
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Mazarine",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              125,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Chalybeous",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              105,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Gentian",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              90,
+              104
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Opalescent",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Aqua",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Cerulean",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              55,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Teal",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Azure",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Cobalt",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 11,
+          "name": "Beryl",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_weaponcasterdamageprefix",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "#% more Spell Damage",
+      "tags": [
+        "caster"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Runic",
+          "ilvl": 80,
+          "weight": 1,
+          "values": [
+            [
+              52,
+              57
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Glyphic",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              47,
+              51
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Incanter's",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              42,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Occultist's",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              37,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Professor's",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              32,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Scholar's",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              31
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Adept's",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              24,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Apprentice's",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_spelldamageandmana",
+      "group": "SpellDamageAndMana",
+      "type": "prefix",
+      "template": "#% more Spell Damage, +# to maximum Mana",
+      "tags": [
+        "mana",
+        "caster"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lich's",
+          "ilvl": 80,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              28
+            ],
+            [
+              42,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Archmage's",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              22,
+              24
+            ],
+            [
+              38,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Mage's",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              19,
+              21
+            ],
+            [
+              34,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Warlock's",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              18
+            ],
+            [
+              29,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Wizard's",
+          "ilvl": 23,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              15
+            ],
+            [
+              25,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Conjuror's",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              12
+            ],
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Caster's",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              10
+            ],
+            [
+              17,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Spell Skills",
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Sorceror's",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Enchanter's",
+          "ilvl": 35,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Mage's",
+          "ilvl": 5,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_increasesocketedgemlevel_2",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Fire Spell Skills",
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Immolating",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Blazing",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Searing",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Scorching",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_increasesocketedgemlevel_3",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Cold Spell Skills",
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Glacial",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Frostbitten",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Snowing",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Icy",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_increasesocketedgemlevel_4",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Lightning Spell Skills",
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Storming",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Electric",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Static",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Sparking",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_increasesocketedgemlevel_5",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Chaos Spell Skills",
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Annihilating",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Cataclysmic",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Ruinous",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Chaotic",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_increasesocketedgemlevel_6",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "prefix",
+      "template": "+# to Level of all Physical Spell Skills",
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Desolating",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tormenting",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Torturous",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Agonising",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_manaregeneration",
+      "group": "ManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nirvana",
+          "ilvl": 79,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              69
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Euphoria",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Bliss",
+          "ilvl": 42,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Elation",
+          "ilvl": 29,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Joy",
+          "ilvl": 18,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Excitement",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_lifegainedfromenemydeath",
+      "group": "LifeGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Life per enemy killed",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Legend",
+          "ilvl": 77,
+          "weight": 750,
+          "values": [
+            [
+              69,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Glory",
+          "ilvl": 66,
+          "weight": 750,
+          "values": [
+            [
+              54,
+              68
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Valour",
+          "ilvl": 55,
+          "weight": 750,
+          "values": [
+            [
+              41,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Vanquishing",
+          "ilvl": 44,
+          "weight": 750,
+          "values": [
+            [
+              29,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Conquest",
+          "ilvl": 33,
+          "weight": 750,
+          "values": [
+            [
+              19,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Triumph",
+          "ilvl": 22,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Victory",
+          "ilvl": 11,
+          "weight": 750,
+          "values": [
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_managainedfromenemydeath",
+      "group": "ManaGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Mana per enemy killed",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Assimilation",
+          "ilvl": 78,
+          "weight": 750,
+          "values": [
+            [
+              36,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Devouring",
+          "ilvl": 67,
+          "weight": 750,
+          "values": [
+            [
+              28,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Siphoning",
+          "ilvl": 56,
+          "weight": 750,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Consumption",
+          "ilvl": 45,
+          "weight": 750,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Enveloping",
+          "ilvl": 34,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Infusion",
+          "ilvl": 23,
+          "weight": 750,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Osmosis",
+          "ilvl": 12,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Absorption",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_increasedcastspeed",
+      "group": "IncreasedCastSpeed",
+      "type": "suffix",
+      "template": "#% increased Cast Speed",
+      "tags": [
+        "caster",
+        "speed"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Finesse",
+          "ilvl": 80,
+          "weight": 250,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Prestidigitation",
+          "ilvl": 70,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Legerdemain",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Sortilege",
+          "ilvl": 45,
+          "weight": 1000,
+          "values": [
+            [
+              19,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Expertise",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Nimbleness",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Talent",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_spellcriticalstrikechanceincrease",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance for Spells",
+      "tags": [
+        "caster",
+        "critical"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unmaking",
+          "ilvl": 76,
+          "weight": 125,
+          "values": [
+            [
+              60,
+              73
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ruin",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              54,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Calamity",
+          "ilvl": 41,
+          "weight": 500,
+          "values": [
+            [
+              47,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Disaster",
+          "ilvl": 28,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Havoc",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              34,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Menace",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              33
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "#% increased Critical Spell Damage Bonus",
+      "tags": [
+        "caster",
+        "critical"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Destruction",
+          "ilvl": 73,
+          "weight": 125,
+          "values": [
+            [
+              35,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ferocity",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fury",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rage",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Anger",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Ire",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_lightradiusandmanaregeneration",
+      "group": "LightRadiusAndManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate, #% increased Light Radius",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Hearth",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              22
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Kindling",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              17
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Warmth",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              12
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_ignitechanceincrease",
+      "group": "IgniteChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Flammability Magnitude",
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Conflagration",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              91,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Combustion",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              81,
+              90
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Incineration",
+          "ilvl": 45,
+          "weight": 1000,
+          "values": [
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Scorching",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              61,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Ignition",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              51,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_freezedamageincrease",
+      "group": "FreezeDamageIncrease",
+      "type": "suffix",
+      "template": "#% increased Freeze Buildup",
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Arctic",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Hyperboreal",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              61,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Glacier",
+          "ilvl": 45,
+          "weight": 1000,
+          "values": [
+            [
+              51,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Bleakness",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Freezing",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_shockchanceincrease",
+      "group": "ShockChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased chance to Shock",
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Thunderbolt",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              91,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Voltages",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              81,
+              90
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Electrocution",
+          "ilvl": 45,
+          "weight": 1000,
+          "values": [
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Zapping",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              61,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Shocking",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              51,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_firedamage",
+      "group": "FireDamage",
+      "type": "prefix",
+      "template": "Gain #% of Damage as Extra Fire Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flamebound",
+          "ilvl": 80,
+          "weight": 500,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Infernal",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Zealot's",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fanatic's",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              19,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Ardent",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              16,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Fervent",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              13,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_colddamage",
+      "group": "ColdDamage",
+      "type": "prefix",
+      "template": "Gain #% of Damage as Extra Cold Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Frostbound",
+          "ilvl": 80,
+          "weight": 500,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ruthless",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Malicious",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Destructive",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              19,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Pernicious",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              16,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Malignant",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              13,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_lightningdamage",
+      "group": "LightningDamage",
+      "type": "prefix",
+      "template": "Gain #% of Damage as Extra Lightning Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Stormbound",
+          "ilvl": 80,
+          "weight": 500,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Electrifying",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Vorpal",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fatal",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              19,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Lethal",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              16,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Deadly",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              13,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_additionalchargechance",
+      "group": "AdditionalChargeChance",
+      "type": "suffix",
+      "template": "#% chance when you gain a Power Charge to gain an additional Power Charge",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Power",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_curseeffectiveness",
+      "group": "CurseEffectiveness",
+      "type": "suffix",
+      "template": "#% increased Curse Magnitudes",
+      "tags": [
+        "caster"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Torment",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              19,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Affliction",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_witheredeffect",
+      "group": "WitheredEffect",
+      "type": "suffix",
+      "template": "#% increased Withered Magnitude",
+      "tags": [
+        "chaos"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Entropy",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Turmoil",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              19,
+              29
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_increaseddecay",
+      "group": "IncreasedDecay",
+      "type": "suffix",
+      "template": "#% increased Decay inflicted",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Putrefaction",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              57
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Rot",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              37
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_exposureeffect",
+      "group": "ExposureEffect",
+      "type": "suffix",
+      "template": "#% increased Exposure Effect",
+      "tags": [
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Storms",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Decline",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_elementalinfusion",
+      "group": "ElementalInfusion",
+      "type": "suffix",
+      "template": "+# to maximum number of Elemental Infusions",
+      "tags": [
+        "elemental"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Hording",
+          "ilvl": 79,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Collection",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_spellsfire2additionalprojectilechance",
+      "group": "SpellsFire2AdditionalProjectileChance",
+      "type": "suffix",
+      "template": "#% chance for Spell Skills to fire 2 additional Projectiles",
+      "tags": [
+        "caster",
+        "fire"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Abundance",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Splintering",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "wands_prefix_weaponcasterdamageprefix",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "#% more Spell Damage with Spells that cost Life",
+      "tags": [
+        "life",
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              43,
+              49
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_miniondamage",
+      "group": "MinionDamage",
+      "type": "prefix",
+      "template": "#% more Spell Damage, Minions deal #% increased Damage",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              33,
+              37
+            ],
+            [
+              55,
+              64
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_weapondamagetypeprefix",
+      "group": "WeaponDamageTypePrefix",
+      "type": "prefix",
+      "template": "#% increased Elemental Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "cold",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              74,
+              89
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_weaponcasterdamageprefix_2",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "Invocated Spells deal #% more Damage",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              45,
+              55
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_hinderedenemytakeincreaseddamage",
+      "group": "HinderedEnemyTakeIncreasedDamage",
+      "type": "suffix",
+      "template": "Enemies Hindered by you take #% increased Elemental Damage",
+      "tags": [
+        "elemental",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_skilllifecost",
+      "group": "SkillLifeCost",
+      "type": "suffix",
+      "template": "#% increased Cost Efficiency, #% of Spell Mana Cost Converted to Life Cost",
+      "tags": [
+        "life",
+        "caster",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_spellareaofeffect",
+      "group": "SpellAreaOfEffect",
+      "type": "suffix",
+      "template": "Spell Skills have #% increased Area of Effect",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_hinderedenemytakeincreaseddamage_2",
+      "group": "HinderedEnemyTakeIncreasedDamage",
+      "type": "suffix",
+      "template": "Enemies Hindered by you take #% increased Chaos Damage",
+      "tags": [
+        "chaos",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_increasedcastspeed",
+      "group": "IncreasedCastSpeed",
+      "type": "suffix",
+      "template": "#% increased Cast Speed for each different Non-Instant Spell you've Cast Recently",
+      "tags": [
+        "caster",
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_increasedcastspeed_2",
+      "group": "IncreasedCastSpeed",
+      "type": "suffix",
+      "template": "#% increased Cast Speed while on Full Mana",
+      "tags": [
+        "life",
+        "mana",
+        "caster",
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              36
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_armourbreak",
+      "group": "ArmourBreak",
+      "type": "suffix",
+      "template": "Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt",
+      "tags": [
+        "caster",
+        "critical",
+        "armour",
+        "defence",
+        "physical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_armourbreak_2",
+      "group": "ArmourBreak",
+      "type": "suffix",
+      "template": "Break #% increased Armour",
+      "tags": [
+        "armour",
+        "defence",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              39
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_suffix_hinderedenemytakeincreaseddamage_3",
+      "group": "HinderedEnemyTakeIncreasedDamage",
+      "type": "suffix",
+      "template": "Enemies Hindered by you take #% increased Physical Damage",
+      "tags": [
+        "physical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_martialweapongaineddamage",
+      "group": "MartialWeaponGainedDamage",
+      "type": "prefix",
+      "template": "Gain #% of Damage as Extra Physical Damage",
+      "tags": [
+        "physical",
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wands_prefix_damageovertime",
+      "group": "DamageOverTime",
+      "type": "prefix",
+      "template": "#% increased Damage over Time",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Wand"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              74,
+              89
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

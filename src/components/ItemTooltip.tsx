@@ -8,9 +8,23 @@ import {
   Flame,
   Info,
   CircleDot,
+  Droplet,
+  Hammer,
 } from "lucide-react";
-import type { CraftedItem, ItemRarity, RolledModifier } from "@/lib/poe2/types";
-import { computeItemSummary, formatModifierText } from "@/lib/poe2/engine";
+import type {
+  ComputedBaseStatLine,
+  CraftedItem,
+  ItemRarity,
+  RolledModifier,
+  TierDisplayMode,
+} from "@/lib/poe2/types";
+import {
+  computeAugmentedBaseStats,
+  computeItemSummary,
+  formatModifierText,
+  formatTierLabel,
+} from "@/lib/poe2/engine";
+import { PoeIcon } from "@/components/PoeIcon";
 
 export interface ItemTooltipProps {
   item: CraftedItem;
@@ -18,6 +32,7 @@ export interface ItemTooltipProps {
   onToggleAdvanced?: () => void;
   onSocketClick?: (index: number) => void;
   compact?: boolean;
+  tierMode?: TierDisplayMode;
 }
 
 const RARITY_STYLES: Record<
@@ -76,8 +91,25 @@ function formatRanges(ranges: [number, number][]): string {
     .join(" / ");
 }
 
+function formatCatalystTagLabel(tag: string): string {
+  return tag
+    .split("_")
+    .map((part) => (part ? part[0]!.toUpperCase() + part.slice(1) : ""))
+    .join(" ");
+}
+
+function getBaseStatValueClass(stat: ComputedBaseStatLine): string {
+  if (stat.elementalKind === "fire") return "font-mono font-medium text-[#ff7340]";
+  if (stat.elementalKind === "cold") return "font-mono font-medium text-[#5fb3ff]";
+  if (stat.elementalKind === "lightning") return "font-mono font-medium text-[#ffd84d]";
+  if (stat.elementalKind === "chaos") return "font-mono font-medium text-[#d84fd8]";
+  if (stat.augmented) return "font-mono font-medium text-[#8888ff]";
+  return "font-mono text-zinc-200";
+}
+
 function getModColorClass(mod: RolledModifier): string {
   if (mod.fractured) return "text-[#c9b37e]";
+  if (mod.bloodforged) return "text-[#f6a183]";
   if (mod.desecrated) return "text-[#52d681]";
   if (mod.essence) return "text-[#a88bff]";
   return "text-[#8888ff]";
@@ -92,6 +124,13 @@ function getModOriginBadge(mod: RolledModifier): {
       label: "Fractured",
       className:
         "bg-[#c9b37e]/15 text-[#d8c38e] border border-[#c9b37e]/40",
+    };
+  }
+  if (mod.bloodforged) {
+    return {
+      label: "Bloodforged",
+      className:
+        "bg-gradient-to-r from-red-900/50 to-amber-700/35 text-[#fca5a5] border border-red-500/50 shadow-[0_0_8px_rgba(220,38,38,0.22)]",
     };
   }
   if (mod.desecrated) {
@@ -117,8 +156,10 @@ export function ItemTooltip({
   onToggleAdvanced,
   onSocketClick,
   compact = false,
+  tierMode = "coe",
 }: ItemTooltipProps) {
   const style = RARITY_STYLES[item.rarity];
+  const baseStatLines = computeAugmentedBaseStats(item);
   const summary = computeItemSummary(item);
   const isTwoLineHeader = item.rarity === "Rare" || item.rarity === "Unique";
   const poe2dbUrl = `https://poe2db.tw/us/${encodeURIComponent(item.base.poe2dbSlug)}`;
@@ -133,6 +174,7 @@ export function ItemTooltip({
     const colorClass = getModColorClass(mod);
     const originBadge = getModOriginBadge(mod);
     const rangesText = formatRanges(mod.ranges);
+    const tierLabel = formatTierLabel(mod, tierMode);
 
     return (
       <div
@@ -149,10 +191,12 @@ export function ItemTooltip({
               }`}
             >
               {slotPrefix}
-              {slotIndex + 1} T{mod.tier}
+              {slotIndex + 1} {tierLabel}
             </span>
             {mod.tierName && (
-              <span className="text-zinc-400 italic">&ldquo;{mod.tierName}&rdquo;</span>
+              <span className="text-zinc-400 italic">
+                &ldquo;{mod.tierName}&rdquo;
+              </span>
             )}
             <span className="rounded bg-zinc-800/90 px-1.5 py-0.5 font-mono text-zinc-400 border border-zinc-700/70">
               ilvl {mod.ilvl}
@@ -171,20 +215,40 @@ export function ItemTooltip({
         )}
 
         <div
-          className={`flex items-center justify-center gap-1.5 text-center leading-snug ${
+          className={`flex flex-wrap items-center justify-center gap-1.5 text-center leading-snug ${
             compact ? "text-xs" : "text-[13px]"
           } ${colorClass}`}
         >
           {mod.fractured && (
-            <Lock className="h-3 w-3 shrink-0 text-[#c9b37e]" aria-label="Fractured" />
+            <Lock
+              className="h-3 w-3 shrink-0 text-[#c9b37e]"
+              aria-label="Fractured"
+            />
+          )}
+          {mod.bloodforged && (
+            <Droplet
+              className="h-3 w-3 shrink-0 text-[#ef4444]"
+              aria-label="Bloodforged"
+            />
           )}
           {mod.desecrated && (
-            <Flame className="h-3 w-3 shrink-0 text-[#52d681]" aria-label="Desecrated" />
+            <Flame
+              className="h-3 w-3 shrink-0 text-[#52d681]"
+              aria-label="Desecrated"
+            />
           )}
           {mod.essence && (
-            <Sparkles className="h-3 w-3 shrink-0 text-[#a88bff]" aria-label="Essence" />
+            <Sparkles
+              className="h-3 w-3 shrink-0 text-[#a88bff]"
+              aria-label="Essence"
+            />
           )}
           <span>{text}</span>
+          {mod.bloodforged && !showAdvanced && (
+            <span className="rounded border border-red-500/45 bg-gradient-to-r from-red-900/45 to-amber-700/35 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-[#fca5a5]">
+              Bloodforged
+            </span>
+          )}
         </div>
       </div>
     );
@@ -210,34 +274,50 @@ export function ItemTooltip({
           style={{ backgroundColor: style.accentColor }}
         />
 
-        {isTwoLineHeader ? (
-          <>
-            <h3
-              className={`font-display font-semibold tracking-wide ${
-                compact ? "text-sm" : "text-base"
-              } ${style.titleColor}`}
-            >
-              {item.customName || item.base.name}
-            </h3>
-            <p
-              className={`font-display tracking-wide opacity-90 ${
-                compact ? "text-xs" : "text-sm"
-              } ${style.titleColor}`}
-            >
-              {item.base.name}
-            </p>
-          </>
-        ) : (
-          <h3
-            className={`font-display font-semibold tracking-wide ${
-              compact ? "text-sm" : "text-base"
-            } ${style.titleColor}`}
-          >
-            {item.rarity === "Magic" && item.customName
-              ? item.customName
-              : item.base.name}
-          </h3>
-        )}
+        <div
+          className={`flex items-center justify-center gap-2.5 ${
+            onToggleAdvanced ? "px-9" : "px-2"
+          }`}
+        >
+          <PoeIcon
+            src={item.base.iconUrl}
+            alt={item.base.name}
+            size={compact ? 26 : 34}
+            accent={style.accentColor}
+            className="rounded border border-white/10 bg-black/40 p-0.5 shadow-sm"
+          />
+
+          <div className="min-w-0 text-center">
+            {isTwoLineHeader ? (
+              <>
+                <h3
+                  className={`font-display font-semibold tracking-wide truncate ${
+                    compact ? "text-sm" : "text-base"
+                  } ${style.titleColor}`}
+                >
+                  {item.customName || item.base.name}
+                </h3>
+                <p
+                  className={`font-display tracking-wide opacity-90 truncate ${
+                    compact ? "text-xs" : "text-sm"
+                  } ${style.titleColor}`}
+                >
+                  {item.base.name}
+                </p>
+              </>
+            ) : (
+              <h3
+                className={`font-display font-semibold tracking-wide truncate ${
+                  compact ? "text-sm" : "text-base"
+                } ${style.titleColor}`}
+              >
+                {item.rarity === "Magic" && item.customName
+                  ? item.customName
+                  : item.base.name}
+              </h3>
+            )}
+          </div>
+        </div>
 
         {/* Advanced Toggle Pill (if provided) */}
         {onToggleAdvanced && (
@@ -258,8 +338,12 @@ export function ItemTooltip({
       </div>
 
       {/* Body */}
-      <div className={`${compact ? "px-3 py-2.5 space-y-2" : "px-4 py-3 space-y-2.5"}`}>
-        {/* Base Class & Stats */}
+      <div
+        className={`${
+          compact ? "px-3 py-2.5 space-y-2" : "px-4 py-3 space-y-2.5"
+        }`}
+      >
+        {/* Base Class & Dynamic Augmented Stats */}
         <div className="space-y-0.5 text-center text-xs">
           <div className="text-[11px] uppercase tracking-wider text-zinc-400">
             {item.base.subClass}
@@ -269,30 +353,34 @@ export function ItemTooltip({
             <div className="text-zinc-400">
               Quality:{" "}
               <span className="font-mono font-medium text-[#8888ff]">
-                +{item.quality}%
+                +{item.quality}% (augmented)
               </span>
             </div>
           )}
 
-          {Object.entries(item.base.stats).map(([statLabel, statValue]) => {
-            const isQualityBoosted =
-              item.quality > 0 &&
-              /damage|armour|evasion|energy shield/i.test(statLabel);
-            return (
-              <div key={statLabel} className="text-zinc-400">
-                {statLabel}:{" "}
-                <span
-                  className={
-                    isQualityBoosted
-                      ? "font-mono font-medium text-[#8888ff]"
-                      : "font-mono text-zinc-200"
-                  }
-                >
-                  {statValue}
+          {item.catalyst && item.catalyst.quality > 0 && (
+            <div className="text-zinc-400">
+              {formatCatalystTagLabel(item.catalyst.tag)} Modifiers Quality:{" "}
+              <span className="font-mono font-medium text-[#8888ff]">
+                +{item.catalyst.quality}% (augmented)
+              </span>
+            </div>
+          )}
+
+          {baseStatLines.map((stat) => (
+            <div
+              key={`${stat.label}-${stat.elementalKind ?? "base"}`}
+              className="text-zinc-400"
+            >
+              {stat.label}:{" "}
+              <span className={getBaseStatValueClass(stat)}>{stat.value}</span>
+              {stat.augmented && !stat.elementalKind && (
+                <span className="ml-1 text-[10px] text-[#8888ff]/75">
+                  (augmented)
                 </span>
-              </div>
-            );
-          })}
+              )}
+            </div>
+          ))}
 
           <div className="pt-0.5 flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5 text-[11px] text-zinc-400">
             <span>
@@ -328,7 +416,9 @@ export function ItemTooltip({
                           title={
                             rune
                               ? `${rune.name}: ${
-                                  isWeapon ? rune.weaponEffect : rune.armourEffect
+                                  isWeapon
+                                    ? rune.weaponEffect
+                                    : rune.armourEffect
                                 } (Click to change)`
                               : `Empty Rune Socket #${idx + 1} (Click to socket)`
                           }
@@ -341,18 +431,21 @@ export function ItemTooltip({
                             rune
                               ? {
                                   borderColor: rune.accent,
-                                  background: `radial-gradient(circle at 35% 35%, ${rune.accent}55, #0a0a10 75%)`,
+                                  background: `radial-gradient(circle at 35% 35%, ${rune.accent}44, #0a0a10 75%)`,
                                 }
                               : undefined
                           }
                         >
                           {rune ? (
-                            <span
-                              className="text-[10px] font-bold tracking-tight text-white drop-shadow"
-                              style={{ color: "#fff" }}
-                            >
-                              {rune.kind === "Soul Core" ? "SC" : "R"}
-                            </span>
+                            <PoeIcon
+                              src={rune.iconUrl}
+                              alt={rune.name}
+                              size={20}
+                              fallbackLabel={
+                                rune.kind === "Soul Core" ? "SC" : "R"
+                              }
+                              accent={rune.accent}
+                            />
                           ) : (
                             <CircleDot className="h-3.5 w-3.5 text-zinc-600 group-hover:text-[#c89b54]" />
                           )}
@@ -388,16 +481,41 @@ export function ItemTooltip({
           </>
         )}
 
-        {/* Vaal Enchant */}
-        {item.enchant && (
+        {/* Vaal Enchant & Delirium Anoint */}
+        {(item.enchant || item.anoint) && (
           <>
             <div className="poe-divider" />
-            <div
-              className={`text-center font-medium text-[#b4b4ff] ${
-                compact ? "text-xs" : "text-[13px]"
-              }`}
-            >
-              {item.enchant}
+            <div className="space-y-1 text-center">
+              {item.enchant && (
+                <div
+                  className={`font-medium text-[#b4b4ff] ${
+                    compact ? "text-xs" : "text-[13px]"
+                  }`}
+                >
+                  {item.enchant}
+                </div>
+              )}
+              {item.anoint && (
+                <div
+                  title={item.anoint.effects.join(" | ")}
+                  className="group space-y-0.5"
+                >
+                  <div
+                    className={`font-medium text-[#b4b4ff] ${
+                      compact ? "text-xs" : "text-[13px]"
+                    }`}
+                  >
+                    Allocates {item.anoint.name}
+                  </div>
+                  {item.anoint.effects.length > 0 && (
+                    <div className="space-y-0.5 text-[10px] leading-snug text-[#b4b4ff]/70">
+                      {item.anoint.effects.map((eff, idx) => (
+                        <div key={idx}>{eff}</div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
             </div>
           </>
         )}
@@ -431,7 +549,8 @@ export function ItemTooltip({
         <div className="space-y-0.5">
           {item.prefixes.length === 0 &&
           item.suffixes.length === 0 &&
-          !item.unrevealedDesecrated ? (
+          !item.unrevealedDesecrated &&
+          (!item.forgemarks || item.forgemarks.length === 0) ? (
             <div className="py-2 text-center text-xs italic text-zinc-500">
               No explicit modifiers — apply a currency orb to begin crafting.
             </div>
@@ -439,6 +558,25 @@ export function ItemTooltip({
             <>
               {item.prefixes.map((mod, idx) => renderModRow(mod, idx, "P"))}
               {item.suffixes.map((mod, idx) => renderModRow(mod, idx, "S"))}
+
+              {/* Pending Forgemarks */}
+              {item.forgemarks && item.forgemarks.length > 0 && (
+                <div className="mt-1.5 space-y-1">
+                  {item.forgemarks.map((fm) => (
+                    <div
+                      key={fm.id}
+                      className="flex items-center justify-center gap-1.5 rounded border border-dashed border-amber-400/65 bg-amber-500/10 px-2.5 py-1.5 text-center text-[11px] font-medium text-amber-200"
+                    >
+                      <Hammer className="h-3.5 w-3.5 shrink-0 text-amber-400" />
+                      <span>
+                        Unfinished {fm.label || "Forgemark"} (ilvl{" "}
+                        {fm.minModIlvl}+) — Reforge at Bench
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              )}
+
               {item.unrevealedDesecrated && (
                 <div className="mt-1.5 rounded border border-[#52d681]/45 bg-[#52d681]/10 px-2.5 py-1.5 text-center text-xs font-medium text-[#66e595] animate-pulse">
                   Unrevealed Desecrated{" "}

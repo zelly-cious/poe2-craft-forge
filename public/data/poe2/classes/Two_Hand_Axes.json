@@ -1,0 +1,2706 @@
+{
+  "subClass": "Two Hand Axe",
+  "category": "weapon",
+  "bases": [
+    {
+      "id": "splitting_greataxe",
+      "name": "Splitting Greataxe",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 1,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "8–18",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Splitting_Greataxe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "light_halberd",
+      "name": "Light Halberd",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 4,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "9–23",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Light_Halberd",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "executioner_greataxe",
+      "name": "Executioner Greataxe",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 10,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Culling Strike",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "9–38",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Executioner_Greataxe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "arched_greataxe",
+      "name": "Arched Greataxe",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 16,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "16–54",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.15",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Arched_Greataxe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "elegant_glaive",
+      "name": "Elegant Glaive",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 20,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "17–59",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Elegant_Glaive",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "savage_greataxe",
+      "name": "Savage Greataxe",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 27,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Gain # Life per enemy killed",
+        "values": [
+          [
+            34,
+            43
+          ]
+        ],
+        "tags": [
+          "life"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "21–64",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Savage_Greataxe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "rending_halberd",
+      "name": "Rending Halberd",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 33,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "24–83",
+        "Critical Hit Chance": "6.5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Rending_Halberd",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "jagged_greataxe",
+      "name": "Jagged Greataxe",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 40,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% chance to inflict Bleeding on Hit",
+        "values": [
+          [
+            15,
+            25
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "39–91",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.15",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Jagged_Greataxe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "reaver_glaive",
+      "name": "Reaver Glaive",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 45,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "39–103",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Reaver_Glaive",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ember_greataxe",
+      "name": "Ember Greataxe",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 50,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "local weapon implicit hidden % base damage is fire [100]",
+        "values": [],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Fire Damage": "53–141",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Ember_Greataxe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ceremonial_halberd",
+      "name": "Ceremonial Halberd",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 54,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Cannot use Projectile Attacks",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "50–116",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Ceremonial_Halberd",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "monument_greataxe",
+      "name": "Monument Greataxe",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 58,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "44–133",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Monument_Greataxe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "vile_greataxe",
+      "name": "Vile Greataxe",
+      "category": "weapon",
+      "subClass": "Two Hand Axe",
+      "reqLevel": 61,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "51–134",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.5"
+      },
+      "poe2dbSlug": "Vile_Greataxe",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/Basetypes/2HAxe13.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "two_hand_axes_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_prefix_physicaldamage",
+      "group": "PhysicalDamage",
+      "type": "prefix",
+      "template": "Adds # to # Physical Damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flaring",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              34,
+              51
+            ],
+            [
+              58,
+              86
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tempered",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              41
+            ],
+            [
+              46,
+              69
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Razor-sharp",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              32
+            ],
+            [
+              36,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Annealed",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              27
+            ],
+            [
+              30,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gleaming",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              20
+            ],
+            [
+              23,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Honed",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              16
+            ],
+            [
+              18,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Polished",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              7,
+              11
+            ],
+            [
+              14,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Burnished",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ],
+            [
+              9,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Glinting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_prefix_firedamage",
+      "group": "FireDamage",
+      "type": "prefix",
+      "template": "Adds # to # Fire Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Carbonising",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              123,
+              143
+            ],
+            [
+              187,
+              216
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Cremating",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              93,
+              119
+            ],
+            [
+              142,
+              182
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Blasting",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              67,
+              89
+            ],
+            [
+              102,
+              137
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Incinerating",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              51,
+              64
+            ],
+            [
+              77,
+              98
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Scorching",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              49
+            ],
+            [
+              54,
+              74
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Flaming",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              34
+            ],
+            [
+              41,
+              52
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Burning",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              25
+            ],
+            [
+              27,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Smoking",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              16
+            ],
+            [
+              17,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Smouldering",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              9
+            ],
+            [
+              9,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Heated",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_prefix_colddamage",
+      "group": "ColdDamage",
+      "type": "prefix",
+      "template": "Adds # to # Cold Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Crystalising",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              102,
+              114
+            ],
+            [
+              154,
+              173
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Entombing",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              77,
+              98
+            ],
+            [
+              115,
+              148
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Polar",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              55,
+              74
+            ],
+            [
+              84,
+              111
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Glaciated",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              42,
+              53
+            ],
+            [
+              64,
+              81
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Frozen",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              29,
+              40
+            ],
+            [
+              45,
+              61
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Freezing",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              23,
+              28
+            ],
+            [
+              35,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Frigid",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              22
+            ],
+            [
+              23,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Icy",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              13
+            ],
+            [
+              14,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Chilled",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Frosted",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_prefix_lightningdamage",
+      "group": "LightningDamage",
+      "type": "prefix",
+      "template": "Adds # to # Lightning Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vapourising",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              18
+            ],
+            [
+              283,
+              328
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Electrocuting",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              15
+            ],
+            [
+              219,
+              275
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Discharging",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              12
+            ],
+            [
+              154,
+              212
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Shocking",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              8
+            ],
+            [
+              117,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Arcing",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              6
+            ],
+            [
+              85,
+              112
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Sparking",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              73,
+              81
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Crackling",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              48,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Snapping",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              3
+            ],
+            [
+              28,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Buzzing",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              17,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Humming",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_prefix_localphysicaldamagepercent",
+      "group": "LocalPhysicalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Physical Damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Merciless",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              170,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tyrannical",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              155,
+              169
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Cruel",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              135,
+              154
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Bloodthirsty",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              110,
+              134
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Vicious",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              85,
+              109
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Wicked",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              65,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Serrated",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              50,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Heavy",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              49
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_prefix_localincreasedphysicaldamagepercentandaccuracyrating",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "type": "prefix",
+      "template": "#% increased Physical Damage, +# to Accuracy Rating",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Dictator's",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              75,
+              79
+            ],
+            [
+              175,
+              200
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Emperor's",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              65,
+              74
+            ],
+            [
+              150,
+              174
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Conqueror's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              55,
+              64
+            ],
+            [
+              124,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Champion's",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              45,
+              54
+            ],
+            [
+              98,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Mercenary's",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              44
+            ],
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Reaver's",
+          "ilvl": 23,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              34
+            ],
+            [
+              47,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Journeyman's",
+          "ilvl": 14,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              21,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Squire's",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              16,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Melee Skills",
+      "tags": [
+        "attack",
+        "gem"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of War",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Battle",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Conflict",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Dueling",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_lifeleech",
+      "group": "LifeLeech",
+      "type": "suffix",
+      "template": "Leeches #% of Physical Damage as Life",
+      "tags": [
+        "life",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Vampire",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              9.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lamprey",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Remora",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Locust",
+          "ilvl": 21,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_manaleech",
+      "group": "ManaLeech",
+      "type": "suffix",
+      "template": "Leeches #% of Physical Damage as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Desperate",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Drought",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Arid",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Parched",
+          "ilvl": 21,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_lifegainedfromenemydeath",
+      "group": "LifeGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Life per enemy killed",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Legend",
+          "ilvl": 77,
+          "weight": 1,
+          "values": [
+            [
+              69,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Glory",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              54,
+              68
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Valour",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Vanquishing",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              29,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Conquest",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              19,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Triumph",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Victory",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_managainedfromenemydeath",
+      "group": "ManaGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Mana per enemy killed",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Assimilation",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Devouring",
+          "ilvl": 67,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Siphoning",
+          "ilvl": 56,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Consumption",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Enveloping",
+          "ilvl": 34,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Infusion",
+          "ilvl": 23,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Osmosis",
+          "ilvl": 12,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Absorption",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_lifegainpertarget",
+      "group": "LifeGainPerTarget",
+      "type": "suffix",
+      "template": "Grants # Life per Enemy Hit",
+      "tags": [
+        "life",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nourishment",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Regrowth",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Restoration",
+          "ilvl": 20,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rejuvenation",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_increasedattackspeed",
+      "group": "IncreasedAttackSpeed",
+      "type": "suffix",
+      "template": "#% increased Attack Speed",
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Celebration",
+          "ilvl": 77,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Infamy",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fame",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Acclaim",
+          "ilvl": 37,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Renown",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Mastery",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Ease",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Skill",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_prefix_increasedaccuracy",
+      "group": "IncreasedAccuracy",
+      "type": "prefix",
+      "template": "+# to Accuracy Rating",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amazon's",
+          "ilvl": 76,
+          "weight": 1,
+          "values": [
+            [
+              451,
+              550
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ranger's",
+          "ilvl": 67,
+          "weight": 1,
+          "values": [
+            [
+              347,
+              450
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Hunter's",
+          "ilvl": 58,
+          "weight": 1,
+          "values": [
+            [
+              237,
+              346
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Steady",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              168,
+              236
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Consistent",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              124,
+              167
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Deliberate",
+          "ilvl": 26,
+          "weight": 1,
+          "values": [
+            [
+              85,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Focused",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              61,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Reliable",
+          "ilvl": 13,
+          "weight": 1,
+          "values": [
+            [
+              33,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Precise",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unmaking",
+          "ilvl": 73,
+          "weight": 1,
+          "values": [
+            [
+              57,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ruin",
+          "ilvl": 59,
+          "weight": 1,
+          "values": [
+            [
+              47,
+              56
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Calamity",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              37,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Disaster",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Havoc",
+          "ilvl": 20,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Menace",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "+#% to Critical Damage Bonus",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Destruction",
+          "ilvl": 73,
+          "weight": 1,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ferocity",
+          "ilvl": 59,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fury",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rage",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Anger",
+          "ilvl": 21,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Ire",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_lightradiusandaccuracy",
+      "group": "LightRadiusAndAccuracy",
+      "type": "suffix",
+      "template": "+# to Accuracy Rating, #% increased Light Radius",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Radiance",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              60
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Light",
+          "ilvl": 15,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              40
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Shining",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_stundamageincrease",
+      "group": "StunDamageIncrease",
+      "type": "suffix",
+      "template": "Causes #% increased Stun Buildup",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Champion",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Gladiator",
+          "ilvl": 58,
+          "weight": 1,
+          "values": [
+            [
+              61,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Combatant",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              51,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Boxer",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Brawler",
+          "ilvl": 20,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Pugilist",
+          "ilvl": 5,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_prefix_increasedweaponelementaldamagepercent",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Elemental Damage with Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Devastating",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Overpowering",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Unleashed",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              86,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Empowering",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              72,
+              85
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Infusing",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              48,
+              71
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Catalysing",
+          "ilvl": 4,
+          "weight": 1,
+          "values": [
+            [
+              34,
+              47
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "two_hand_axes_prefix_fireresistancepenetration",
+      "group": "FireResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Fire Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_prefix_coldresistancepenetration",
+      "group": "ColdResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Cold Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_spiritreservationefficiency",
+      "group": "SpiritReservationEfficiency",
+      "type": "suffix",
+      "template": "#% increased Spirit Reservation Efficiency of Skills",
+      "tags": [
+        "spirit",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_manacostefficiency",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Cost Efficiency of Attacks",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_suffix_lifecost",
+      "group": "LifeCost",
+      "type": "suffix",
+      "template": "#% of Skill Mana Costs Converted to Life Costs",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_axes_prefix_lightningresistancepenetration",
+      "group": "LightningResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Lightning Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Axe"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

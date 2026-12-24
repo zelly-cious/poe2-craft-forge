@@ -1,0 +1,4606 @@
+{
+  "subClass": "Amulet",
+  "category": "jewellery",
+  "bases": [
+    {
+      "id": "crimson_amulet",
+      "name": "Crimson Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "# Life Regeneration per second",
+        "values": [
+          [
+            2,
+            4
+          ]
+        ],
+        "tags": [
+          "life"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Crimson_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/CrimsonAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "azure_amulet",
+      "name": "Azure Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Mana Regeneration Rate",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "mana"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Azure_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/AzureAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "amber_amulet",
+      "name": "Amber Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 8,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to Strength",
+        "values": [
+          [
+            10,
+            15
+          ]
+        ],
+        "tags": [
+          "attribute"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Amber_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/AmberAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "jade_amulet",
+      "name": "Jade Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 8,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to Dexterity",
+        "values": [
+          [
+            10,
+            15
+          ]
+        ],
+        "tags": [
+          "attribute"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Jade_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/JadeAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "lapis_amulet",
+      "name": "Lapis Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 8,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to Intelligence",
+        "values": [
+          [
+            10,
+            15
+          ]
+        ],
+        "tags": [
+          "attribute"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Lapis_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/LapisAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "lunar_amulet",
+      "name": "Lunar Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 14,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to maximum Energy Shield",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "energy_shield",
+          "defence"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Lunar_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/LunarAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bloodstone_amulet",
+      "name": "Bloodstone Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 18,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to maximum Life",
+        "values": [
+          [
+            30,
+            40
+          ]
+        ],
+        "tags": [
+          "life"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Bloodstone_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/BloodstoneAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "stellar_amulet",
+      "name": "Stellar Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 25,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to all Attributes",
+        "values": [
+          [
+            5,
+            7
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Stellar_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/StellarAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "solar_amulet",
+      "name": "Solar Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 30,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to Spirit",
+        "values": [
+          [
+            10,
+            15
+          ]
+        ],
+        "tags": [
+          "spirit"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Solar_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/SolarAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "gold_amulet",
+      "name": "Gold Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 35,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased Rarity of Items found",
+        "values": [
+          [
+            12,
+            20
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Gold_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/GoldAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "pearlescent_amulet",
+      "name": "Pearlescent Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 8,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+#% to all Elemental Resistances",
+        "values": [
+          [
+            7,
+            10
+          ]
+        ],
+        "tags": [
+          "elemental"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Pearlescent_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/PearlescentAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "veridical_chain",
+      "name": "Veridical Chain",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 52,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to maximum Runic Ward",
+        "values": [
+          [
+            30,
+            40
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Veridical_Chain",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/BloodstoneAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "scarlet_pendant",
+      "name": "Scarlet Pendant",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 60,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% of Skill Mana Costs Converted to Life Costs",
+        "values": [
+          [
+            15,
+            25
+          ]
+        ],
+        "tags": [
+          "life",
+          "mana"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Scarlet_Pendant",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/BloodstoneAmulet.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_veridical_chain",
+      "name": "Runemastered Veridical Chain",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 65,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# to maximum Runic Ward",
+        "values": [
+          [
+            30,
+            40
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Runemastered_Veridical_Chain",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/BloodstoneAmulet.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "lament_amulet",
+      "name": "Lament Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 42,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Grants Skill: Level 11 Arctic Armour",
+        "values": [],
+        "tags": [
+          "armour",
+          "defence"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Lament_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/LamentAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "portent_amulet",
+      "name": "Portent Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 42,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Grants Skill: Level 11 Wolf Pack",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Portent_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/PortentAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "absent_amulet",
+      "name": "Absent Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 50,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Grants Skill: Level 12 Cast on Elemental Ailment",
+        "values": [],
+        "tags": [
+          "elemental",
+          "ailment"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Absent_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/AbsentAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "corona_amulet",
+      "name": "Corona Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 40,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "This item gains bonuses from Socketed Items as though it was a Helmet",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Corona_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/CoronaAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "enriched_crimson_amulet",
+      "name": "Enriched Crimson Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 65,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Regenerate #% of maximum Life per second",
+        "values": [
+          [
+            1.5,
+            3
+          ]
+        ],
+        "tags": [
+          "life"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Enriched_Crimson_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/RogueExileAmulet1.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "enriched_bloodstone_amulet",
+      "name": "Enriched Bloodstone Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 65,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "#% increased maximum Life",
+        "values": [
+          [
+            5,
+            7
+          ]
+        ],
+        "tags": [
+          "life"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Enriched_Bloodstone_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/RogueExileAmulet2.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "dusk_amulet",
+      "name": "Dusk Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# Prefix Modifier allowed, -# Suffix Modifier allowed",
+        "values": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Dusk_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/HeistAmulet1.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "gloam_amulet",
+      "name": "Gloam Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "-# Prefix Modifier allowed, +# Suffix Modifier allowed",
+        "values": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Gloam_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/HeistAmulet1.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "penumbra_amulet",
+      "name": "Penumbra Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "+# Prefix Modifiers allowed, -# Suffix Modifiers allowed",
+        "values": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Penumbra_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/HeistAmulet2.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "tenebrous_amulet",
+      "name": "Tenebrous Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "-# Prefix Modifiers allowed, +# Suffix Modifiers allowed",
+        "values": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Tenebrous_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/HeistAmulet2.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "twisted_amulet",
+      "name": "Twisted Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "-# Prefix Modifier allowed",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Twisted_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/TwistedAmulet.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "distorted_amulet",
+      "name": "Distorted Amulet",
+      "category": "jewellery",
+      "subClass": "Amulet",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "-# Suffix Modifier allowed",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Distorted_Amulet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Basetypes/DistortedAmulet.webp",
+      "isEndgame": false
+    }
+  ],
+  "mods": [
+    {
+      "id": "amulets_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_intelligence",
+      "group": "Intelligence",
+      "type": "suffix",
+      "template": "+# to Intelligence",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Virtuoso",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Savant",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sage",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Philosopher",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Augur",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Prodigy",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Student",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Pupil",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_allattributes",
+      "group": "AllAttributes",
+      "type": "suffix",
+      "template": "+# to all Attributes",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Infinite",
+          "ilvl": 82,
+          "weight": 800,
+          "values": [
+            [
+              23,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Multiverse",
+          "ilvl": 75,
+          "weight": 800,
+          "values": [
+            [
+              21,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Universe",
+          "ilvl": 66,
+          "weight": 800,
+          "values": [
+            [
+              19,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Galaxy",
+          "ilvl": 55,
+          "weight": 800,
+          "values": [
+            [
+              17,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Heavens",
+          "ilvl": 44,
+          "weight": 800,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Comet",
+          "ilvl": 33,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Meteor",
+          "ilvl": 22,
+          "weight": 800,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Sky",
+          "ilvl": 11,
+          "weight": 800,
+          "values": [
+            [
+              5,
+              7
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of the Clouds",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_allresistances",
+      "group": "AllResistances",
+      "type": "suffix",
+      "template": "+#% to all Elemental Resistances",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Span",
+          "ilvl": 80,
+          "weight": 800,
+          "values": [
+            [
+              17,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Rainbow",
+          "ilvl": 68,
+          "weight": 800,
+          "values": [
+            [
+              15,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Variegation",
+          "ilvl": 54,
+          "weight": 800,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Kaleidoscope",
+          "ilvl": 40,
+          "weight": 800,
+          "values": [
+            [
+              9,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Prism",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              6,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Crystal",
+          "ilvl": 12,
+          "weight": 800,
+          "values": [
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 250,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 250,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 250,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 250,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_increasedlife",
+      "group": "IncreasedLife",
+      "type": "prefix",
+      "template": "+# to maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Athlete's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              140,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Virile",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Rotund",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Robust",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Stout",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Stalwart",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Sanguine",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Healthy",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Hale",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_maximumlifeincreasepercent",
+      "group": "MaximumLifeIncreasePercent",
+      "type": "prefix",
+      "template": "#% increased maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Confident",
+          "ilvl": 75,
+          "weight": 300,
+          "values": [
+            [
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Optimistic",
+          "ilvl": 60,
+          "weight": 300,
+          "values": [
+            [
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Hopeful",
+          "ilvl": 33,
+          "weight": 300,
+          "values": [
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_increasedmana",
+      "group": "IncreasedMana",
+      "type": "prefix",
+      "template": "+# to maximum Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ultramarine",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              180,
+              189
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Zaffre",
+          "ilvl": 75,
+          "weight": 1000,
+          "values": [
+            [
+              165,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Blue",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              150,
+              164
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Mazarine",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              125,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Chalybeous",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              105,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Gentian",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              90,
+              104
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Opalescent",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Aqua",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Cerulean",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              55,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Teal",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 11,
+          "name": "Azure",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 12,
+          "name": "Cobalt",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 13,
+          "name": "Beryl",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_maximummanaincreasepercent",
+      "group": "MaximumManaIncreasePercent",
+      "type": "prefix",
+      "template": "#% increased maximum Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Mnemonic",
+          "ilvl": 75,
+          "weight": 300,
+          "values": [
+            [
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Perceptive",
+          "ilvl": 60,
+          "weight": 300,
+          "values": [
+            [
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Cognizant",
+          "ilvl": 33,
+          "weight": 300,
+          "values": [
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_increasedenergyshield",
+      "group": "IncreasedEnergyShield",
+      "type": "prefix",
+      "template": "+# to maximum Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Incandescent",
+          "ilvl": 80,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Scintillating",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              71,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Dazzling",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              62,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Blazing",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              52,
+              61
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Pulsing",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              42,
+              51
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Radiating",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              34,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Glowing",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Glittering",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Glimmering",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Shining",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_increasedphysicaldamagereductionratingpercent",
+      "group": "IncreasedPhysicalDamageReductionRatingPercent",
+      "type": "prefix",
+      "template": "#% increased Armour",
+      "tags": [
+        "defence",
+        "armour"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Impregnable",
+          "ilvl": 75,
+          "weight": 1000,
+          "values": [
+            [
+              45,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Girded",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              44
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Thickened",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Buttressed",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Lobstered",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Layered",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Reinforced",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_evasionratingpercent",
+      "group": "EvasionRatingPercent",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Mirage's",
+          "ilvl": 77,
+          "weight": 1000,
+          "values": [
+            [
+              45,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Nightmare's",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              44
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Phantasm's",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Wraith's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Spectre's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Ghost's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Shade's",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_energyshieldpercent",
+      "group": "EnergyShieldPercent",
+      "type": "prefix",
+      "template": "#% increased maximum Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Unassailable",
+          "ilvl": 75,
+          "weight": 1000,
+          "values": [
+            [
+              45,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Indomitable",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              44
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Dauntless",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fearless",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Resolute",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Strong-Willed",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Protective",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Spell Skills",
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Sorcerer",
+          "ilvl": 75,
+          "weight": 100,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Enchanter",
+          "ilvl": 41,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Mage",
+          "ilvl": 10,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_increasesocketedgemlevel_2",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Minion Skills",
+      "tags": [
+        "minion",
+        "gem"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Overseer",
+          "ilvl": 75,
+          "weight": 100,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Despot",
+          "ilvl": 41,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Taskmaster",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_increasesocketedgemlevel_3",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Trap Skills",
+      "tags": [
+        "gem"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Sabotage",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Shrapnel",
+          "ilvl": 41,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Explosives",
+          "ilvl": 5,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_increasesocketedgemlevel_4",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Melee Skills",
+      "tags": [
+        "attack",
+        "gem"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Battle",
+          "ilvl": 75,
+          "weight": 100,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Dueling",
+          "ilvl": 41,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Combat",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_increasesocketedgemlevel_5",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Projectile Skills",
+      "tags": [
+        "gem"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Sharpshooter",
+          "ilvl": 75,
+          "weight": 100,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Fletcher",
+          "ilvl": 41,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Archer",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_liferegeneration",
+      "group": "LifeRegeneration",
+      "type": "suffix",
+      "template": "# Life Regeneration per second",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Immortality",
+          "ilvl": 75,
+          "weight": 1000,
+          "values": [
+            [
+              29.1,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Resurgence",
+          "ilvl": 68,
+          "weight": 1000,
+          "values": [
+            [
+              23.1,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Recuperation",
+          "ilvl": 58,
+          "weight": 1000,
+          "values": [
+            [
+              18.1,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Convalescence",
+          "ilvl": 47,
+          "weight": 1000,
+          "values": [
+            [
+              13.1,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Troll",
+          "ilvl": 35,
+          "weight": 1000,
+          "values": [
+            [
+              9.1,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Hydra",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              6.1,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Starfish",
+          "ilvl": 17,
+          "weight": 1000,
+          "values": [
+            [
+              4.1,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Flatworm",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              3.1,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of the Lizard",
+          "ilvl": 5,
+          "weight": 1000,
+          "values": [
+            [
+              2.1,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "of the Newt",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_manaregeneration",
+      "group": "ManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nirvana",
+          "ilvl": 79,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              69
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Euphoria",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Bliss",
+          "ilvl": 42,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Elation",
+          "ilvl": 29,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Joy",
+          "ilvl": 18,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Excitement",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_increasedaccuracy",
+      "group": "IncreasedAccuracy",
+      "type": "prefix",
+      "template": "+# to Accuracy Rating",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ranger's",
+          "ilvl": 67,
+          "weight": 400,
+          "values": [
+            [
+              347,
+              450
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Hunter's",
+          "ilvl": 58,
+          "weight": 800,
+          "values": [
+            [
+              237,
+              346
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Steady",
+          "ilvl": 48,
+          "weight": 800,
+          "values": [
+            [
+              168,
+              236
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Consistent",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              124,
+              167
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Deliberate",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              85,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Focused",
+          "ilvl": 18,
+          "weight": 800,
+          "values": [
+            [
+              61,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Reliable",
+          "ilvl": 11,
+          "weight": 800,
+          "values": [
+            [
+              33,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Precise",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance",
+      "tags": [
+        "critical"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unmaking",
+          "ilvl": 72,
+          "weight": 125,
+          "values": [
+            [
+              35,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ruin",
+          "ilvl": 58,
+          "weight": 250,
+          "values": [
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Calamity",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Disaster",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Havoc",
+          "ilvl": 20,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Menace",
+          "ilvl": 5,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "#% increased Critical Damage Bonus",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Destruction",
+          "ilvl": 74,
+          "weight": 125,
+          "values": [
+            [
+              35,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ferocity",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fury",
+          "ilvl": 45,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rage",
+          "ilvl": 31,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Anger",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Ire",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_itemfoundrarityincrease",
+      "group": "ItemFoundRarityIncrease",
+      "type": "suffix",
+      "template": "#% increased Rarity of Items found",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Archaeology",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Raiding",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Plunder",
+          "ilvl": 3,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_itemfoundrarityincreaseprefix",
+      "group": "ItemFoundRarityIncreasePrefix",
+      "type": "prefix",
+      "template": "#% increased Rarity of Items found",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Hoarder's",
+          "ilvl": 47,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Collector's",
+          "ilvl": 29,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Magpie's",
+          "ilvl": 10,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_basespirit",
+      "group": "BaseSpirit",
+      "type": "prefix",
+      "template": "+# to Spirit",
+      "tags": [
+        "spirit"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Countess'",
+          "ilvl": 54,
+          "weight": 400,
+          "values": [
+            [
+              47,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Marchioness'",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              43,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Viscountess'",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              38,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Baronness'",
+          "ilvl": 25,
+          "weight": 500,
+          "values": [
+            [
+              34,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Lady's",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              30,
+              33
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_damagetakengainedaslife",
+      "group": "DamageTakenGainedAsLife",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Fleshbinding",
+          "ilvl": 79,
+          "weight": 500,
+          "values": [
+            [
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Suturing",
+          "ilvl": 68,
+          "weight": 500,
+          "values": [
+            [
+              19,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Stitching",
+          "ilvl": 56,
+          "weight": 500,
+          "values": [
+            [
+              16,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Bandaging",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              13,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Mending",
+          "ilvl": 30,
+          "weight": 500,
+          "values": [
+            [
+              10,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_percentdamagegoestomana",
+      "group": "PercentDamageGoesToMana",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Zen",
+          "ilvl": 80,
+          "weight": 500,
+          "values": [
+            [
+              22,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Serenity",
+          "ilvl": 69,
+          "weight": 500,
+          "values": [
+            [
+              19,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Tranquility",
+          "ilvl": 57,
+          "weight": 500,
+          "values": [
+            [
+              16,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Solace",
+          "ilvl": 45,
+          "weight": 500,
+          "values": [
+            [
+              13,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Reprieve",
+          "ilvl": 31,
+          "weight": 500,
+          "values": [
+            [
+              10,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_spelldamage",
+      "group": "SpellDamage",
+      "type": "prefix",
+      "template": "#% increased Spell Damage",
+      "tags": [
+        "attack",
+        "caster"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Incanter's",
+          "ilvl": 75,
+          "weight": 1000,
+          "values": [
+            [
+              42,
+              48
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Occultist's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Professor's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              29,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Scholar's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              24,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Adept's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              19,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Apprentice's",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_increasedcastspeed",
+      "group": "IncreasedCastSpeed",
+      "type": "suffix",
+      "template": "#% increased Cast Speed",
+      "tags": [
+        "caster",
+        "speed"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Prestidigitation",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Legerdemain",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              19,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Sortilege",
+          "ilvl": 51,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Expertise",
+          "ilvl": 35,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Nimbleness",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Talent",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "amulets_prefix_alldefences",
+      "group": "AllDefences",
+      "type": "prefix",
+      "template": "#% increased Global Armour, Evasion and Energy Shield",
+      "tags": [
+        "defence",
+        "armour",
+        "evasion",
+        "energy_shield",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_bodyarmourfrombodyarmour",
+      "group": "BodyArmourFromBodyArmour",
+      "type": "prefix",
+      "template": "#% increased Armour from Equipped Body Armour",
+      "tags": [
+        "defence",
+        "armour",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_remnanteffect",
+      "group": "RemnantEffect",
+      "type": "prefix",
+      "template": "Remnants you create have #% increased effect",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_increasedminiondamageifyouhitenemy",
+      "group": "IncreasedMinionDamageIfYouHitEnemy",
+      "type": "prefix",
+      "template": "Minions deal #% increased Damage if you've Hit Recently",
+      "tags": [
+        "attack",
+        "minion",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_invocatedspellhalfenergychance",
+      "group": "InvocatedSpellHalfEnergyChance",
+      "type": "prefix",
+      "template": "Invocated Spells have #% chance to consume half as much Energy",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_maximumenergyshieldfrombodyarmour",
+      "group": "MaximumEnergyShieldFromBodyArmour",
+      "type": "prefix",
+      "template": "#% increased Energy Shield from Equipped Body Armour",
+      "tags": [
+        "defence",
+        "energy_shield",
+        "armour",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_increasedspelldamageonfullenergyshield",
+      "group": "IncreasedSpellDamageOnFullEnergyShield",
+      "type": "prefix",
+      "template": "#% increased Spell Damage while on Full Energy Shield",
+      "tags": [
+        "attack",
+        "caster",
+        "energy_shield",
+        "defence",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_remnantpickupradius",
+      "group": "RemnantPickupRadius",
+      "type": "suffix",
+      "template": "Remnants can be collected from #% further away",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_globalitemattributerequirements",
+      "group": "GlobalItemAttributeRequirements",
+      "type": "suffix",
+      "template": "Equipment and Skill Gems have #% reduced Attribute Requirements",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_auraeffect",
+      "group": "AuraEffect",
+      "type": "suffix",
+      "template": "Aura Skills have #% increased Magnitudes",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_skilleffectduration",
+      "group": "SkillEffectDuration",
+      "type": "suffix",
+      "template": "#% increased Skill Effect Duration",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_cooldownrecovery",
+      "group": "CooldownRecovery",
+      "type": "suffix",
+      "template": "#% increased Cooldown Recovery Rate",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_exposureeffect",
+      "group": "ExposureEffect",
+      "type": "suffix",
+      "template": "#% increased Exposure Effect",
+      "tags": [
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_managainedonkillpercentage",
+      "group": "ManaGainedOnKillPercentage",
+      "type": "suffix",
+      "template": "Recover #% of maximum Mana on Kill",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_minioncooldown",
+      "group": "MinionCooldown",
+      "type": "suffix",
+      "template": "Minions have #% increased Cooldown Recovery Rate",
+      "tags": [
+        "minion",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_damageremovedfrommanabeforelife",
+      "group": "DamageRemovedFromManaBeforeLife",
+      "type": "suffix",
+      "template": "#% of Damage is taken from Mana before Life",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_globalskillgemquality",
+      "group": "GlobalSkillGemQuality",
+      "type": "suffix",
+      "template": "+#% to Quality of all Skills",
+      "tags": [
+        "gem",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_recoverpercentmaxlifeonkill",
+      "group": "RecoverPercentMaxLifeOnKill",
+      "type": "suffix",
+      "template": "Recover #% of maximum Life on Kill",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_increasedspeed",
+      "group": "IncreasedSpeed",
+      "type": "suffix",
+      "template": "#% increased Skill Speed",
+      "tags": [
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_heraldreservationefficiency",
+      "group": "HeraldReservationEfficiency",
+      "type": "suffix",
+      "template": "#% increased Reservation Efficiency of Herald Skills",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_suffix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Skills",
+      "tags": [
+        "gem",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_evasionratingfrombodyarmour",
+      "group": "EvasionRatingFromBodyArmour",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating from Equipped Body Armour",
+      "tags": [
+        "defence",
+        "evasion",
+        "armour",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_glorychancetonotconsume",
+      "group": "GloryChanceToNotConsume",
+      "type": "prefix",
+      "template": "#% chance for Skills to retain 40% of Glory on use",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_attackdamage",
+      "group": "AttackDamage",
+      "type": "prefix",
+      "template": "#% increased Attack Damage while on Low Life",
+      "tags": [
+        "attack",
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amulets_prefix_globaldeflectionrating",
+      "group": "GlobalDeflectionRating",
+      "type": "prefix",
+      "template": "#% increased Deflection Rating",
+      "tags": [
+        "defence",
+        "evasion",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Amulet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

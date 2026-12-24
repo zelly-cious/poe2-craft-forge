@@ -1,0 +1,7586 @@
+{
+  "subClass": "Helmet",
+  "category": "armour",
+  "bases": [
+    {
+      "id": "golden_wreath",
+      "name": "Golden Wreath",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 12,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "+# to all Attributes",
+        "values": [
+          [
+            16,
+            24
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Golden_Wreath",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Demigodstriumph.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "golden_visage",
+      "name": "Golden Visage",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 12,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "+#% to all Elemental Resistances",
+        "values": [
+          [
+            8,
+            16
+          ]
+        ],
+        "tags": [
+          "elemental"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Golden_Visage",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/DemigodsImmortality.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "rusted_greathelm",
+      "name": "Rusted Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "29"
+      },
+      "poe2dbSlug": "Rusted_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "soldier_greathelm",
+      "name": "Soldier Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 12,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "80"
+      },
+      "poe2dbSlug": "Soldier_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "wrapped_greathelm",
+      "name": "Wrapped Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "99"
+      },
+      "poe2dbSlug": "Wrapped_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "spired_greathelm",
+      "name": "Spired Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 27,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "149"
+      },
+      "poe2dbSlug": "Spired_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "elite_greathelm",
+      "name": "Elite Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "177"
+      },
+      "poe2dbSlug": "Elite_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "warrior_greathelm",
+      "name": "Warrior Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 36,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "191"
+      },
+      "poe2dbSlug": "Warrior_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "commander_greathelm",
+      "name": "Commander Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "233"
+      },
+      "poe2dbSlug": "Commander_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "fierce_greathelm",
+      "name": "Fierce Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "260"
+      },
+      "poe2dbSlug": "Fierce_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sentinel_greathelm",
+      "name": "Sentinel Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "274"
+      },
+      "poe2dbSlug": "Sentinel_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "goliath_greathelm",
+      "name": "Goliath Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 58,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "293"
+      },
+      "poe2dbSlug": "Goliath_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "guardian_greathelm",
+      "name": "Guardian Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "306"
+      },
+      "poe2dbSlug": "Guardian_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "shabby_hood",
+      "name": "Shabby Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "19"
+      },
+      "poe2dbSlug": "Shabby_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "felt_cap",
+      "name": "Felt Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "58"
+      },
+      "poe2dbSlug": "Felt_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "lace_hood",
+      "name": "Lace Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "84"
+      },
+      "poe2dbSlug": "Lace_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "swathed_cap",
+      "name": "Swathed Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "127"
+      },
+      "poe2dbSlug": "Swathed_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "hunter_hood",
+      "name": "Hunter Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "158"
+      },
+      "poe2dbSlug": "Hunter_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "viper_cap",
+      "name": "Viper Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "179"
+      },
+      "poe2dbSlug": "Viper_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "corsair_cap",
+      "name": "Corsair Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "210"
+      },
+      "poe2dbSlug": "Corsair_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "leatherbound_hood",
+      "name": "Leatherbound Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "231"
+      },
+      "poe2dbSlug": "Leatherbound_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "velvet_cap",
+      "name": "Velvet Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "248"
+      },
+      "poe2dbSlug": "Velvet_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "covert_hood",
+      "name": "Covert Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 57,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "261"
+      },
+      "poe2dbSlug": "Covert_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "plumed_cap",
+      "name": "Plumed Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "279"
+      },
+      "poe2dbSlug": "Plumed_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "twig_circlet",
+      "name": "Twig Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "19"
+      },
+      "poe2dbSlug": "Twig_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "wicker_tiara",
+      "name": "Wicker Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "29"
+      },
+      "poe2dbSlug": "Wicker_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "beaded_circlet",
+      "name": "Beaded Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "35"
+      },
+      "poe2dbSlug": "Beaded_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "chain_tiara",
+      "name": "Chain Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "47"
+      },
+      "poe2dbSlug": "Chain_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "feathered_tiara",
+      "name": "Feathered Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "54"
+      },
+      "poe2dbSlug": "Feathered_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "gold_circlet",
+      "name": "Gold Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "62"
+      },
+      "poe2dbSlug": "Gold_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "vermeil_circlet",
+      "name": "Vermeil Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "68"
+      },
+      "poe2dbSlug": "Vermeil_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "jade_tiara",
+      "name": "Jade Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "73"
+      },
+      "poe2dbSlug": "Jade_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "noble_circlet",
+      "name": "Noble Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "78"
+      },
+      "poe2dbSlug": "Noble_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "twilight_tiara",
+      "name": "Twilight Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "84"
+      },
+      "poe2dbSlug": "Twilight_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "magus_tiara",
+      "name": "Magus Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "86"
+      },
+      "poe2dbSlug": "Magus_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "brimmed_helm",
+      "name": "Brimmed Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "26",
+        "Evasion Rating": "20"
+      },
+      "poe2dbSlug": "Brimmed_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "guarded_helm",
+      "name": "Guarded Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "42",
+        "Evasion Rating": "34"
+      },
+      "poe2dbSlug": "Guarded_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "visored_helm",
+      "name": "Visored Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "54",
+        "Evasion Rating": "46"
+      },
+      "poe2dbSlug": "Visored_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cowled_helm",
+      "name": "Cowled Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "80",
+        "Evasion Rating": "70"
+      },
+      "poe2dbSlug": "Cowled_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "shielded_helm",
+      "name": "Shielded Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "97",
+        "Evasion Rating": "87"
+      },
+      "poe2dbSlug": "Shielded_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "closed_helm",
+      "name": "Closed Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "128",
+        "Evasion Rating": "115"
+      },
+      "poe2dbSlug": "Closed_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "decorated_helm",
+      "name": "Decorated Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "151",
+        "Evasion Rating": "137"
+      },
+      "poe2dbSlug": "Decorated_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "gallant_helm",
+      "name": "Gallant Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "169",
+        "Evasion Rating": "153"
+      },
+      "poe2dbSlug": "Gallant_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ancient_visor",
+      "name": "Ancient Visor",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "179",
+        "Evasion Rating": "163"
+      },
+      "poe2dbSlug": "Ancient_Visor",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "iron_crown",
+      "name": "Iron Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "26",
+        "Energy Shield": "13"
+      },
+      "poe2dbSlug": "Iron_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "horned_crown",
+      "name": "Horned Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "39",
+        "Energy Shield": "16"
+      },
+      "poe2dbSlug": "Horned_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cultist_crown",
+      "name": "Cultist Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "54",
+        "Energy Shield": "19"
+      },
+      "poe2dbSlug": "Cultist_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "martyr_crown",
+      "name": "Martyr Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "85",
+        "Energy Shield": "27"
+      },
+      "poe2dbSlug": "Martyr_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "heavy_crown",
+      "name": "Heavy Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "97",
+        "Energy Shield": "30"
+      },
+      "poe2dbSlug": "Heavy_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "spiritbone_crown",
+      "name": "Spiritbone Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "128",
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Spiritbone_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "lavish_crown",
+      "name": "Lavish Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "151",
+        "Energy Shield": "43"
+      },
+      "poe2dbSlug": "Lavish_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "archon_crown",
+      "name": "Archon Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "169",
+        "Energy Shield": "47"
+      },
+      "poe2dbSlug": "Archon_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "tenebrous_crown",
+      "name": "Tenebrous Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "179",
+        "Energy Shield": "50"
+      },
+      "poe2dbSlug": "Tenebrous_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "hewn_mask",
+      "name": "Hewn Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "20",
+        "Energy Shield": "13"
+      },
+      "poe2dbSlug": "Hewn_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "face_mask",
+      "name": "Face Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "32",
+        "Energy Shield": "16"
+      },
+      "poe2dbSlug": "Face_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "hooded_mask",
+      "name": "Hooded Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "46",
+        "Energy Shield": "19"
+      },
+      "poe2dbSlug": "Hooded_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "veiled_mask",
+      "name": "Veiled Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "75",
+        "Energy Shield": "27"
+      },
+      "poe2dbSlug": "Veiled_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "tribal_mask",
+      "name": "Tribal Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "87",
+        "Energy Shield": "30"
+      },
+      "poe2dbSlug": "Tribal_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "solid_mask",
+      "name": "Solid Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "115",
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Solid_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "shaded_mask",
+      "name": "Shaded Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "137",
+        "Energy Shield": "43"
+      },
+      "poe2dbSlug": "Shaded_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "death_mask",
+      "name": "Death Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "153",
+        "Energy Shield": "47"
+      },
+      "poe2dbSlug": "Death_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "grand_visage",
+      "name": "Grand Visage",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "119",
+        "Evasion Rating": "109",
+        "Energy Shield": "33"
+      },
+      "poe2dbSlug": "Grand_Visage",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "corroded_greathelm",
+      "name": "Corroded Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "233"
+      },
+      "poe2dbSlug": "Corroded_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "mercenary_greathelm",
+      "name": "Mercenary Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "246"
+      },
+      "poe2dbSlug": "Mercenary_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "homeguard_greathelm",
+      "name": "Homeguard Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "260"
+      },
+      "poe2dbSlug": "Homeguard_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "elegant_greathelm",
+      "name": "Elegant Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "274"
+      },
+      "poe2dbSlug": "Elegant_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "noble_greathelm",
+      "name": "Noble Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "297"
+      },
+      "poe2dbSlug": "Noble_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "rotted_hood",
+      "name": "Rotted Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "210"
+      },
+      "poe2dbSlug": "Rotted_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "wool_cap",
+      "name": "Wool Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "222"
+      },
+      "poe2dbSlug": "Wool_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "narrow_hood",
+      "name": "Narrow Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "235"
+      },
+      "poe2dbSlug": "Narrow_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "wrapped_cap",
+      "name": "Wrapped Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "248"
+      },
+      "poe2dbSlug": "Wrapped_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "deerstalker_hood",
+      "name": "Deerstalker Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "270"
+      },
+      "poe2dbSlug": "Deerstalker_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "druidic_circlet",
+      "name": "Druidic Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "68"
+      },
+      "poe2dbSlug": "Druidic_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "avian_tiara",
+      "name": "Avian Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "71"
+      },
+      "poe2dbSlug": "Avian_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "desert_circlet",
+      "name": "Desert Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "75"
+      },
+      "poe2dbSlug": "Desert_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sandsworn_tiara",
+      "name": "Sandsworn Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "78"
+      },
+      "poe2dbSlug": "Sandsworn_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "jungle_tiara",
+      "name": "Jungle Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "84"
+      },
+      "poe2dbSlug": "Jungle_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "domed_helm",
+      "name": "Domed Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "128",
+        "Evasion Rating": "115"
+      },
+      "poe2dbSlug": "Domed_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "engraved_helm",
+      "name": "Engraved Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "136",
+        "Evasion Rating": "122"
+      },
+      "poe2dbSlug": "Engraved_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "soldier_helm",
+      "name": "Soldier Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "143",
+        "Evasion Rating": "129"
+      },
+      "poe2dbSlug": "Soldier_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cabalist_helm",
+      "name": "Cabalist Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "151",
+        "Evasion Rating": "137"
+      },
+      "poe2dbSlug": "Cabalist_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cassis_helm",
+      "name": "Cassis Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "163",
+        "Evasion Rating": "149"
+      },
+      "poe2dbSlug": "Cassis_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "mailed_crown",
+      "name": "Mailed Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "128",
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Mailed_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "forest_crown",
+      "name": "Forest Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "136",
+        "Energy Shield": "39"
+      },
+      "poe2dbSlug": "Forest_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "zealot_crown",
+      "name": "Zealot Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "143",
+        "Energy Shield": "41"
+      },
+      "poe2dbSlug": "Zealot_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "hallowed_crown",
+      "name": "Hallowed Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "151",
+        "Energy Shield": "43"
+      },
+      "poe2dbSlug": "Hallowed_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "inquisitor_crown",
+      "name": "Inquisitor Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "163",
+        "Energy Shield": "46"
+      },
+      "poe2dbSlug": "Inquisitor_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "oak_mask",
+      "name": "Oak Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "115",
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Oak_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bandit_mask",
+      "name": "Bandit Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "122",
+        "Energy Shield": "39"
+      },
+      "poe2dbSlug": "Bandit_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "skulking_mask",
+      "name": "Skulking Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "129",
+        "Energy Shield": "41"
+      },
+      "poe2dbSlug": "Skulking_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "pariah_mask",
+      "name": "Pariah Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "137",
+        "Energy Shield": "43"
+      },
+      "poe2dbSlug": "Pariah_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "avian_mask",
+      "name": "Avian Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "149",
+        "Energy Shield": "46"
+      },
+      "poe2dbSlug": "Avian_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "warmonger_greathelm",
+      "name": "Warmonger Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "325"
+      },
+      "poe2dbSlug": "Warmonger_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "masked_greathelm",
+      "name": "Masked Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "341"
+      },
+      "poe2dbSlug": "Masked_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "paragon_greathelm",
+      "name": "Paragon Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "357"
+      },
+      "poe2dbSlug": "Paragon_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "imperial_greathelm",
+      "name": "Imperial Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "374"
+      },
+      "poe2dbSlug": "Imperial_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "woven_cap",
+      "name": "Woven Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "296"
+      },
+      "poe2dbSlug": "Woven_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "desert_cap",
+      "name": "Desert Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "311"
+      },
+      "poe2dbSlug": "Desert_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "trapper_hood",
+      "name": "Trapper Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "326"
+      },
+      "poe2dbSlug": "Trapper_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "freebooter_cap",
+      "name": "Freebooter Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "340"
+      },
+      "poe2dbSlug": "Freebooter_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "skycrown_tiara",
+      "name": "Skycrown Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "90"
+      },
+      "poe2dbSlug": "Skycrown_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "sorcerous_tiara",
+      "name": "Sorcerous Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "97"
+      },
+      "poe2dbSlug": "Sorcerous_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "kamasan_tiara",
+      "name": "Kamasan Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "103"
+      },
+      "poe2dbSlug": "Kamasan_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ancestral_tiara",
+      "name": "Ancestral Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "109"
+      },
+      "poe2dbSlug": "Ancestral_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "warded_helm",
+      "name": "Warded Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "179",
+        "Evasion Rating": "163"
+      },
+      "poe2dbSlug": "Warded_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "cryptic_helm",
+      "name": "Cryptic Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "188",
+        "Evasion Rating": "171"
+      },
+      "poe2dbSlug": "Cryptic_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "champion_helm",
+      "name": "Champion Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "197",
+        "Evasion Rating": "179"
+      },
+      "poe2dbSlug": "Champion_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "gladiatorial_helm",
+      "name": "Gladiatorial Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "206",
+        "Evasion Rating": "187"
+      },
+      "poe2dbSlug": "Gladiatorial_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "druidic_crown",
+      "name": "Druidic Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "179",
+        "Energy Shield": "50"
+      },
+      "poe2dbSlug": "Druidic_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "saintly_crown",
+      "name": "Saintly Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "188",
+        "Energy Shield": "52"
+      },
+      "poe2dbSlug": "Saintly_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "divine_crown",
+      "name": "Divine Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "197",
+        "Energy Shield": "55"
+      },
+      "poe2dbSlug": "Divine_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "cryptic_crown",
+      "name": "Cryptic Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "206",
+        "Energy Shield": "57"
+      },
+      "poe2dbSlug": "Cryptic_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "brigand_mask",
+      "name": "Brigand Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "163",
+        "Energy Shield": "50"
+      },
+      "poe2dbSlug": "Brigand_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "faridun_mask",
+      "name": "Faridun Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "171",
+        "Energy Shield": "52"
+      },
+      "poe2dbSlug": "Faridun_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "soaring_mask",
+      "name": "Soaring Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "179",
+        "Energy Shield": "55"
+      },
+      "poe2dbSlug": "Soaring_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "grinning_mask",
+      "name": "Grinning Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "187",
+        "Energy Shield": "57"
+      },
+      "poe2dbSlug": "Grinning_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_rusted_greathelm",
+      "name": "Runeforged Rusted Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "29",
+        "Runic Ward": "19"
+      },
+      "poe2dbSlug": "Runeforged_Rusted_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_soldier_greathelm",
+      "name": "Runeforged Soldier Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 12,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "80",
+        "Runic Ward": "29"
+      },
+      "poe2dbSlug": "Runeforged_Soldier_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_wrapped_greathelm",
+      "name": "Runeforged Wrapped Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "99",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runeforged_Wrapped_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_spired_greathelm",
+      "name": "Runeforged Spired Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 27,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "149",
+        "Runic Ward": "49"
+      },
+      "poe2dbSlug": "Runeforged_Spired_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_elite_greathelm",
+      "name": "Runeforged Elite Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "177",
+        "Runic Ward": "49"
+      },
+      "poe2dbSlug": "Runeforged_Elite_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_warrior_greathelm",
+      "name": "Runeforged Warrior Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 36,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "191",
+        "Runic Ward": "50"
+      },
+      "poe2dbSlug": "Runeforged_Warrior_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_commander_greathelm",
+      "name": "Runeforged Commander Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "233",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Commander_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_fierce_greathelm",
+      "name": "Runeforged Fierce Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "260",
+        "Runic Ward": "57"
+      },
+      "poe2dbSlug": "Runeforged_Fierce_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_sentinel_greathelm",
+      "name": "Runeforged Sentinel Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "274",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Sentinel_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_goliath_greathelm",
+      "name": "Runeforged Goliath Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 58,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "263",
+        "Runic Ward": "82"
+      },
+      "poe2dbSlug": "Runeforged_Goliath_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_guardian_greathelm",
+      "name": "Runeforged Guardian Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "245",
+        "Runic Ward": "133"
+      },
+      "poe2dbSlug": "Runeforged_Guardian_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_shabby_hood",
+      "name": "Runeforged Shabby Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "19",
+        "Runic Ward": "19"
+      },
+      "poe2dbSlug": "Runeforged_Shabby_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_felt_cap",
+      "name": "Runeforged Felt Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "58",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runeforged_Felt_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_lace_hood",
+      "name": "Runeforged Lace Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "84",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runeforged_Lace_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_swathed_cap",
+      "name": "Runeforged Swathed Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "127",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Swathed_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_hunter_hood",
+      "name": "Runeforged Hunter Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "158",
+        "Runic Ward": "49"
+      },
+      "poe2dbSlug": "Runeforged_Hunter_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_viper_cap",
+      "name": "Runeforged Viper Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "179",
+        "Runic Ward": "52"
+      },
+      "poe2dbSlug": "Runeforged_Viper_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_corsair_cap",
+      "name": "Runeforged Corsair Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "210",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Corsair_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_leatherbound_hood",
+      "name": "Runeforged Leatherbound Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "231",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Leatherbound_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_velvet_cap",
+      "name": "Runeforged Velvet Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "248",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Velvet_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_covert_hood",
+      "name": "Runeforged Covert Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 57,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "235",
+        "Runic Ward": "81"
+      },
+      "poe2dbSlug": "Runeforged_Covert_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_plumed_cap",
+      "name": "Runeforged Plumed Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "223",
+        "Runic Ward": "133"
+      },
+      "poe2dbSlug": "Runeforged_Plumed_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_twig_circlet",
+      "name": "Runeforged Twig Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "19",
+        "Runic Ward": "19"
+      },
+      "poe2dbSlug": "Runeforged_Twig_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_wicker_tiara",
+      "name": "Runeforged Wicker Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "29",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runeforged_Wicker_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_beaded_circlet",
+      "name": "Runeforged Beaded Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "35",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runeforged_Beaded_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_chain_tiara",
+      "name": "Runeforged Chain Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "47",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Chain_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_feathered_tiara",
+      "name": "Runeforged Feathered Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "54",
+        "Runic Ward": "49"
+      },
+      "poe2dbSlug": "Runeforged_Feathered_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_gold_circlet",
+      "name": "Runeforged Gold Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "62",
+        "Runic Ward": "55"
+      },
+      "poe2dbSlug": "Runeforged_Gold_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_vermeil_circlet",
+      "name": "Runeforged Vermeil Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "68",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Vermeil_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_jade_tiara",
+      "name": "Runeforged Jade Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "73",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Jade_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_noble_circlet",
+      "name": "Runeforged Noble Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "78",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Noble_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_twilight_tiara",
+      "name": "Runeforged Twilight Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "75",
+        "Runic Ward": "83"
+      },
+      "poe2dbSlug": "Runeforged_Twilight_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_magus_tiara",
+      "name": "Runeforged Magus Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "69",
+        "Runic Ward": "133"
+      },
+      "poe2dbSlug": "Runeforged_Magus_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_brimmed_helm",
+      "name": "Runeforged Brimmed Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "26",
+        "Evasion Rating": "20",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Brimmed_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_guarded_helm",
+      "name": "Runeforged Guarded Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "42",
+        "Evasion Rating": "34",
+        "Runic Ward": "32"
+      },
+      "poe2dbSlug": "Runeforged_Guarded_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_visored_helm",
+      "name": "Runeforged Visored Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "54",
+        "Evasion Rating": "46",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runeforged_Visored_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_cowled_helm",
+      "name": "Runeforged Cowled Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "80",
+        "Evasion Rating": "70",
+        "Runic Ward": "41"
+      },
+      "poe2dbSlug": "Runeforged_Cowled_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_shielded_helm",
+      "name": "Runeforged Shielded Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "97",
+        "Evasion Rating": "87",
+        "Runic Ward": "44"
+      },
+      "poe2dbSlug": "Runeforged_Shielded_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_closed_helm",
+      "name": "Runeforged Closed Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "128",
+        "Evasion Rating": "115",
+        "Runic Ward": "52"
+      },
+      "poe2dbSlug": "Runeforged_Closed_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_decorated_helm",
+      "name": "Runeforged Decorated Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "151",
+        "Evasion Rating": "137",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Decorated_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_gallant_helm",
+      "name": "Runeforged Gallant Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "152",
+        "Evasion Rating": "138",
+        "Runic Ward": "85"
+      },
+      "poe2dbSlug": "Runeforged_Gallant_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_iron_crown",
+      "name": "Runeforged Iron Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "26",
+        "Energy Shield": "13",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Iron_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_horned_crown",
+      "name": "Runeforged Horned Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "39",
+        "Energy Shield": "16",
+        "Runic Ward": "30"
+      },
+      "poe2dbSlug": "Runeforged_Horned_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_cultist_crown",
+      "name": "Runeforged Cultist Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "54",
+        "Energy Shield": "19",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runeforged_Cultist_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_martyr_crown",
+      "name": "Runeforged Martyr Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "85",
+        "Energy Shield": "27",
+        "Runic Ward": "43"
+      },
+      "poe2dbSlug": "Runeforged_Martyr_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_heavy_crown",
+      "name": "Runeforged Heavy Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "97",
+        "Energy Shield": "30",
+        "Runic Ward": "44"
+      },
+      "poe2dbSlug": "Runeforged_Heavy_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_spiritbone_crown",
+      "name": "Runeforged Spiritbone Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "128",
+        "Energy Shield": "37",
+        "Runic Ward": "52"
+      },
+      "poe2dbSlug": "Runeforged_Spiritbone_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_lavish_crown",
+      "name": "Runeforged Lavish Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "151",
+        "Energy Shield": "43",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Lavish_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_archon_crown",
+      "name": "Runeforged Archon Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "152",
+        "Energy Shield": "42",
+        "Runic Ward": "85"
+      },
+      "poe2dbSlug": "Runeforged_Archon_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_hewn_mask",
+      "name": "Runeforged Hewn Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "20",
+        "Energy Shield": "13",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Hewn_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_face_mask",
+      "name": "Runeforged Face Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 10,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "32",
+        "Energy Shield": "16",
+        "Runic Ward": "30"
+      },
+      "poe2dbSlug": "Runeforged_Face_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_hooded_mask",
+      "name": "Runeforged Hooded Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "46",
+        "Energy Shield": "19",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runeforged_Hooded_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_veiled_mask",
+      "name": "Runeforged Veiled Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "75",
+        "Energy Shield": "27",
+        "Runic Ward": "43"
+      },
+      "poe2dbSlug": "Runeforged_Veiled_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_tribal_mask",
+      "name": "Runeforged Tribal Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "87",
+        "Energy Shield": "30",
+        "Runic Ward": "44"
+      },
+      "poe2dbSlug": "Runeforged_Tribal_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_solid_mask",
+      "name": "Runeforged Solid Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "115",
+        "Energy Shield": "37",
+        "Runic Ward": "52"
+      },
+      "poe2dbSlug": "Runeforged_Solid_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_shaded_mask",
+      "name": "Runeforged Shaded Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "137",
+        "Energy Shield": "43",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Shaded_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_death_mask",
+      "name": "Runeforged Death Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "138",
+        "Energy Shield": "42",
+        "Runic Ward": "85"
+      },
+      "poe2dbSlug": "Runeforged_Death_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_elegant_greathelm",
+      "name": "Runeforged Elegant Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "252",
+        "Runic Ward": "60"
+      },
+      "poe2dbSlug": "Runeforged_Elegant_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_noble_greathelm",
+      "name": "Runeforged Noble Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "238",
+        "Runic Ward": "104"
+      },
+      "poe2dbSlug": "Runeforged_Noble_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_wrapped_cap",
+      "name": "Runeforged Wrapped Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "219",
+        "Runic Ward": "72"
+      },
+      "poe2dbSlug": "Runeforged_Wrapped_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_deerstalker_hood",
+      "name": "Runeforged Deerstalker Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "227",
+        "Runic Ward": "91"
+      },
+      "poe2dbSlug": "Runeforged_Deerstalker_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_sandsworn_tiara",
+      "name": "Runeforged Sandsworn Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "75",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Sandsworn_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_jungle_tiara",
+      "name": "Runeforged Jungle Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "67",
+        "Runic Ward": "104"
+      },
+      "poe2dbSlug": "Runeforged_Jungle_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_cabalist_helm",
+      "name": "Runeforged Cabalist Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "121",
+        "Evasion Rating": "109",
+        "Runic Ward": "96"
+      },
+      "poe2dbSlug": "Runeforged_Cabalist_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_gladiatorial_helm",
+      "name": "Runeforged Gladiatorial Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "150",
+        "Evasion Rating": "137",
+        "Runic Ward": "65"
+      },
+      "poe2dbSlug": "Runeforged_Gladiatorial_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_hallowed_crown",
+      "name": "Runeforged Hallowed Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "127",
+        "Energy Shield": "36",
+        "Runic Ward": "84"
+      },
+      "poe2dbSlug": "Runeforged_Hallowed_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_inquisitor_crown",
+      "name": "Runeforged Inquisitor Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "157",
+        "Energy Shield": "44",
+        "Runic Ward": "52"
+      },
+      "poe2dbSlug": "Runeforged_Inquisitor_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_pariah_mask",
+      "name": "Runeforged Pariah Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "126",
+        "Energy Shield": "39",
+        "Runic Ward": "60"
+      },
+      "poe2dbSlug": "Runeforged_Pariah_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_avian_mask",
+      "name": "Runeforged Avian Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "125",
+        "Energy Shield": "39",
+        "Runic Ward": "91"
+      },
+      "poe2dbSlug": "Runeforged_Avian_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_grand_visage",
+      "name": "Runeforged Grand Visage",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "113",
+        "Evasion Rating": "103",
+        "Energy Shield": "31",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Grand_Visage",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_warmonger_greathelm",
+      "name": "Runeforged Warmonger Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "305",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Warmonger_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_masked_greathelm",
+      "name": "Runeforged Masked Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "279",
+        "Runic Ward": "85"
+      },
+      "poe2dbSlug": "Runeforged_Masked_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_paragon_greathelm",
+      "name": "Runeforged Paragon Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "351",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Paragon_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_imperial_greathelm",
+      "name": "Runeforged Imperial Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "169",
+        "Runic Ward": "240"
+      },
+      "poe2dbSlug": "Runeforged_Imperial_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_woven_cap",
+      "name": "Runeforged Woven Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "290",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Woven_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_desert_cap",
+      "name": "Runeforged Desert Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "243",
+        "Runic Ward": "99"
+      },
+      "poe2dbSlug": "Runeforged_Desert_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_trapper_hood",
+      "name": "Runeforged Trapper Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "320",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Trapper_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_freebooter_cap",
+      "name": "Runeforged Freebooter Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "154",
+        "Runic Ward": "240"
+      },
+      "poe2dbSlug": "Runeforged_Freebooter_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_skycrown_tiara",
+      "name": "Runeforged Skycrown Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "85",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Skycrown_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_sorcerous_tiara",
+      "name": "Runeforged Sorcerous Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "70",
+        "Runic Ward": "113"
+      },
+      "poe2dbSlug": "Runeforged_Sorcerous_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_kamasan_tiara",
+      "name": "Runeforged Kamasan Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "97",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Kamasan_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_ancestral_tiara",
+      "name": "Runeforged Ancestral Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "47",
+        "Runic Ward": "240"
+      },
+      "poe2dbSlug": "Runeforged_Ancestral_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_warded_helm",
+      "name": "Runeforged Warded Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "172",
+        "Evasion Rating": "156",
+        "Runic Ward": "48"
+      },
+      "poe2dbSlug": "Runeforged_Warded_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_cryptic_helm",
+      "name": "Runeforged Cryptic Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "154",
+        "Evasion Rating": "140",
+        "Runic Ward": "85"
+      },
+      "poe2dbSlug": "Runeforged_Cryptic_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_champion_helm",
+      "name": "Runeforged Champion Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "186",
+        "Evasion Rating": "169",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Champion_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_druidic_crown",
+      "name": "Runeforged Druidic Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "168",
+        "Energy Shield": "47",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Druidic_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_saintly_crown",
+      "name": "Runeforged Saintly Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "139",
+        "Energy Shield": "39",
+        "Runic Ward": "113"
+      },
+      "poe2dbSlug": "Runeforged_Saintly_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_divine_crown",
+      "name": "Runeforged Divine Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "186",
+        "Energy Shield": "52",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Divine_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_cryptic_crown",
+      "name": "Runeforged Cryptic Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "86",
+        "Energy Shield": "24",
+        "Runic Ward": "254"
+      },
+      "poe2dbSlug": "Runeforged_Cryptic_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_brigand_mask",
+      "name": "Runeforged Brigand Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "160",
+        "Energy Shield": "49",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Brigand_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_faridun_mask",
+      "name": "Runeforged Faridun Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "133",
+        "Energy Shield": "41",
+        "Runic Ward": "99"
+      },
+      "poe2dbSlug": "Runeforged_Faridun_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_soaring_mask",
+      "name": "Runeforged Soaring Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "169",
+        "Energy Shield": "52",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runeforged_Soaring_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_grinning_mask",
+      "name": "Runeforged Grinning Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "78",
+        "Energy Shield": "24",
+        "Runic Ward": "254"
+      },
+      "poe2dbSlug": "Runeforged_Grinning_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_lace_hood",
+      "name": "Runemastered Lace Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "90",
+        "Runic Ward": "72"
+      },
+      "poe2dbSlug": "Runemastered_Lace_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_rusted_greathelm",
+      "name": "Runemastered Rusted Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "360",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runemastered_Rusted_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_soldier_greathelm",
+      "name": "Runemastered Soldier Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "140",
+        "Runic Ward": "54"
+      },
+      "poe2dbSlug": "Runemastered_Soldier_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_wrapped_greathelm",
+      "name": "Runemastered Wrapped Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "170",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runemastered_Wrapped_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_spired_greathelm",
+      "name": "Runemastered Spired Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "115",
+        "Runic Ward": "85"
+      },
+      "poe2dbSlug": "Runemastered_Spired_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_elite_greathelm",
+      "name": "Runemastered Elite Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "209",
+        "Runic Ward": "61"
+      },
+      "poe2dbSlug": "Runemastered_Elite_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_warrior_greathelm",
+      "name": "Runemastered Warrior Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "111",
+        "Runic Ward": "147"
+      },
+      "poe2dbSlug": "Runemastered_Warrior_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_fierce_greathelm",
+      "name": "Runemastered Fierce Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "334",
+        "Runic Ward": "24"
+      },
+      "poe2dbSlug": "Runemastered_Fierce_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_shabby_hood",
+      "name": "Runemastered Shabby Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Runic Ward": "201"
+      },
+      "poe2dbSlug": "Runemastered_Shabby_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_felt_cap",
+      "name": "Runemastered Felt Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "134",
+        "Runic Ward": "54"
+      },
+      "poe2dbSlug": "Runemastered_Felt_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_hunter_hood",
+      "name": "Runemastered Hunter Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "73",
+        "Runic Ward": "75"
+      },
+      "poe2dbSlug": "Runemastered_Hunter_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_viper_cap",
+      "name": "Runemastered Viper Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "139",
+        "Runic Ward": "110"
+      },
+      "poe2dbSlug": "Runemastered_Viper_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_corsair_cap",
+      "name": "Runemastered Corsair Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "202",
+        "Runic Ward": "37"
+      },
+      "poe2dbSlug": "Runemastered_Corsair_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_leatherbound_hood",
+      "name": "Runemastered Leatherbound Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "266",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runemastered_Leatherbound_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_velvet_cap",
+      "name": "Runemastered Velvet Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "222",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runemastered_Velvet_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex09.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_covert_hood",
+      "name": "Runemastered Covert Hood",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 56,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "129",
+        "Runic Ward": "124"
+      },
+      "poe2dbSlug": "Runemastered_Covert_Hood",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_plumed_cap",
+      "name": "Runemastered Plumed Cap",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "178",
+        "Runic Ward": "113"
+      },
+      "poe2dbSlug": "Runemastered_Plumed_Cap",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_twig_circlet",
+      "name": "Runemastered Twig Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "48",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runemastered_Twig_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_wicker_tiara",
+      "name": "Runemastered Wicker Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "45",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runemastered_Wicker_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_beaded_circlet",
+      "name": "Runemastered Beaded Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "24",
+        "Runic Ward": "72"
+      },
+      "poe2dbSlug": "Runemastered_Beaded_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_chain_tiara",
+      "name": "Runemastered Chain Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "62"
+      },
+      "poe2dbSlug": "Runemastered_Chain_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_feathered_tiara",
+      "name": "Runemastered Feathered Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "32",
+        "Runic Ward": "98"
+      },
+      "poe2dbSlug": "Runemastered_Feathered_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_gold_circlet",
+      "name": "Runemastered Gold Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "16",
+        "Runic Ward": "196"
+      },
+      "poe2dbSlug": "Runemastered_Gold_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_vermeil_circlet",
+      "name": "Runemastered Vermeil Circlet",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "67",
+        "Runic Ward": "37"
+      },
+      "poe2dbSlug": "Runemastered_Vermeil_Circlet",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_jade_tiara",
+      "name": "Runemastered Jade Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "45",
+        "Runic Ward": "141"
+      },
+      "poe2dbSlug": "Runemastered_Jade_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_twilight_tiara",
+      "name": "Runemastered Twilight Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "72",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runemastered_Twilight_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_magus_tiara",
+      "name": "Runemastered Magus Tiara",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "68",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runemastered_Magus_Tiara",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_brimmed_helm",
+      "name": "Runemastered Brimmed Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "44",
+        "Evasion Rating": "39",
+        "Runic Ward": "109"
+      },
+      "poe2dbSlug": "Runemastered_Brimmed_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_guarded_helm",
+      "name": "Runemastered Guarded Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "275",
+        "Evasion Rating": "247",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runemastered_Guarded_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_visored_helm",
+      "name": "Runemastered Visored Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "77",
+        "Evasion Rating": "69",
+        "Runic Ward": "54"
+      },
+      "poe2dbSlug": "Runemastered_Visored_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_cowled_helm",
+      "name": "Runemastered Cowled Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "104",
+        "Evasion Rating": "93",
+        "Runic Ward": "19"
+      },
+      "poe2dbSlug": "Runemastered_Cowled_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_shielded_helm",
+      "name": "Runemastered Shielded Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "107",
+        "Evasion Rating": "97",
+        "Runic Ward": "122"
+      },
+      "poe2dbSlug": "Runemastered_Shielded_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_decorated_helm",
+      "name": "Runemastered Decorated Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "161",
+        "Evasion Rating": "146",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runemastered_Decorated_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_ancient_visor",
+      "name": "Runemastered Ancient Visor",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "168",
+        "Evasion Rating": "153",
+        "Runic Ward": "59"
+      },
+      "poe2dbSlug": "Runemastered_Ancient_Visor",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_iron_crown",
+      "name": "Runemastered Iron Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "72",
+        "Energy Shield": "21",
+        "Runic Ward": "72"
+      },
+      "poe2dbSlug": "Runemastered_Iron_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_horned_crown",
+      "name": "Runemastered Horned Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "83",
+        "Energy Shield": "25",
+        "Runic Ward": "54"
+      },
+      "poe2dbSlug": "Runemastered_Horned_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_cultist_crown",
+      "name": "Runemastered Cultist Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "165",
+        "Energy Shield": "50",
+        "Runic Ward": "49"
+      },
+      "poe2dbSlug": "Runemastered_Cultist_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_martyr_crown",
+      "name": "Runemastered Martyr Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "66",
+        "Energy Shield": "20",
+        "Runic Ward": "81"
+      },
+      "poe2dbSlug": "Runemastered_Martyr_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_heavy_crown",
+      "name": "Runemastered Heavy Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "77",
+        "Energy Shield": "22",
+        "Runic Ward": "122"
+      },
+      "poe2dbSlug": "Runemastered_Heavy_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_spiritbone_crown",
+      "name": "Runemastered Spiritbone Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Has # Sockets",
+        "values": [
+          [
+            3,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Armour": "116",
+        "Energy Shield": "32",
+        "Runic Ward": "113"
+      },
+      "poe2dbSlug": "Runemastered_Spiritbone_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_grand_visage",
+      "name": "Runemastered Grand Visage",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "95",
+        "Evasion Rating": "87",
+        "Energy Shield": "26",
+        "Runic Ward": "155"
+      },
+      "poe2dbSlug": "Runemastered_Grand_Visage",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_tenebrous_crown",
+      "name": "Runemastered Tenebrous Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "143",
+        "Energy Shield": "40",
+        "Runic Ward": "56"
+      },
+      "poe2dbSlug": "Runemastered_Tenebrous_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_hewn_mask",
+      "name": "Runemastered Hewn Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "30",
+        "Energy Shield": "10",
+        "Runic Ward": "54"
+      },
+      "poe2dbSlug": "Runemastered_Hewn_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_face_mask",
+      "name": "Runemastered Face Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "118",
+        "Energy Shield": "40",
+        "Runic Ward": "18"
+      },
+      "poe2dbSlug": "Runemastered_Face_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_hooded_mask",
+      "name": "Runemastered Hooded Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "69",
+        "Energy Shield": "23",
+        "Runic Ward": "54"
+      },
+      "poe2dbSlug": "Runemastered_Hooded_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_veiled_mask",
+      "name": "Runemastered Veiled Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "78",
+        "Energy Shield": "26",
+        "Runic Ward": "57"
+      },
+      "poe2dbSlug": "Runemastered_Veiled_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_tribal_mask",
+      "name": "Runemastered Tribal Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 52,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "105",
+        "Energy Shield": "33",
+        "Runic Ward": "47"
+      },
+      "poe2dbSlug": "Runemastered_Tribal_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_solid_mask",
+      "name": "Runemastered Solid Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "125",
+        "Energy Shield": "39",
+        "Runic Ward": "37"
+      },
+      "poe2dbSlug": "Runemastered_Solid_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_death_mask",
+      "name": "Runemastered Death Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "130",
+        "Energy Shield": "40",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runemastered_Death_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_goliath_greathelm",
+      "name": "Runemastered Goliath Greathelm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "260",
+        "Runic Ward": "113"
+      },
+      "poe2dbSlug": "Runemastered_Goliath_Greathelm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_closed_helm",
+      "name": "Runemastered Closed Helm",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "115",
+        "Evasion Rating": "104",
+        "Runic Ward": "86"
+      },
+      "poe2dbSlug": "Runemastered_Closed_Helm",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_lavish_crown",
+      "name": "Runemastered Lavish Crown",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "54",
+        "Energy Shield": "15",
+        "Runic Ward": "282"
+      },
+      "poe2dbSlug": "Runemastered_Lavish_Crown",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_shaded_mask",
+      "name": "Runemastered Shaded Mask",
+      "category": "armour",
+      "subClass": "Helmet",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "130",
+        "Energy Shield": "40",
+        "Runic Ward": "99"
+      },
+      "poe2dbSlug": "Runemastered_Shaded_Mask",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt07.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "helmets_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_intelligence",
+      "group": "Intelligence",
+      "type": "suffix",
+      "template": "+# to Intelligence",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Genius",
+          "ilvl": 81,
+          "weight": 1000,
+          "values": [
+            [
+              34,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Virtuoso",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Savant",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Sage",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Philosopher",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Augur",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Prodigy",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Student",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of the Pupil",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 250,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 250,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 250,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 250,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_increasedlife",
+      "group": "IncreasedLife",
+      "type": "prefix",
+      "template": "+# to maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Fecund",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              160,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Athlete's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              140,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Virile",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Rotund",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Robust",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Stout",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Stalwart",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Sanguine",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Healthy",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Hale",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_increasedmana",
+      "group": "IncreasedMana",
+      "type": "prefix",
+      "template": "+# to maximum Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Mazarine",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              125,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Chalybeous",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              105,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Gentian",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              90,
+              104
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Opalescent",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Aqua",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Cerulean",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              55,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Teal",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Azure",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Cobalt",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Beryl",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_baselocaldefences",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to Armour",
+      "tags": [
+        "defence",
+        "armour"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Enveloped",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              191,
+              221
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Encased",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              160,
+              190
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Carapaced",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              128,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Plated",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              99,
+              127
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Fortified",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              78,
+              98
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Ribbed",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              57,
+              77
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Studded",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              56
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Lacquered",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              27
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_defencespercent",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Armour",
+      "tags": [
+        "defence",
+        "armour"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Impregnable",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Girded",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Thickened",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Buttressed",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Lobstered",
+          "ilvl": 35,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Layered",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Reinforced",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_baselocaldefencesandlife",
+      "group": "BaseLocalDefencesAndLife",
+      "type": "prefix",
+      "template": "#% increased Armour, +# to maximum Life",
+      "tags": [
+        "defence",
+        "life",
+        "armour"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Crocodile's",
+          "ilvl": 78,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              42,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Octopus'",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              33,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Nautilus'",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              26,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Urchin's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Lobster's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              11,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Oyster's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_baselocaldefencesandmana",
+      "group": "BaseLocalDefencesAndMana",
+      "type": "prefix",
+      "template": "#% increased Armour, +# to maximum Mana",
+      "tags": [
+        "defence",
+        "life",
+        "mana",
+        "armour"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ancestral",
+          "ilvl": 78,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              33,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Chieftain's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              27,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Colossal",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Regal",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Venerable",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              9,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Imposing",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              6,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 800,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 800,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 800,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 800,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 800,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Minion Skills",
+      "tags": [
+        "minion",
+        "gem"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Despot",
+          "ilvl": 41,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Taskmaster",
+          "ilvl": 5,
+          "weight": 500,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_liferegeneration",
+      "group": "LifeRegeneration",
+      "type": "suffix",
+      "template": "# Life Regeneration per second",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Recuperation",
+          "ilvl": 58,
+          "weight": 1000,
+          "values": [
+            [
+              18.1,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Convalescence",
+          "ilvl": 47,
+          "weight": 1000,
+          "values": [
+            [
+              13.1,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Troll",
+          "ilvl": 35,
+          "weight": 1000,
+          "values": [
+            [
+              9.1,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Hydra",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              6.1,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Starfish",
+          "ilvl": 17,
+          "weight": 1000,
+          "values": [
+            [
+              4.1,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Flatworm",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              3.1,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lizard",
+          "ilvl": 5,
+          "weight": 1000,
+          "values": [
+            [
+              2.1,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Newt",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_increasedaccuracy",
+      "group": "IncreasedAccuracy",
+      "type": "prefix",
+      "template": "+# to Accuracy Rating",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amazon's",
+          "ilvl": 76,
+          "weight": 200,
+          "values": [
+            [
+              451,
+              550
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ranger's",
+          "ilvl": 67,
+          "weight": 400,
+          "values": [
+            [
+              347,
+              450
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Hunter's",
+          "ilvl": 58,
+          "weight": 800,
+          "values": [
+            [
+              237,
+              346
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Steady",
+          "ilvl": 48,
+          "weight": 800,
+          "values": [
+            [
+              168,
+              236
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Consistent",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              124,
+              167
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Deliberate",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              85,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Focused",
+          "ilvl": 18,
+          "weight": 800,
+          "values": [
+            [
+              61,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Reliable",
+          "ilvl": 11,
+          "weight": 800,
+          "values": [
+            [
+              33,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Precise",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance",
+      "tags": [
+        "critical"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ruin",
+          "ilvl": 58,
+          "weight": 250,
+          "values": [
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Calamity",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Disaster",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Havoc",
+          "ilvl": 20,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Menace",
+          "ilvl": 5,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_itemfoundrarityincrease",
+      "group": "ItemFoundRarityIncrease",
+      "type": "suffix",
+      "template": "#% increased Rarity of Items found",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Archaeology",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Raiding",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Plunder",
+          "ilvl": 3,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_itemfoundrarityincreaseprefix",
+      "group": "ItemFoundRarityIncreasePrefix",
+      "type": "prefix",
+      "template": "#% increased Rarity of Items found",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Hoarder's",
+          "ilvl": 47,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Collector's",
+          "ilvl": 29,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Magpie's",
+          "ilvl": 10,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_lightradiusandaccuracy",
+      "group": "LightRadiusAndAccuracy",
+      "type": "suffix",
+      "template": "+# to Accuracy Rating, #% increased Light Radius",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Radiance",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              60
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Light",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              40
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Shining",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              20
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_armourappliestoelementaldamage",
+      "group": "ArmourAppliesToElementalDamage",
+      "type": "suffix",
+      "template": "+#% of Armour also applies to Elemental Damage",
+      "tags": [
+        "defence",
+        "armour",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Furring",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              38,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Padding",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              32,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Lining",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              31
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Sheathing",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Covering",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_baselocaldefences_2",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Elusory",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              177,
+              207
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Vaporous",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              147,
+              176
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Phased",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              117,
+              146
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Blurred",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              88,
+              116
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Fleet",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              67,
+              87
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Acrobat's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              47,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Dancer's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              19,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Agile",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_defencespercent_2",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Mirage's",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Nightmare's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Phantasm's",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Wraith's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Spectre's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Ghost's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Shade's",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_baselocaldefencesandlife_2",
+      "group": "BaseLocalDefencesAndLife",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating, +# to maximum Life",
+      "tags": [
+        "defence",
+        "life",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Stag's",
+          "ilvl": 78,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              42,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ibex's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              33,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Ram's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              26,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Mouflon's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Fawn's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              11,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Flea's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_baselocaldefencesandmana_2",
+      "group": "BaseLocalDefencesAndMana",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating, +# to maximum Mana",
+      "tags": [
+        "defence",
+        "life",
+        "mana",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Wanderer's",
+          "ilvl": 78,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              33,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Wayfarer's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              27,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Explorer's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Traveller's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Drifter's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              9,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Nomad's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              6,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_evasionappliestodeflection",
+      "group": "EvasionAppliesToDeflection",
+      "type": "suffix",
+      "template": "Gain Deflection Rating equal to #% of Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Flexure",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Diversion",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Curvation",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Bending",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Deflecting",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_baselocaldefences_3",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to maximum Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Dazzling",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              61,
+              73
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Blazing",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              48,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Pulsing",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              42,
+              47
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Radiating",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Glowing",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Glittering",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Glimmering",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Shining",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_defencespercent_3",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Unassailable",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Indomitable",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Dauntless",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fearless",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Resolute",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Strong-Willed",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Protective",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_baselocaldefencesandlife_3",
+      "group": "BaseLocalDefencesAndLife",
+      "type": "prefix",
+      "template": "#% increased Energy Shield, +# to maximum Life",
+      "tags": [
+        "defence",
+        "life",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Pope's",
+          "ilvl": 78,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              42,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Exarch's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              33,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Bishop's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              26,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Abbot's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Prior's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              11,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Monk's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_prefix_baselocaldefencesandmana_3",
+      "group": "BaseLocalDefencesAndMana",
+      "type": "prefix",
+      "template": "#% increased Energy Shield, +# to maximum Mana",
+      "tags": [
+        "defence",
+        "life",
+        "mana",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Angel's",
+          "ilvl": 78,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              33,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Heavenly",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              27,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Celestial",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Sacred",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Serene",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              9,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Imbued",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              6,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_energyshieldregeneration",
+      "group": "EnergyShieldRegeneration",
+      "type": "suffix",
+      "template": "#% increased Energy Shield Recharge Rate",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Buffering",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "helmets_suffix_presenceradius",
+      "group": "PresenceRadius",
+      "type": "suffix",
+      "template": "#% increased Presence Area of Effect",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_damagetakengainedaslife",
+      "group": "DamageTakenGainedAsLife",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Life",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_spiritreservationefficiency",
+      "group": "SpiritReservationEfficiency",
+      "type": "suffix",
+      "template": "#% increased Spirit Reservation Efficiency of Skills",
+      "tags": [
+        "spirit",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_glorygeneration",
+      "group": "GloryGeneration",
+      "type": "suffix",
+      "template": "#% increased Glory generation",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_manacostefficiency",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Mana Cost Efficiency",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_armourappliestochaosdamage",
+      "group": "ArmourAppliesToChaosDamage",
+      "type": "suffix",
+      "template": "+#% of Armour also applies to Chaos Damage",
+      "tags": [
+        "armour",
+        "defence",
+        "chaos",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              23,
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_elementaldamagetakenrecoupedasenergyshield",
+      "group": "ElementalDamageTakenRecoupedAsEnergyShield",
+      "type": "suffix",
+      "template": "#% of Elemental Damage taken Recouped as Energy Shield",
+      "tags": [
+        "energy_shield",
+        "defence",
+        "elemental",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_lifecostefficiency",
+      "group": "LifeCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Life Cost Efficiency",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "#% increased Critical Damage Bonus",
+      "tags": [
+        "attack",
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_markdamage",
+      "group": "MarkDamage",
+      "type": "suffix",
+      "template": "Enemies you Mark take #% increased Damage",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helmets_suffix_arcanesurgeeffect",
+      "group": "ArcaneSurgeEffect",
+      "type": "suffix",
+      "template": "#% increased effect of Arcane Surge on you",
+      "tags": [
+        "life",
+        "mana",
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Helmet"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

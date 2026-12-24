@@ -1,0 +1,3686 @@
+{
+  "subClass": "Tower Shield",
+  "category": "offhand",
+  "bases": [
+    {
+      "id": "golden_flame",
+      "name": "Golden Flame",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 15,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "+#% to Chaos Resistance",
+        "values": [
+          [
+            11,
+            19
+          ]
+        ],
+        "tags": [
+          "chaos",
+          "resistance"
+        ]
+      },
+      "stats": {
+        "Block chance": "25%"
+      },
+      "poe2dbSlug": "Golden_Flame",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Shields/DemigodsShield.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "splintered_tower_shield",
+      "name": "Splintered Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "18",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Splintered_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "painted_tower_shield",
+      "name": "Painted Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 6,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "33",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Painted_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "braced_tower_shield",
+      "name": "Braced Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 12,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "50",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Braced_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "barricade_tower_shield",
+      "name": "Barricade Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "62",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Barricade_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "effigial_tower_shield",
+      "name": "Effigial Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 21,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "76",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Effigial_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "rampart_tower_shield",
+      "name": "Rampart Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "96",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Rampart_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "heraldric_tower_shield",
+      "name": "Heraldric Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "111",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Heraldric_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "stone_tower_shield",
+      "name": "Stone Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 36,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "119",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Stone_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "crucible_tower_shield",
+      "name": "Crucible Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "145",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Crucible_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ancestor_tower_shield",
+      "name": "Ancestor Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "160",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Ancestor_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "phalanx_tower_shield",
+      "name": "Phalanx Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "171",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Phalanx_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "defiant_tower_shield",
+      "name": "Defiant Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 58,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "183",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Defiant_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "blacksteel_tower_shield",
+      "name": "Blacksteel Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "192",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Blacksteel_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "golden_shield",
+      "name": "Golden Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Block chance": "25%",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Golden_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "aged_tower_shield",
+      "name": "Aged Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "145",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Aged_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "metalworked_tower_shield",
+      "name": "Metalworked Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "154",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Metalworked_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cultist_tower_shield",
+      "name": "Cultist Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "163",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Cultist_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bulwark_tower_shield",
+      "name": "Bulwark Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "171",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Bulwark_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "noble_tower_shield",
+      "name": "Noble Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "186",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Noble_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "goldworked_tower_shield",
+      "name": "Goldworked Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "192",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Goldworked_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "royal_tower_shield",
+      "name": "Royal Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "203",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Royal_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "fortress_tower_shield",
+      "name": "Fortress Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "223",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Fortress_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "vaal_tower_shield",
+      "name": "Vaal Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "244",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Vaal_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "tawhoan_tower_shield",
+      "name": "Tawhoan Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "264",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Tawhoan_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "glacial_fortress",
+      "name": "Glacial Fortress",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "223",
+        "Base Movement Speed": "-0.03"
+      },
+      "poe2dbSlug": "Glacial_Fortress",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_splintered_tower_shield",
+      "name": "Runeforged Splintered Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "18",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "12"
+      },
+      "poe2dbSlug": "Runeforged_Splintered_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_painted_tower_shield",
+      "name": "Runeforged Painted Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 6,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "33",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "15"
+      },
+      "poe2dbSlug": "Runeforged_Painted_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_braced_tower_shield",
+      "name": "Runeforged Braced Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 12,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "50",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "18"
+      },
+      "poe2dbSlug": "Runeforged_Braced_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_barricade_tower_shield",
+      "name": "Runeforged Barricade Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "62",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "22"
+      },
+      "poe2dbSlug": "Runeforged_Barricade_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_effigial_tower_shield",
+      "name": "Runeforged Effigial Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 21,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "76",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "25"
+      },
+      "poe2dbSlug": "Runeforged_Effigial_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_rampart_tower_shield",
+      "name": "Runeforged Rampart Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "96",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runeforged_Rampart_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_heraldric_tower_shield",
+      "name": "Runeforged Heraldric Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "111",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "30"
+      },
+      "poe2dbSlug": "Runeforged_Heraldric_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_stone_tower_shield",
+      "name": "Runeforged Stone Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 36,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "119",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "33"
+      },
+      "poe2dbSlug": "Runeforged_Stone_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_crucible_tower_shield",
+      "name": "Runeforged Crucible Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "145",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runeforged_Crucible_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_ancestor_tower_shield",
+      "name": "Runeforged Ancestor Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "160",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Ancestor_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_phalanx_tower_shield",
+      "name": "Runeforged Phalanx Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "171",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Phalanx_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_defiant_tower_shield",
+      "name": "Runeforged Defiant Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 58,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "165",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "64"
+      },
+      "poe2dbSlug": "Runeforged_Defiant_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_blacksteel_tower_shield",
+      "name": "Runeforged Blacksteel Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "153",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "83"
+      },
+      "poe2dbSlug": "Runeforged_Blacksteel_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_bulwark_tower_shield",
+      "name": "Runeforged Bulwark Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "144",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runeforged_Bulwark_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_noble_tower_shield",
+      "name": "Runeforged Noble Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "171",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "41"
+      },
+      "poe2dbSlug": "Runeforged_Noble_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_goldworked_tower_shield",
+      "name": "Runeforged Goldworked Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "153",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "58"
+      },
+      "poe2dbSlug": "Runeforged_Goldworked_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_royal_tower_shield",
+      "name": "Runeforged Royal Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "193",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "44"
+      },
+      "poe2dbSlug": "Runeforged_Royal_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_fortress_tower_shield",
+      "name": "Runeforged Fortress Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "156",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "106"
+      },
+      "poe2dbSlug": "Runeforged_Fortress_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_vaal_tower_shield",
+      "name": "Runeforged Vaal Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "221",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runeforged_Vaal_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_tawhoan_tower_shield",
+      "name": "Runeforged Tawhoan Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "112",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "176"
+      },
+      "poe2dbSlug": "Runeforged_Tawhoan_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_splintered_tower_shield",
+      "name": "Runemastered Splintered Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "100",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "23"
+      },
+      "poe2dbSlug": "Runemastered_Splintered_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_painted_tower_shield",
+      "name": "Runemastered Painted Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "63",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "57"
+      },
+      "poe2dbSlug": "Runemastered_Painted_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_braced_tower_shield",
+      "name": "Runemastered Braced Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "88",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runemastered_Braced_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_barricade_tower_shield",
+      "name": "Runemastered Barricade Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "94",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runemastered_Barricade_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_effigial_tower_shield",
+      "name": "Runemastered Effigial Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "113"
+      },
+      "poe2dbSlug": "Runemastered_Effigial_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_rampart_tower_shield",
+      "name": "Runemastered Rampart Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "98",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "29"
+      },
+      "poe2dbSlug": "Runemastered_Rampart_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_heraldric_tower_shield",
+      "name": "Runemastered Heraldric Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "200",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runemastered_Heraldric_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_crucible_tower_shield",
+      "name": "Runemastered Crucible Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "250"
+      },
+      "poe2dbSlug": "Runemastered_Crucible_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower09.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_blacksteel_tower_shield",
+      "name": "Runemastered Blacksteel Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "102",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "88"
+      },
+      "poe2dbSlug": "Runemastered_Blacksteel_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_vaal_tower_shield",
+      "name": "Runemastered Vaal Tower Shield",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "203",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runemastered_Vaal_Tower_Shield",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_glacial_fortress",
+      "name": "Runemastered Glacial Fortress",
+      "category": "offhand",
+      "subClass": "Tower Shield",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Raise Shield",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "26%",
+        "Armour": "203",
+        "Base Movement Speed": "-0.03",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runemastered_Glacial_Fortress",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "tower_shields_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_prefix_increasedlife",
+      "group": "IncreasedLife",
+      "type": "prefix",
+      "template": "+# to maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vigorous",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              180,
+              199
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Fecund",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              160,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Athlete's",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              140,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Virile",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Rotund",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Robust",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              80,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Stout",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Stalwart",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Sanguine",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Healthy",
+          "ilvl": 6,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 11,
+          "name": "Hale",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_prefix_baselocaldefences",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to Armour",
+      "tags": [
+        "defence",
+        "armour"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Unmoving",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              249,
+              277
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Abating",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              222,
+              248
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Enveloped",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              191,
+              221
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Encased",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              160,
+              190
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Carapaced",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              128,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Plated",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              99,
+              127
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Fortified",
+          "ilvl": 25,
+          "weight": 1,
+          "values": [
+            [
+              78,
+              98
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Ribbed",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              57,
+              77
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Studded",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              56
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Lacquered",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              27
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_prefix_defencespercent",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Armour",
+      "tags": [
+        "defence",
+        "armour"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Impenetrable",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              101,
+              110
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Impregnable",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Girded",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Thickened",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Buttressed",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Lobstered",
+          "ilvl": 35,
+          "weight": 1,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Layered",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Reinforced",
+          "ilvl": 2,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_prefix_defencespercentandstunthreshold",
+      "group": "DefencesPercentAndStunThreshold",
+      "type": "prefix",
+      "template": "#% increased Armour, +# to Stun Threshold",
+      "tags": [
+        "armour",
+        "defence"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Mammoth's",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              95,
+              136
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Elephant's",
+          "ilvl": 63,
+          "weight": 1,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              64,
+              94
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Rhino's",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              41,
+              63
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Armadillo's",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              25,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Crab's",
+          "ilvl": 19,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              14,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Beetle's",
+          "ilvl": 10,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_stunthreshold",
+      "group": "StunThreshold",
+      "type": "suffix",
+      "template": "+# to Stun Threshold",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Obsidian Skin",
+          "ilvl": 72,
+          "weight": 1,
+          "values": [
+            [
+              254,
+              304
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Corundum Skin",
+          "ilvl": 63,
+          "weight": 1,
+          "values": [
+            [
+              207,
+              253
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Adamantite Skin",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              164,
+              206
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Platinum Skin",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              125,
+              163
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Granite Skin",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              98,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Steel Skin",
+          "ilvl": 29,
+          "weight": 1,
+          "values": [
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Iron Skin",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              50,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Stone Skin",
+          "ilvl": 15,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of Reinforced Skin",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "of Thick Skin",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_prefix_thorns",
+      "group": "Thorns",
+      "type": "prefix",
+      "template": "# to # Physical Thorns damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Jagged",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              101,
+              151
+            ],
+            [
+              152,
+              220
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Edged",
+          "ilvl": 63,
+          "weight": 1,
+          "values": [
+            [
+              64,
+              97
+            ],
+            [
+              98,
+              145
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Spiked",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              60
+            ],
+            [
+              61,
+              92
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Pointed",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              24,
+              35
+            ],
+            [
+              36,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Barbed",
+          "ilvl": 19,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              16
+            ],
+            [
+              17,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Spiny",
+          "ilvl": 10,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Thorny",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_prefix_increasedshieldblockpercentage",
+      "group": "IncreasedShieldBlockPercentage",
+      "type": "prefix",
+      "template": "#% increased Block chance",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Adamant",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Unrelenting",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Steadfast",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_reducedphysicaldamagetaken",
+      "group": "ReducedPhysicalDamageTaken",
+      "type": "suffix",
+      "template": "#% additional Physical Damage Reduction",
+      "tags": [
+        "physical"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Conservator",
+          "ilvl": 77,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              8
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Protector",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sentry",
+          "ilvl": 53,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Custodian",
+          "ilvl": 41,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Watchman",
+          "ilvl": 32,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_maximumfireresist",
+      "group": "MaximumFireResist",
+      "type": "suffix",
+      "template": "+#% to Maximum Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Solar Storm",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Molten Core",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Bushfire",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_maximumcoldresist",
+      "group": "MaximumColdResist",
+      "type": "suffix",
+      "template": "+#% to Maximum Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Mammoth",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Tundra",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Furs",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_maximumlightningresistance",
+      "group": "MaximumLightningResistance",
+      "type": "suffix",
+      "template": "+#% to Maximum Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Lightning Rod",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Shockproofing",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Impedance",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_maximumchaosresistance",
+      "group": "MaximumChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Maximum Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Harmony",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Concord",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Regularity",
+          "ilvl": 68,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_maximumresistances",
+      "group": "MaximumResistances",
+      "type": "suffix",
+      "template": "+#% to all Maximum Elemental Resistances",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Everlasting",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Deathless",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_armourappliestoelementaldamage",
+      "group": "ArmourAppliesToElementalDamage",
+      "type": "suffix",
+      "template": "+#% of Armour also applies to Elemental Damage",
+      "tags": [
+        "defence",
+        "armour",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Thermokryptance",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              44,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Furring",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              38,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Padding",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              32,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Lining",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              31
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Sheathing",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Covering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              19
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "tower_shields_suffix_maximumresistances",
+      "group": "MaximumResistances",
+      "type": "suffix",
+      "template": "+#% to all maximum Resistances",
+      "tags": [
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_heavystundecayrate",
+      "group": "HeavyStunDecayRate",
+      "type": "suffix",
+      "template": "Your Heavy Stun buildup empties #% faster",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_shieldskillsstunningalsofullybreaksarmour",
+      "group": "ShieldSkillsStunningAlsoFullyBreaksArmour",
+      "type": "suffix",
+      "template": "Shield Skills fully Break Armour when they Heavy Stun targets",
+      "tags": [
+        "armour",
+        "defence",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_reducedcurseeffect",
+      "group": "ReducedCurseEffect",
+      "type": "suffix",
+      "template": "#% reduced effect of Curses on you",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_damagetakengainedaslife",
+      "group": "DamageTakenGainedAsLife",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Life",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_gainmanaonblock",
+      "group": "GainManaOnBlock",
+      "type": "suffix",
+      "template": "# Mana gained when you Block",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_armourappliestochaosdamage",
+      "group": "ArmourAppliesToChaosDamage",
+      "type": "suffix",
+      "template": "+#% of Armour also applies to Chaos Damage",
+      "tags": [
+        "armour",
+        "defence",
+        "chaos",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              23,
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_percentdamagegoestomana",
+      "group": "PercentDamageGoesToMana",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_physicaldamagetakenaslightningwhileactiveblocking",
+      "group": "PhysicalDamageTakenAsLightningWhileActiveBlocking",
+      "type": "suffix",
+      "template": "#% of Physical damage taken as Lightning damage while Blocking, You take +#% of damage from Blocked Hits while Blocking",
+      "tags": [
+        "physical",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              40
+            ],
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_maximumblockchance",
+      "group": "MaximumBlockChance",
+      "type": "suffix",
+      "template": "+#% to maximum Block chance",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_chancetotakecriticalstrike",
+      "group": "ChanceToTakeCriticalStrike",
+      "type": "suffix",
+      "template": "Hits have #% reduced Critical Hit Chance against you",
+      "tags": [
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower_shields_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Tower Shield"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

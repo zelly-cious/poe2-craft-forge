@@ -1,0 +1,5514 @@
+{
+  "subClass": "Jewel",
+  "category": "jewel",
+  "bases": [
+    {
+      "id": "timeless_jewel",
+      "name": "Timeless Jewel",
+      "category": "jewel",
+      "subClass": "Jewel",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {},
+      "poe2dbSlug": "Timeless_Jewel",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Timeless.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "category": "jewel",
+      "subClass": "Jewel",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {},
+      "poe2dbSlug": "Ruby",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/RubyJewel.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "category": "jewel",
+      "subClass": "Jewel",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {},
+      "poe2dbSlug": "Emerald",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/EmeraldJewel.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sapphire",
+      "name": "Sapphire",
+      "category": "jewel",
+      "subClass": "Jewel",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {},
+      "poe2dbSlug": "Sapphire",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/SapphireJewel.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "category": "jewel",
+      "subClass": "Jewel",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "stats": {},
+      "poe2dbSlug": "Diamond",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/DiamondJewel.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "time_lost_ruby",
+      "name": "Time-Lost Ruby",
+      "category": "jewel",
+      "subClass": "Jewel",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "local jewel effect base radius [1000]",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Time-Lost_Ruby",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/SpecialRubyJewel.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "time_lost_emerald",
+      "name": "Time-Lost Emerald",
+      "category": "jewel",
+      "subClass": "Jewel",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "local jewel effect base radius [1000]",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Time-Lost_Emerald",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/SpecialEmeraldJewel.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "time_lost_sapphire",
+      "name": "Time-Lost Sapphire",
+      "category": "jewel",
+      "subClass": "Jewel",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "local jewel effect base radius [1000]",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Time-Lost_Sapphire",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/SpecialSapphireJewel.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "time_lost_diamond",
+      "name": "Time-Lost Diamond",
+      "category": "jewel",
+      "subClass": "Jewel",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "local jewel effect base radius [1000]",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Time-Lost_Diamond",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/TimelostDiamondJewel.webp",
+      "isEndgame": false
+    }
+  ],
+  "mods": [
+    {
+      "id": "jewels_prefix_areaofeffect",
+      "group": "AreaOfEffect",
+      "type": "prefix",
+      "template": "#% increased Area of Effect",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Blasting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_increasedphysicaldamagereductionratingpercent",
+      "group": "IncreasedPhysicalDamageReductionRatingPercent",
+      "type": "prefix",
+      "template": "#% increased Armour",
+      "tags": [
+        "defence",
+        "armour",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Armoured",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_armourbreak",
+      "group": "ArmourBreak",
+      "type": "prefix",
+      "template": "Break #% increased Armour",
+      "tags": [
+        "armour",
+        "defence",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Shattering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_armourbreakduration",
+      "group": "ArmourBreakDuration",
+      "type": "suffix",
+      "template": "#% increased Armour Break Duration",
+      "tags": [
+        "armour",
+        "defence",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Resonating",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_attackdamage",
+      "group": "AttackDamage",
+      "type": "prefix",
+      "template": "#% increased Attack Damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Combat",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_bleedduration",
+      "group": "BleedDuration",
+      "type": "suffix",
+      "template": "#% increased Bleeding Duration",
+      "tags": [
+        "ailment",
+        "physical",
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haemophilia",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_increasedblockchance",
+      "group": "IncreasedBlockChance",
+      "type": "prefix",
+      "template": "#% increased Block chance",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Protecting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_criticalailmenteffect",
+      "group": "CriticalAilmentEffect",
+      "type": "prefix",
+      "template": "#% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+      "tags": [
+        "attack",
+        "critical",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Rancorous",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "#% increased Critical Damage Bonus",
+      "tags": [
+        "attack",
+        "critical",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Potency",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_damagevsarmourbrokenenemies",
+      "group": "DamagevsArmourBrokenEnemies",
+      "type": "prefix",
+      "template": "#% increased Damage against Enemies with Fully Broken Armour",
+      "tags": [
+        "attack",
+        "armour",
+        "defence",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Exploiting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_elementaldamagepercent",
+      "group": "ElementalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Elemental Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "cold",
+        "lightning",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Prismatic",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_exertedattackdamage",
+      "group": "ExertedAttackDamage",
+      "type": "prefix",
+      "template": "Empowered Attacks deal #% increased Damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Empowering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_firedamagepercentage",
+      "group": "FireDamagePercentage",
+      "type": "prefix",
+      "template": "#% increased Fire Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flaming",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_fireresistancepenetration",
+      "group": "FireResistancePenetration",
+      "type": "prefix",
+      "template": "Damage Penetrates #% Fire Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "resistance",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Searing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_ignitechanceincrease",
+      "group": "IgniteChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Flammability Magnitude",
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ignition",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_igniteeffect",
+      "group": "IgniteEffect",
+      "type": "prefix",
+      "template": "#% increased Ignite Magnitude",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Burning",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_skilleffectduration",
+      "group": "SkillEffectDuration",
+      "type": "suffix",
+      "template": "#% increased Skill Effect Duration",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Lengthening",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_knockback",
+      "group": "Knockback",
+      "type": "suffix",
+      "template": "#% increased Knockback Distance",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Fending",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_lifecost",
+      "group": "LifeCost",
+      "type": "suffix",
+      "template": "#% of Skill Mana Costs Converted to Life Costs",
+      "tags": [
+        "life",
+        "mana",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Sacrifice",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_lifeleech",
+      "group": "LifeLeech",
+      "type": "suffix",
+      "template": "#% increased amount of Life Leeched",
+      "tags": [
+        "life",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Frenzy",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_liferegenerationrate",
+      "group": "LifeRegenerationRate",
+      "type": "suffix",
+      "template": "#% increased Life Regeneration rate",
+      "tags": [
+        "life",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Regeneration",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_specificweapondamage",
+      "group": "SpecificWeaponDamage",
+      "type": "prefix",
+      "template": "#% increased Damage with Maces",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Beating",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_macestun",
+      "group": "MaceStun",
+      "type": "suffix",
+      "template": "#% increased Stun Buildup with Maces",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Thumping",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_maximumfireresist",
+      "group": "MaximumFireResist",
+      "type": "suffix",
+      "template": "+#% to Maximum Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phoenix",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_maximumrage",
+      "group": "MaximumRage",
+      "type": "prefix",
+      "template": "+# to Maximum Rage",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Angry",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_meleedamage",
+      "group": "MeleeDamage",
+      "type": "prefix",
+      "template": "#% increased Melee Damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Clashing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_minionareaofeffect",
+      "group": "MinionAreaOfEffect",
+      "type": "prefix",
+      "template": "Minions have #% increased Area of Effect",
+      "tags": [
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Companion",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_minionlife",
+      "group": "MinionLife",
+      "type": "prefix",
+      "template": "Minions have #% increased maximum Life",
+      "tags": [
+        "life",
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Fortuitous",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_minionphysicaldamagereduction",
+      "group": "MinionPhysicalDamageReduction",
+      "type": "suffix",
+      "template": "Minions have #% additional Physical Damage Reduction",
+      "tags": [
+        "physical",
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Confidence",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_physicaldamagepercent",
+      "group": "PhysicalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Global Physical Damage",
+      "tags": [
+        "physical",
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Sharpened",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_rageonhit",
+      "group": "RageOnHit",
+      "type": "suffix",
+      "template": "Gain # Rage on Melee Hit",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Raging",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_gainrage",
+      "group": "GainRage",
+      "type": "suffix",
+      "template": "Gain # Rage when Hit by an Enemy",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Retribution",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_shieldarmourincrease",
+      "group": "ShieldArmourIncrease",
+      "type": "prefix",
+      "template": "#% increased Armour, Evasion and Energy Shield from Equipped Shield",
+      "tags": [
+        "defence",
+        "armour",
+        "evasion",
+        "energy_shield",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Shielding",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_stundamageincrease",
+      "group": "StunDamageIncrease",
+      "type": "suffix",
+      "template": "#% increased Stun Buildup",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Stunning",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_increasedstunthreshold",
+      "group": "IncreasedStunThreshold",
+      "type": "suffix",
+      "template": "#% increased Stun Threshold",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Withstanding",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_bleedingdamage",
+      "group": "BleedingDamage",
+      "type": "prefix",
+      "template": "#% increased Magnitude of Bleeding you inflict",
+      "tags": [
+        "ailment",
+        "physical",
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Haemorrhaging",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_specificweapondamage_2",
+      "group": "SpecificWeaponDamage",
+      "type": "prefix",
+      "template": "#% increased Damage with Swords",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vicious",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_thorns",
+      "group": "Thorns",
+      "type": "prefix",
+      "template": "#% increased Thorns damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Retaliating",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_totemdamage",
+      "group": "TotemDamage",
+      "type": "prefix",
+      "template": "#% increased Totem Damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Shaman's",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_increasedtotemlife",
+      "group": "IncreasedTotemLife",
+      "type": "prefix",
+      "template": "#% increased Totem Life",
+      "tags": [
+        "life",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Carved",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_summontotemcastspeed",
+      "group": "SummonTotemCastSpeed",
+      "type": "suffix",
+      "template": "#% increased Totem Placement speed",
+      "tags": [
+        "speed",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ancestry",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_warcrycooldownspeed",
+      "group": "WarcryCooldownSpeed",
+      "type": "suffix",
+      "template": "#% increased Warcry Cooldown Recovery Rate",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Rallying",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_warcrydamage",
+      "group": "WarcryDamage",
+      "type": "prefix",
+      "template": "#% increased Damage with Warcries",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Yelling",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_warcryspeed",
+      "group": "WarcrySpeed",
+      "type": "suffix",
+      "template": "#% increased Warcry Speed",
+      "tags": [
+        "speed",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Lungs",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_bannervalourgained",
+      "group": "BannerValourGained",
+      "type": "suffix",
+      "template": "#% increased Glory generation for Banner Skills",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Valour",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              21
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_bannerarea",
+      "group": "BannerArea",
+      "type": "prefix",
+      "template": "Banner Skills have #% increased Area of Effect",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Rallying",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_bannerduration",
+      "group": "BannerDuration",
+      "type": "suffix",
+      "template": "Banner Skills have #% increased Duration",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Inspiring",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_presenceradius",
+      "group": "PresenceRadius",
+      "type": "prefix",
+      "template": "#% increased Presence Area of Effect",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Iconic",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_sanddiskarea",
+      "group": "SanddiskArea",
+      "type": "suffix",
+      "template": "Sand Disks have #% increased Area of Effect",
+      "tags": [
+        "physical",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kinesis",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_sanddisktraveldistance",
+      "group": "SanddiskTravelDistance",
+      "type": "suffix",
+      "template": "#% increased Sand Disk Travel Distance",
+      "tags": [
+        "physical",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Hurling",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_surpassingchancefissure",
+      "group": "SurpassingChanceFissure",
+      "type": "suffix",
+      "template": "#% Surpassing Chance to create an additional Fissure",
+      "tags": [
+        "physical",
+        "elemental",
+        "fire",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Apocalypse",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_damageform",
+      "group": "DamageForm",
+      "type": "prefix",
+      "template": "#% increased Damage while Shapeshifted",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Bestial",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_damageform_2",
+      "group": "DamageForm",
+      "type": "prefix",
+      "template": "#% increased Damage with Plant Skills",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Overgrown",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_increasedaccuracypercent",
+      "group": "IncreasedAccuracyPercent",
+      "type": "prefix",
+      "template": "#% increased Accuracy Rating",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Accurate",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_ailmentchance",
+      "group": "AilmentChance",
+      "type": "suffix",
+      "template": "#% increased chance to inflict Ailments",
+      "tags": [
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ailing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_ailmenteffect",
+      "group": "AilmentEffect",
+      "type": "prefix",
+      "template": "#% increased Magnitude of Ailments you inflict",
+      "tags": [
+        "attack",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Acrimonious",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_ailmentthreshold",
+      "group": "AilmentThreshold",
+      "type": "suffix",
+      "template": "#% increased Elemental Ailment Threshold",
+      "tags": [
+        "ailment",
+        "elemental",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Enduring",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_increasedattackspeed",
+      "group": "IncreasedAttackSpeed",
+      "type": "suffix",
+      "template": "#% increased Attack Speed",
+      "tags": [
+        "attack",
+        "speed",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Alacrity",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_blindeffect",
+      "group": "BlindEffect",
+      "type": "prefix",
+      "template": "#% increased Blind Effect",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Stifling",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_damagevsrareorunique",
+      "group": "DamageVsRareOrUnique",
+      "type": "prefix",
+      "template": "#% increased Damage with Hits against Rare and Unique Enemies",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Slaying",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_specificweaponaccuracy",
+      "group": "SpecificWeaponAccuracy",
+      "type": "prefix",
+      "template": "#% increased Accuracy Rating with Bows",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Precise",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_specificweapondamage_3",
+      "group": "SpecificWeaponDamage",
+      "type": "prefix",
+      "template": "#% increased Damage with Bows",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Perforating",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_chainfromterrain",
+      "group": "ChainFromTerrain",
+      "type": "suffix",
+      "template": "Projectiles have #% chance to Chain an additional time from terrain",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Chaining",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_charmduration",
+      "group": "CharmDuration",
+      "type": "suffix",
+      "template": "#% increased Charm Effect Duration",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Woodland",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_charmchargesgained",
+      "group": "CharmChargesGained",
+      "type": "suffix",
+      "template": "#% increased Charm Charges gained",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Thicker",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_charmdamagewhileusing",
+      "group": "CharmDamageWhileUsing",
+      "type": "prefix",
+      "template": "#% increased Damage while you have an active Charm",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Verdant",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_cooldownrecovery",
+      "group": "CooldownRecovery",
+      "type": "suffix",
+      "template": "#% increased Cooldown Recovery Rate",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Chronomancy",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_crossbowdamage",
+      "group": "CrossbowDamage",
+      "type": "prefix",
+      "template": "#% increased Damage with Crossbows",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Bolting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_crossbowreloadspeed",
+      "group": "CrossbowReloadSpeed",
+      "type": "suffix",
+      "template": "#% increased Crossbow Reload speed",
+      "tags": [
+        "attack",
+        "speed",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Reloading",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_damagingailmentduration",
+      "group": "DamagingAilmentDuration",
+      "type": "suffix",
+      "template": "#% increased Duration of Damaging Ailments on Enemies",
+      "tags": [
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Suffusion",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_debufftime",
+      "group": "DebuffTime",
+      "type": "suffix",
+      "template": "Debuffs on you expire #% faster",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Diminishing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_elementalailmentduration",
+      "group": "ElementalAilmentDuration",
+      "type": "suffix",
+      "template": "#% increased Duration of Ignite, Shock and Chill on Enemies",
+      "tags": [
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Suffering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_evasionratingpercent",
+      "group": "EvasionRatingPercent",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Evasive",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_fasterailmentdamage",
+      "group": "FasterAilmentDamage",
+      "type": "suffix",
+      "template": "Damaging Ailments deal damage #% faster",
+      "tags": [
+        "attack",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Decrepifying",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_beltflaskchargesgained",
+      "group": "BeltFlaskChargesGained",
+      "type": "suffix",
+      "template": "#% increased Flask Charges gained",
+      "tags": [
+        "life",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Gathering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_flaskduration",
+      "group": "FlaskDuration",
+      "type": "suffix",
+      "template": "#% increased Flask Effect Duration",
+      "tags": [
+        "life",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Prolonging",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_forkingprojectiles",
+      "group": "ForkingProjectiles",
+      "type": "suffix",
+      "template": "Projectiles have #% chance for an additional Projectile when Forking",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Forking",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_heralddamage",
+      "group": "HeraldDamage",
+      "type": "prefix",
+      "template": "Herald Skills deal #% increased Damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Heralding",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_flaskliferecovery",
+      "group": "FlaskLifeRecovery",
+      "type": "suffix",
+      "template": "#% increased Life Recovery from Flasks",
+      "tags": [
+        "life",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Recovery",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_flaskchargegenerationpercent",
+      "group": "FlaskChargeGenerationPercent",
+      "type": "suffix",
+      "template": "#% increased Life Flask Charges gained",
+      "tags": [
+        "life",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Pathfinding",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_lightningdamagepercentage",
+      "group": "LightningDamagePercentage",
+      "type": "prefix",
+      "template": "#% increased Lightning Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Humming",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_lightningresistancepenetration",
+      "group": "LightningResistancePenetration",
+      "type": "prefix",
+      "template": "Damage Penetrates #% Lightning Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning",
+        "resistance",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Surging",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_flaskmanarecovery",
+      "group": "FlaskManaRecovery",
+      "type": "suffix",
+      "template": "#% increased Mana Recovery from Flasks",
+      "tags": [
+        "life",
+        "mana",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Quenching",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_flaskchargegenerationpercent_2",
+      "group": "FlaskChargeGenerationPercent",
+      "type": "suffix",
+      "template": "#% increased Mana Flask Charges gained",
+      "tags": [
+        "life",
+        "mana",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Fountains",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_manaleechamount",
+      "group": "ManaLeechAmount",
+      "type": "suffix",
+      "template": "#% increased amount of Mana Leeched",
+      "tags": [
+        "life",
+        "mana",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Thirsting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_cursecastspeed",
+      "group": "CurseCastSpeed",
+      "type": "suffix",
+      "template": "Mark Skills have #% increased Use Speed",
+      "tags": [
+        "speed",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Targeting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_markduration",
+      "group": "MarkDuration",
+      "type": "suffix",
+      "template": "Mark Skills have #% increased Skill Effect Duration",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tracking",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_curseeffectiveness",
+      "group": "CurseEffectiveness",
+      "type": "prefix",
+      "template": "#% increased Effect of your Mark Skills",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Marking",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_maximumlightningresistance",
+      "group": "MaximumLightningResistance",
+      "type": "suffix",
+      "template": "+#% to Maximum Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Leviathan",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_movementvelocity",
+      "group": "MovementVelocity",
+      "type": "suffix",
+      "template": "#% increased Movement Speed",
+      "tags": [
+        "speed",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Speed",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_chancetopierce",
+      "group": "ChanceToPierce",
+      "type": "suffix",
+      "template": "+#% Surpassing chance to Pierce a target",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Piercing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_pinbuildup",
+      "group": "PinBuildup",
+      "type": "suffix",
+      "template": "#% increased Pin Buildup",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Pinning",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_poisoneffect",
+      "group": "PoisonEffect",
+      "type": "prefix",
+      "template": "#% increased Magnitude of Poison you inflict",
+      "tags": [
+        "attack",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Venomous",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_poisonduration",
+      "group": "PoisonDuration",
+      "type": "suffix",
+      "template": "#% increased Poison Duration",
+      "tags": [
+        "ailment",
+        "chaos",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Infection",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_projectiledamage",
+      "group": "ProjectileDamage",
+      "type": "prefix",
+      "template": "#% increased Projectile Damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Archer's",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_projectilespeed",
+      "group": "ProjectileSpeed",
+      "type": "prefix",
+      "template": "#% increased Projectile Speed",
+      "tags": [
+        "speed",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Soaring",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_specificweapondamage_4",
+      "group": "SpecificWeaponDamage",
+      "type": "prefix",
+      "template": "#% increased Damage with Quarterstaves",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Monk's",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_quarterstafffreezebuildup",
+      "group": "QuarterstaffFreezeBuildup",
+      "type": "suffix",
+      "template": "#% increased Freeze Buildup with Quarterstaves",
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Glaciers",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_equipmentmodifiereffect",
+      "group": "EquipmentModifierEffect",
+      "type": "prefix",
+      "template": "#% increased bonuses gained from Equipped Quiver",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Fletching",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_shockchanceincrease",
+      "group": "ShockChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased chance to Shock",
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Shocking",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_shockduration",
+      "group": "ShockDuration",
+      "type": "suffix",
+      "template": "#% increased Shock Duration",
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Paralyzing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_shockeffect",
+      "group": "ShockEffect",
+      "type": "prefix",
+      "template": "#% increased Magnitude of Shock you inflict",
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Jolting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_slowpotency",
+      "group": "SlowPotency",
+      "type": "suffix",
+      "template": "#% reduced Slowing Potency of Debuffs on You",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Hastening",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_speardamage",
+      "group": "SpearDamage",
+      "type": "prefix",
+      "template": "#% increased Damage with Spears",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Spearheaded",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_increasedstunthresholdifnorecentstun",
+      "group": "IncreasedStunThresholdIfNoRecentStun",
+      "type": "suffix",
+      "template": "#% increased Stun Threshold if you haven't been Stunned Recently",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Stoutness",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_projectiledamageifmeleehitrecently",
+      "group": "ProjectileDamageIfMeleeHitRecently",
+      "type": "prefix",
+      "template": "#% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Retreating",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_meleedamageifprojectilehitrecently",
+      "group": "MeleeDamageIfProjectileHitRecently",
+      "type": "prefix",
+      "template": "#% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Engaging",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_alldamage",
+      "group": "AllDamage",
+      "type": "prefix",
+      "template": "#% increased Parry Damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Parrying",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_parrieddebuff",
+      "group": "ParriedDebuff",
+      "type": "suffix",
+      "template": "#% increased Parried Debuff Duration",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unsettling",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_stunthresholdduringparry",
+      "group": "StunThresholdDuringParry",
+      "type": "suffix",
+      "template": "#% increased Stun Threshold while Parrying",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Biding",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_companiondamage",
+      "group": "CompanionDamage",
+      "type": "prefix",
+      "template": "Companions deal #% increased Damage",
+      "tags": [
+        "attack",
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kinship",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_companionlife",
+      "group": "CompanionLife",
+      "type": "prefix",
+      "template": "Companions have #% increased maximum Life",
+      "tags": [
+        "life",
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kindred",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_hazarddamage",
+      "group": "HazardDamage",
+      "type": "prefix",
+      "template": "#% increased Hazard Damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Hazardous",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_ambushdamage",
+      "group": "AmbushDamage",
+      "type": "prefix",
+      "template": "#% increased Damage with Ambushing Skills",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Surprising",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_trapcooldownrecovery",
+      "group": "TrapCooldownRecovery",
+      "type": "suffix",
+      "template": "#% increased Cooldown Recovery Rate for throwing Traps",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Scavenging",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_impaleeffect",
+      "group": "ImpaleEffect",
+      "type": "prefix",
+      "template": "#% increased Impale Magnitude",
+      "tags": [
+        "physical",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Shanking",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_impalesurpassingchanceextraction",
+      "group": "ImpaleSurpassingChanceExtraction",
+      "type": "prefix",
+      "template": "#% Surpassing chance to extract an additional Impale",
+      "tags": [
+        "physical",
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Sadistic",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_additionalmaximumimpale",
+      "group": "AdditionalMaximumImpale",
+      "type": "suffix",
+      "template": "You can apply +# Maximum Impales on targets",
+      "tags": [
+        "physical",
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Suffering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_shadelife",
+      "group": "ShadeLife",
+      "type": "suffix",
+      "template": "Shades have #% increased maximum Life",
+      "tags": [
+        "life",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Deepening",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_shadeduration",
+      "group": "ShadeDuration",
+      "type": "suffix",
+      "template": "#% increased Shade duration",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Night",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_hazardrearmchance",
+      "group": "HazardRearmChance",
+      "type": "suffix",
+      "template": "Hazards have #% Surpassing Chance to Rearm",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Rearming",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_hazardrearmchance",
+      "group": "HazardRearmChance",
+      "type": "prefix",
+      "template": "Fragment Skills deal #% increased Damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Clustered",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_increasedcastspeed",
+      "group": "IncreasedCastSpeed",
+      "type": "suffix",
+      "template": "#% increased Cast Speed",
+      "tags": [
+        "caster",
+        "speed",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Enchanting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_increasedchaosdamage",
+      "group": "IncreasedChaosDamage",
+      "type": "prefix",
+      "template": "#% increased Chaos Damage",
+      "tags": [
+        "chaos",
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Chaotic",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_increasedchillduration",
+      "group": "IncreasedChillDuration",
+      "type": "suffix",
+      "template": "#% increased Chill Duration on Enemies",
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Frost",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_colddamagepercentage",
+      "group": "ColdDamagePercentage",
+      "type": "prefix",
+      "template": "#% increased Cold Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Chilling",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_coldresistancepenetration",
+      "group": "ColdResistancePenetration",
+      "type": "prefix",
+      "template": "Damage Penetrates #% Cold Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold",
+        "resistance",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Numbing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_alldamage_2",
+      "group": "AllDamage",
+      "type": "prefix",
+      "template": "#% increased Damage if you have Consumed a Corpse Recently",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Necromantic",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_curseareaofeffect",
+      "group": "CurseAreaOfEffect",
+      "type": "prefix",
+      "template": "#% increased Area of Effect of Curses",
+      "tags": [
+        "caster",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Expanding",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_cursedelay",
+      "group": "CurseDelay",
+      "type": "suffix",
+      "template": "#% faster Curse Activation",
+      "tags": [
+        "caster",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Chanting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_basecurseduration",
+      "group": "BaseCurseDuration",
+      "type": "suffix",
+      "template": "#% increased Curse Duration",
+      "tags": [
+        "caster",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Continuation",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_curseeffectiveness_2",
+      "group": "CurseEffectiveness",
+      "type": "prefix",
+      "template": "#% increased Curse Magnitudes",
+      "tags": [
+        "caster",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Hexing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_specificweapondamage_5",
+      "group": "SpecificWeaponDamage",
+      "type": "prefix",
+      "template": "#% increased Damage with Daggers",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lethal",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_damageremovedfrommanabeforelife",
+      "group": "DamageRemovedFromManaBeforeLife",
+      "type": "suffix",
+      "template": "#% of Damage is taken from Mana before Life",
+      "tags": [
+        "life",
+        "mana",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Mind",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_energy",
+      "group": "Energy",
+      "type": "suffix",
+      "template": "Meta Skills gain #% increased Energy",
+      "tags": [
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Generation",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_energyshieldpercent",
+      "group": "EnergyShieldPercent",
+      "type": "prefix",
+      "template": "#% increased maximum Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Shimmering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_energyshielddelay",
+      "group": "EnergyShieldDelay",
+      "type": "prefix",
+      "template": "#% faster start of Energy Shield Recharge",
+      "tags": [
+        "defence",
+        "energy_shield",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Serene",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_focusenergyshield",
+      "group": "FocusEnergyShield",
+      "type": "prefix",
+      "template": "#% increased Energy Shield from Equipped Focus",
+      "tags": [
+        "defence",
+        "energy_shield",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Focusing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              32,
+              48
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_freezedamageincrease",
+      "group": "FreezeDamageIncrease",
+      "type": "suffix",
+      "template": "#% increased Freeze Buildup",
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Freezing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_freezethreshold",
+      "group": "FreezeThreshold",
+      "type": "suffix",
+      "template": "#% increased Freeze Threshold",
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Snowbreathing",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_maximumlifeonkillpercent",
+      "group": "MaximumLifeOnKillPercent",
+      "type": "suffix",
+      "template": "Recover #% of maximum Life on Kill",
+      "tags": [
+        "life",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_damagetakengainedaslife",
+      "group": "DamageTakenGainedAsLife",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Life",
+      "tags": [
+        "life",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Infusion",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_managainedonkillpercentage",
+      "group": "ManaGainedOnKillPercentage",
+      "type": "suffix",
+      "template": "Recover #% of maximum Mana on Kill",
+      "tags": [
+        "life",
+        "mana",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Osmosis",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_manaregeneration",
+      "group": "ManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate",
+      "tags": [
+        "life",
+        "mana",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Energy",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_maximumcoldresist",
+      "group": "MaximumColdResist",
+      "type": "suffix",
+      "template": "+#% to Maximum Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Kraken",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_minionattackspeedandcastspeed",
+      "group": "MinionAttackSpeedAndCastSpeed",
+      "type": "suffix",
+      "template": "Minions have #% increased Attack and Cast Speed",
+      "tags": [
+        "attack",
+        "caster",
+        "speed",
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Orchestration",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_minionchaosresistance",
+      "group": "MinionChaosResistance",
+      "type": "suffix",
+      "template": "Minions have +#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance",
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Righteousness",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_minioncriticalstrikemultiplier",
+      "group": "MinionCriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "Minions have #% increased Critical Damage Bonus",
+      "tags": [
+        "attack",
+        "minion",
+        "critical",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Gripping",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_miniondamage",
+      "group": "MinionDamage",
+      "type": "prefix",
+      "template": "Minions deal #% increased Damage",
+      "tags": [
+        "attack",
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Authoritative",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_minionelementalresistances",
+      "group": "MinionElementalResistances",
+      "type": "suffix",
+      "template": "Minions have +#% to all Elemental Resistances",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Acclimatisation",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_offeringduration",
+      "group": "OfferingDuration",
+      "type": "suffix",
+      "template": "Offering Skills have #% increased Duration",
+      "tags": [
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Offering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_offeringlife",
+      "group": "OfferingLife",
+      "type": "prefix",
+      "template": "Offerings have #% increased Maximum Life",
+      "tags": [
+        "life",
+        "minion",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Sacrificial",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              16,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_weaponcasterdamageprefix",
+      "group": "WeaponCasterDamagePrefix",
+      "type": "prefix",
+      "template": "#% increased Spell Damage",
+      "tags": [
+        "attack",
+        "caster",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Mystic",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_stunthresholdfromenergyshield",
+      "group": "StunThresholdfromEnergyShield",
+      "type": "suffix",
+      "template": "Add #% of maximum Energy Shield to your Stun Threshold",
+      "tags": [
+        "energy_shield",
+        "defence",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Barriers",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_ailmentthresholdfromenergyshield",
+      "group": "AilmentThresholdfromEnergyShield",
+      "type": "suffix",
+      "template": "Add #% of maximum Energy Shield to your Ailment Threshold",
+      "tags": [
+        "ailment",
+        "energy_shield",
+        "defence",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Inuring",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_trapdamage",
+      "group": "TrapDamage",
+      "type": "prefix",
+      "template": "#% increased Trap Damage",
+      "tags": [
+        "attack",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Trapping",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_damagewithtriggeredspells",
+      "group": "DamageWithTriggeredSpells",
+      "type": "prefix",
+      "template": "Triggered Spells deal #% increased Spell Damage",
+      "tags": [
+        "attack",
+        "caster",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Triggered",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_witheredeffect",
+      "group": "WitheredEffect",
+      "type": "prefix",
+      "template": "#% increased Withered Magnitude",
+      "tags": [
+        "chaos",
+        "jewel"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Withering",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "jewels_prefix_abyssjewelmod",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Warcry Buff Effect, #% increased Damage with Warcries",
+      "tags": [
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_2",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Armour, #% increased Totem Damage",
+      "tags": [
+        "defence",
+        "armour",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_3",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating, #% increased Totem Damage",
+      "tags": [
+        "defence",
+        "evasion",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_4",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased maximum Energy Shield, #% increased Totem Damage",
+      "tags": [
+        "defence",
+        "energy_shield",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_5",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Fire Damage, Damage Penetrates #% Fire Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "resistance",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_6",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Lightning Damage, Damage Penetrates #% Lightning Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning",
+        "resistance",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_7",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Cold Damage, Damage Penetrates #% Cold Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold",
+        "resistance",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_8",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "Companions deal #% increased Damage, Companions have #% increased maximum Life",
+      "tags": [
+        "life",
+        "attack",
+        "minion",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_9",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Global Physical Damage, Break #% increased Armour",
+      "tags": [
+        "defence",
+        "physical",
+        "armour",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_10",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Elemental Damage, #% increased Magnitude of Ailments you inflict",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "cold",
+        "lightning",
+        "ailment",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_11",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Chaos Damage, #% increased Withered Magnitude",
+      "tags": [
+        "chaos",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_12",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "Minions have #% increased maximum Life, minion area of effect +% [3, 6]",
+      "tags": [
+        "life",
+        "minion",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_13",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Presence Area of Effect, Aura Skills have #% increased Magnitudes",
+      "tags": [
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              15
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_14",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Exposure Effect",
+      "tags": [
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_15",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Magnitude of Abyssal Wasting you inflict",
+      "tags": [
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_16",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating, #% increased Thorns damage",
+      "tags": [
+        "defence",
+        "evasion",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_17",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Spell Damage, #% increased Armour",
+      "tags": [
+        "defence",
+        "armour",
+        "attack",
+        "caster",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_18",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Spell Damage, #% increased Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion",
+        "attack",
+        "caster",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_19",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Spell Damage, #% increased maximum Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield",
+        "attack",
+        "caster",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_20",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Armour, #% increased Attack Damage",
+      "tags": [
+        "defence",
+        "armour",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_21",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating, #% increased Attack Damage",
+      "tags": [
+        "defence",
+        "evasion",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_22",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased maximum Energy Shield, #% increased Attack Damage",
+      "tags": [
+        "defence",
+        "energy_shield",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_23",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Armour, Minions deal #% increased Damage",
+      "tags": [
+        "defence",
+        "armour",
+        "attack",
+        "minion",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_24",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating, Minions deal #% increased Damage",
+      "tags": [
+        "defence",
+        "evasion",
+        "attack",
+        "minion",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_25",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased maximum Energy Shield, Minions deal #% increased Damage",
+      "tags": [
+        "defence",
+        "energy_shield",
+        "attack",
+        "minion",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_26",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased Armour, #% increased Thorns damage",
+      "tags": [
+        "defence",
+        "armour",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_prefix_abyssjewelmod_27",
+      "group": "AbyssJewelMod",
+      "type": "prefix",
+      "template": "#% increased maximum Energy Shield, #% increased Thorns damage",
+      "tags": [
+        "defence",
+        "energy_shield",
+        "attack",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lightless",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_abyssjewelmod",
+      "group": "AbyssJewelMod",
+      "type": "suffix",
+      "template": "#% increased Strength",
+      "tags": [
+        "attribute",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Abyss",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_abyssjewelmod_2",
+      "group": "AbyssJewelMod",
+      "type": "suffix",
+      "template": "#% increased Dexterity",
+      "tags": [
+        "attribute",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Abyss",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jewels_suffix_abyssjewelmod_3",
+      "group": "AbyssJewelMod",
+      "type": "suffix",
+      "template": "#% increased Intelligence",
+      "tags": [
+        "attribute",
+        "jewel",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Jewel"
+      ],
+      "isDesecrated": true,
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Abyss",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,11 @@
 import type {
   AffixType,
+  AnointNotable,
   BaseItem,
+  CatalystQuality,
+  CatalystType,
   CraftedItem,
+  ForgemarkEntry,
   ItemCategory,
   ItemRarity,
   ItemSubClass,
@@ -16,25 +20,50 @@ import { MOD_POOL, DESECRATED_MOD_POOL } from "./mods";
 import { formatModifierText } from "./engine";
 
 // ---------------------------------------------------------------------------
-// Item Class <-> SubClass mappings
+// Item Class <-> SubClass mappings (All 34 PoE 2 1.0 classes)
 // ---------------------------------------------------------------------------
 
 const SUBCLASS_TO_ITEM_CLASS: Record<ItemSubClass, string> = {
-  Bow: "Bows",
-  Crossbow: "Crossbows",
-  Quarterstaff: "Quarterstaves",
+  // One-Handed Weapons
+  Claw: "Claws",
+  Dagger: "Daggers",
   Wand: "Wands",
   "One Hand Sword": "One Hand Swords",
+  "One Hand Axe": "One Hand Axes",
+  "One Hand Mace": "One Hand Maces",
+  Sceptre: "Sceptres",
+  Spear: "Spears",
+  Flail: "Flails",
+  // Two-Handed Weapons
+  Bow: "Bows",
+  Staff: "Staves",
+  "Two Hand Sword": "Two Hand Swords",
+  "Two Hand Axe": "Two Hand Axes",
   "Two Hand Mace": "Two Hand Maces",
+  Quarterstaff: "Quarterstaves",
+  Crossbow: "Crossbows",
+  Trap: "Traps",
+  Talisman: "Talismans",
+  // Off-hand
+  Quiver: "Quivers",
+  "Tower Shield": "Tower Shields",
+  Targe: "Targes",
+  Buckler: "Bucklers",
+  "Crest Shield": "Crest Shields",
+  Focus: "Foci",
+  // Armour
   "Body Armour": "Body Armours",
   Helmet: "Helmets",
   Gloves: "Gloves",
   Boots: "Boots",
+  // Jewellery
   Ring: "Rings",
   Amulet: "Amulets",
   Belt: "Belts",
-  Quiver: "Quivers",
-  Focus: "Foci",
+  // Endgame / Jewels
+  Jewel: "Jewels",
+  Waystone: "Waystones",
+  Tablet: "Tablets",
 };
 
 function inferSubClassFromItemClass(rawClass?: string): {
@@ -43,32 +72,104 @@ function inferSubClassFromItemClass(rawClass?: string): {
   maxSockets: number;
 } {
   const c = (rawClass ?? "").toLowerCase();
+  // Two-handed & specific weapons first
   if (c.includes("crossbow")) return { subClass: "Crossbow", category: "weapon", maxSockets: 2 };
   if (c.includes("bow")) return { subClass: "Bow", category: "weapon", maxSockets: 2 };
-  if (c.includes("quarterstaff") || c.includes("quarterstaves") || c.includes("staff")) {
+  if (c.includes("quarterstaff") || c.includes("quarterstaves")) {
     return { subClass: "Quarterstaff", category: "weapon", maxSockets: 2 };
   }
-  if (c.includes("wand") || c.includes("sceptre")) {
-    return { subClass: "Wand", category: "weapon", maxSockets: 1 };
+  if (c.includes("staff") || c.includes("staves")) {
+    return { subClass: "Staff", category: "weapon", maxSockets: 2 };
   }
-  if (c.includes("mace") || c.includes("two hand") || c.includes("axe")) {
-    return { subClass: "Two Hand Mace", category: "weapon", maxSockets: 2 };
+  if (c.includes("two hand sword")) return { subClass: "Two Hand Sword", category: "weapon", maxSockets: 2 };
+  if (c.includes("two hand axe")) return { subClass: "Two Hand Axe", category: "weapon", maxSockets: 2 };
+  if (c.includes("two hand mace")) return { subClass: "Two Hand Mace", category: "weapon", maxSockets: 2 };
+  if (c.includes("claw")) return { subClass: "Claw", category: "weapon", maxSockets: 1 };
+  if (c.includes("dagger")) return { subClass: "Dagger", category: "weapon", maxSockets: 1 };
+  if (c.includes("wand")) return { subClass: "Wand", category: "weapon", maxSockets: 1 };
+  if (c.includes("sceptre")) return { subClass: "Sceptre", category: "weapon", maxSockets: 1 };
+  if (c.includes("spear")) return { subClass: "Spear", category: "weapon", maxSockets: 1 };
+  if (c.includes("flail")) return { subClass: "Flail", category: "weapon", maxSockets: 1 };
+  if (c.includes("sword")) return { subClass: "One Hand Sword", category: "weapon", maxSockets: 1 };
+  if (c.includes("axe")) return { subClass: "One Hand Axe", category: "weapon", maxSockets: 1 };
+  if (c.includes("mace")) return { subClass: "One Hand Mace", category: "weapon", maxSockets: 1 };
+  if (c.includes("trap")) return { subClass: "Trap", category: "weapon", maxSockets: 1 };
+  if (c.includes("talisman")) return { subClass: "Talisman", category: "weapon", maxSockets: 1 };
+  // Off-hand
+  if (c.includes("quiver")) return { subClass: "Quiver", category: "offhand", maxSockets: 0 };
+  if (c.includes("tower shield")) return { subClass: "Tower Shield", category: "offhand", maxSockets: 1 };
+  if (c.includes("crest shield")) return { subClass: "Crest Shield", category: "offhand", maxSockets: 1 };
+  if (c.includes("targe")) return { subClass: "Targe", category: "offhand", maxSockets: 1 };
+  if (c.includes("buckler")) return { subClass: "Buckler", category: "offhand", maxSockets: 1 };
+  if (c.includes("shield")) return { subClass: "Tower Shield", category: "offhand", maxSockets: 1 };
+  if (c.includes("foci") || c.includes("focus")) {
+    return { subClass: "Focus", category: "offhand", maxSockets: 1 };
   }
-  if (c.includes("sword") || c.includes("dagger") || c.includes("claw") || c.includes("spear")) {
-    return { subClass: "One Hand Sword", category: "weapon", maxSockets: 1 };
-  }
+  // Armour
   if (c.includes("body armour")) return { subClass: "Body Armour", category: "armour", maxSockets: 2 };
   if (c.includes("helmet")) return { subClass: "Helmet", category: "armour", maxSockets: 1 };
   if (c.includes("glove")) return { subClass: "Gloves", category: "armour", maxSockets: 1 };
   if (c.includes("boot")) return { subClass: "Boots", category: "armour", maxSockets: 1 };
+  // Jewellery
   if (c.includes("ring")) return { subClass: "Ring", category: "jewellery", maxSockets: 0 };
   if (c.includes("amulet")) return { subClass: "Amulet", category: "jewellery", maxSockets: 0 };
   if (c.includes("belt")) return { subClass: "Belt", category: "jewellery", maxSockets: 0 };
-  if (c.includes("quiver")) return { subClass: "Quiver", category: "offhand", maxSockets: 0 };
-  if (c.includes("foci") || c.includes("focus") || c.includes("shield")) {
-    return { subClass: "Focus", category: "offhand", maxSockets: 1 };
-  }
+  // Endgame / Jewels
+  if (c.includes("jewel")) return { subClass: "Jewel", category: "jewel", maxSockets: 0 };
+  if (c.includes("waystone")) return { subClass: "Waystone", category: "waystone", maxSockets: 0 };
+  if (c.includes("tablet")) return { subClass: "Tablet", category: "tablet", maxSockets: 0 };
+
   return { subClass: "Body Armour", category: "armour", maxSockets: 2 };
+}
+
+// ---------------------------------------------------------------------------
+// Catalyst label resolver
+// ---------------------------------------------------------------------------
+
+const CATALYST_LOOKUP: {
+  match: RegExp;
+  type: CatalystType;
+  name: string;
+  tag: ModTag;
+}[] = [
+  { match: /flesh|life/i, type: "flesh", name: "Flesh Catalyst", tag: "life" },
+  { match: /neural|mana/i, type: "neural", name: "Neural Catalyst", tag: "mana" },
+  { match: /carapace|defen[cs]e/i, type: "carapace", name: "Carapace Catalyst", tag: "defence" },
+  { match: /uul[-\s]?netol|physical/i, type: "uul_netol", name: "Uul-Netol's Catalyst", tag: "physical" },
+  { match: /xoph|fire/i, type: "xoph", name: "Xoph's Catalyst", tag: "fire" },
+  { match: /tul|cold/i, type: "tul", name: "Tul's Catalyst", tag: "cold" },
+  { match: /esh|lightning/i, type: "esh", name: "Esh's Catalyst", tag: "lightning" },
+  { match: /chayula|chaos/i, type: "chayula", name: "Chayula's Catalyst", tag: "chaos" },
+  { match: /reaver|attack/i, type: "reaver", name: "Reaver Catalyst", tag: "attack" },
+  { match: /sibilant|caster|spell/i, type: "sibilant", name: "Sibilant Catalyst", tag: "caster" },
+  { match: /skittering|speed/i, type: "skittering", name: "Skittering Catalyst", tag: "speed" },
+  { match: /adaptive|attribute/i, type: "adaptive", name: "Adaptive Catalyst", tag: "attribute" },
+  { match: /necrotic|minion/i, type: "necrotic", name: "Necrotic Catalyst", tag: "minion" },
+];
+
+function resolveCatalystFromLabel(
+  label: string,
+  quality: number,
+  maxQuality: number
+): CatalystQuality {
+  for (const entry of CATALYST_LOOKUP) {
+    if (entry.match.test(label)) {
+      return {
+        type: entry.type,
+        name: entry.name,
+        tag: entry.tag,
+        quality: Math.min(maxQuality, quality),
+        maxQuality,
+      };
+    }
+  }
+  return {
+    type: "flesh",
+    name: label.trim() || "Flesh Catalyst",
+    tag: "life",
+    quality: Math.min(maxQuality, quality),
+    maxQuality,
+  };
 }
 
 // ---------------------------------------------------------------------------
@@ -124,11 +225,24 @@ function pickBestTier(mod: ModDefinition, values: number[]): ModTier {
 function matchModifierFromPool(
   cleanLine: string,
   subClass: ItemSubClass,
-  preferDesecrated: boolean
+  preferDesecrated: boolean,
+  extraMods?: ModDefinition[],
+  extraDesecratedMods?: ModDefinition[]
 ): { mod: ModDefinition; tier: ModTier; values: number[] } | null {
+  const regularPools: ModDefinition[][] = [];
+  const desecratedPools: ModDefinition[][] = [];
+
+  if (extraMods && extraMods.length > 0) regularPools.push(extraMods);
+  regularPools.push(MOD_POOL);
+
+  if (extraDesecratedMods && extraDesecratedMods.length > 0) {
+    desecratedPools.push(extraDesecratedMods);
+  }
+  desecratedPools.push(DESECRATED_MOD_POOL);
+
   const orderedPools = preferDesecrated
-    ? [DESECRATED_MOD_POOL, MOD_POOL]
-    : [MOD_POOL, DESECRATED_MOD_POOL];
+    ? [...desecratedPools, ...regularPools]
+    : [...regularPools, ...desecratedPools];
 
   // First pass: mods applicable to this subClass; second pass: any mod in pool
   for (const requireSubClass of [true, false]) {
@@ -213,7 +327,7 @@ function buildFallbackModifier(
   idx: number,
   prefixesCount: number,
   suffixesCount: number,
-  flags: { fractured?: boolean; desecrated?: boolean }
+  flags: { fractured?: boolean; desecrated?: boolean; bloodforged?: boolean }
 ): RolledModifier {
   const values: number[] = [];
   const template = cleanLine.replace(/(\d+(?:\.\d+)?)/g, (numStr) => {
@@ -232,31 +346,38 @@ function buildFallbackModifier(
     group: `ImportedCustom_${idx}`,
     type,
     tier: 1,
+    totalTiers: 1,
     tierName: "Imported",
     ilvl: 1,
     template,
     rolledValues: values,
     ranges,
     tags,
-    ...(flags.fractured ? { fractured: true } : {}),
+    ...(flags.fractured || flags.bloodforged ? { fractured: true } : {}),
     ...(flags.desecrated ? { desecrated: true } : {}),
+    ...(flags.bloodforged ? { bloodforged: true } : {}),
   };
 }
 
 function findMatchingBase(
   baseLine: string,
-  rarity: ItemRarity
+  rarity: ItemRarity,
+  extraBases?: BaseItem[]
 ): BaseItem | null {
   const cleaned = baseLine.replace(/^Superior\s+/i, "").trim();
   const lower = cleaned.toLowerCase();
+  const allBases =
+    extraBases && extraBases.length > 0
+      ? [...extraBases, ...BASE_ITEMS]
+      : BASE_ITEMS;
 
   // Exact match
-  const exact = BASE_ITEMS.find((b) => b.name.toLowerCase() === lower);
+  const exact = allBases.find((b) => b.name.toLowerCase() === lower);
   if (exact) return exact;
 
   // Substring match (important for Magic items like "Cruel Gemini Bow of Quickness")
   if (rarity === "Magic" || rarity === "Normal") {
-    const matches = BASE_ITEMS.filter((b) => lower.includes(b.name.toLowerCase()));
+    const matches = allBases.filter((b) => lower.includes(b.name.toLowerCase()));
     if (matches.length > 0) {
       matches.sort((a, b) => b.name.length - a.name.length);
       return matches[0]!;
@@ -334,8 +455,15 @@ function isMetadataOrStatBlock(lines: string[]): boolean {
 // Exported Parser API
 // ---------------------------------------------------------------------------
 
+export interface ParsePoe2Options {
+  extraBases?: BaseItem[];
+  extraMods?: ModDefinition[];
+  extraDesecratedMods?: ModDefinition[];
+}
+
 export function parsePoe2ItemText(
-  rawText: string
+  rawText: string,
+  options?: ParsePoe2Options
 ): { item: CraftedItem; warnings: string[] } | { error: string } {
   const trimmed = rawText.trim();
   if (!trimmed) {
@@ -412,14 +540,17 @@ export function parsePoe2ItemText(
     customName = baseNameCandidate;
   }
 
-  // Scan all blocks for metadata first (ilvl, quality, sockets, corrupted, stats, reqLevel)
+  // Scan all blocks for metadata first (ilvl, quality, catalyst, sockets, corrupted, anoint, forgemarks, stats, reqLevel)
   let ilvl = 82;
   let quality = 0;
+  let rawCatalyst: { label: string; quality: number } | undefined;
   let sockets = 0;
   let corrupted = false;
   let sanctified = false;
   let reqLevel = 1;
   let enchant: string | undefined;
+  let anoint: AnointNotable | undefined;
+  const forgemarks: ForgemarkEntry[] = [];
   const parsedStats: Record<string, string> = {};
   const implicitLines: string[] = [];
   const runeLines: string[] = [];
@@ -446,6 +577,25 @@ export function parsePoe2ItemText(
       const ilvlM = line.match(/^Item Level:\s*(\d+)/i);
       if (ilvlM) {
         ilvl = parseInt(ilvlM[1]!, 10);
+        continue;
+      }
+
+      // Catalyst quality line: "Quality (Flesh Catalyst): +20% (augmented)" or "Quality (Life Modifiers): +20%"
+      const catQualM = line.match(/^Quality\s*\(([^)]+)\):\s*\+?(\d+)%/i);
+      if (catQualM) {
+        rawCatalyst = {
+          label: catQualM[1]!.trim(),
+          quality: parseInt(catQualM[2]!, 10),
+        };
+        continue;
+      }
+
+      const catAltM = line.match(/^Catalyst:\s*([^(]+?)\s*\(\+?(\d+)%\)/i);
+      if (catAltM) {
+        rawCatalyst = {
+          label: catAltM[1]!.trim(),
+          quality: parseInt(catAltM[2]!, 10),
+        };
         continue;
       }
 
@@ -479,6 +629,46 @@ export function parsePoe2ItemText(
         continue;
       }
 
+      // Forgemarks / Bloodmarks (e.g. "Forgemark: Greater Forgemark (ilvl 35+)" or "Bloodmark (forgemark)")
+      const fmM =
+        line.match(/^Forgemark:\s*(.+?)(?:\s*\(ilvl\s*(\d+)\+?\))?$/i) ??
+        line.match(/^(.+?)\s*\(forgemark\)\s*$/i);
+      if (fmM) {
+        const label = fmM[1]!.trim();
+        const lowerLabel = label.toLowerCase();
+        const tier: ForgemarkEntry["tier"] = lowerLabel.includes("blood")
+          ? "bloodmark"
+          : lowerLabel.includes("perfect")
+            ? "perfect"
+            : lowerLabel.includes("greater")
+              ? "greater"
+              : "normal";
+        const parsedIlvl = fmM[2] ? parseInt(fmM[2], 10) : undefined;
+        const minModIlvl =
+          parsedIlvl ??
+          (tier === "bloodmark" || tier === "perfect" ? 50 : tier === "greater" ? 35 : 1);
+        forgemarks.push({
+          id: `fm_imp_${forgemarks.length + 1}`,
+          tier,
+          minModIlvl,
+          label,
+        });
+        continue;
+      }
+
+      // Anoint line: "Allocates <Notable>" (optionally followed by "(enchant)" or "(anoint)")
+      const anointM = line.match(/^Allocates\s+(.+?)(?:\s*\((?:enchant|anoint)\))?\s*$/i);
+      if (anointM) {
+        const notableName = anointM[1]!.trim();
+        anoint = {
+          id: notableName.toLowerCase().replace(/[^a-z0-9]+/g, "_"),
+          name: notableName,
+          emotions: ["", "", ""],
+          effects: [],
+        };
+        continue;
+      }
+
       if (/\(enchant\)\s*$/i.test(line)) {
         enchant = line.replace(/\s*\(enchant\)\s*$/i, "").trim();
         continue;
@@ -496,7 +686,7 @@ export function parsePoe2ItemText(
 
       // Check for base stat lines (Physical Damage, Armour, etc.)
       const statM = line.match(
-        /^(Physical Damage|Elemental Damage|Critical Hit Chance|Attacks per Second|Reload Time|Armour|Evasion Rating|Evasion|Energy Shield|Block Chance|Spirit):\s*(.+)$/i
+        /^(Physical Damage|Elemental Damage|Chaos Damage|Critical Hit Chance|Attacks per Second|Reload Time|Armour|Evasion Rating|Evasion|Energy Shield|Block Chance|Spirit):\s*(.+)$/i
       );
       if (statM) {
         const key = statM[1]!;
@@ -520,10 +710,10 @@ export function parsePoe2ItemText(
     }
   }
 
-  // Resolve base item
-  let matchedBase = findMatchingBase(baseNameCandidate, rarity);
+  // Resolve base item (searching extraBases first, then built-in BASE_ITEMS)
+  let matchedBase = findMatchingBase(baseNameCandidate, rarity, options?.extraBases);
   if (!matchedBase && nameLines.length >= 2) {
-    matchedBase = findMatchingBase(nameLines[0]!, rarity);
+    matchedBase = findMatchingBase(nameLines[0]!, rarity, options?.extraBases);
   }
 
   let base: BaseItem;
@@ -554,6 +744,18 @@ export function parsePoe2ItemText(
       stats: Object.keys(parsedStats).length > 0 ? parsedStats : { "Base Class": inferred.subClass },
       poe2dbSlug: baseNameCandidate.replace(/\s+/g, "_"),
     };
+  }
+
+  // Resolve Catalyst quality now that base is known (for Breach Ring 50% cap)
+  let catalyst: CatalystQuality | undefined;
+  if (rawCatalyst) {
+    const maxQual =
+      base.id === "breach_ring" || /breach\s+ring/i.test(base.name) ? 50 : 20;
+    catalyst = resolveCatalystFromLabel(
+      rawCatalyst.label,
+      rawCatalyst.quality,
+      maxQual
+    );
   }
 
   // Parse implicit
@@ -593,27 +795,39 @@ export function parsePoe2ItemText(
   explicitLines.forEach((rawLine, idx) => {
     const isFractured = /\(fractured\)/i.test(rawLine);
     const isDesecrated = /\(desecrated\)/i.test(rawLine);
+    const isBloodforged = /\(bloodforged\)/i.test(rawLine);
     const cleanLine = rawLine
-      .replace(/\s*\((?:fractured|desecrated|crafted|essence|implicit|enchant)\)\s*/gi, "")
+      .replace(
+        /\s*\((?:fractured|desecrated|bloodforged|crafted|essence|implicit|enchant)\)\s*/gi,
+        ""
+      )
       .trim();
 
     if (!cleanLine) return;
 
-    const matched = matchModifierFromPool(cleanLine, base.subClass, isDesecrated);
+    const matched = matchModifierFromPool(
+      cleanLine,
+      base.subClass,
+      isDesecrated,
+      options?.extraMods,
+      options?.extraDesecratedMods
+    );
     if (matched) {
       const rolled: RolledModifier = {
         modId: matched.mod.id,
         group: matched.mod.group,
         type: matched.mod.type,
         tier: matched.tier.tier,
+        totalTiers: matched.mod.tiers.length,
         tierName: matched.tier.name,
         ilvl: matched.tier.ilvl,
         template: matched.mod.template,
         rolledValues: matched.values,
         ranges: matched.tier.values.map(([a, b]) => [a, b] as [number, number]),
         tags: [...matched.mod.tags],
-        ...(isFractured ? { fractured: true } : {}),
+        ...(isFractured || isBloodforged ? { fractured: true } : {}),
         ...(isDesecrated || matched.mod.isDesecrated ? { desecrated: true } : {}),
+        ...(isBloodforged ? { bloodforged: true } : {}),
       };
       if (rolled.type === "prefix") prefixes.push(rolled);
       else suffixes.push(rolled);
@@ -624,7 +838,11 @@ export function parsePoe2ItemText(
         idx,
         prefixes.length,
         suffixes.length,
-        { fractured: isFractured, desecrated: isDesecrated }
+        {
+          fractured: isFractured,
+          desecrated: isDesecrated,
+          bloodforged: isBloodforged,
+        }
       );
       if (fallback.type === "prefix") prefixes.push(fallback);
       else suffixes.push(fallback);
@@ -654,6 +872,9 @@ export function parsePoe2ItemText(
     ...(sanctified ? { sanctified: true } : {}),
     ...(implicitRolled ? { implicitRolled } : {}),
     ...(enchant ? { enchant } : {}),
+    ...(anoint ? { anoint } : {}),
+    ...(catalyst ? { catalyst } : {}),
+    ...(forgemarks.length > 0 ? { forgemarks } : {}),
     prefixes,
     suffixes,
     sockets: effectiveSockets,
@@ -678,10 +899,13 @@ export function exportPoe2ItemText(item: CraftedItem): string {
   }
   sections.push(headerLines.join("\n"));
 
-  // Quality & Base stats
+  // Quality, Catalyst & Base stats
   const statLines: string[] = [];
   if (item.quality > 0) {
     statLines.push(`Quality: +${item.quality}% (augmented)`);
+  }
+  if (item.catalyst && item.catalyst.quality > 0) {
+    statLines.push(`Quality (${item.catalyst.name}): +${item.catalyst.quality}% (augmented)`);
   }
   for (const [key, val] of Object.entries(item.base.stats)) {
     statLines.push(`${key}: ${val}`);
@@ -703,9 +927,16 @@ export function exportPoe2ItemText(item: CraftedItem): string {
   // Item Level
   sections.push(`Item Level: ${item.ilvl}`);
 
-  // Enchant
+  // Enchant & Anoint
+  const enchantLines: string[] = [];
+  if (item.anoint) {
+    enchantLines.push(`Allocates ${item.anoint.name} (enchant)`);
+  }
   if (item.enchant) {
-    sections.push(`${item.enchant} (enchant)`);
+    enchantLines.push(`${item.enchant} (enchant)`);
+  }
+  if (enchantLines.length > 0) {
+    sections.push(enchantLines.join("\n"));
   }
 
   // Socketed Runes
@@ -725,9 +956,19 @@ export function exportPoe2ItemText(item: CraftedItem): string {
     sections.push(`${impText} (implicit)`);
   }
 
+  // Pending Forgemarks
+  if (item.forgemarks && item.forgemarks.length > 0) {
+    sections.push(
+      item.forgemarks
+        .map((fm) => `Forgemark: ${fm.label} (ilvl ${fm.minModIlvl}+)`)
+        .join("\n")
+    );
+  }
+
   // Explicit modifiers
   const explicitLines = [...item.prefixes, ...item.suffixes].map((mod) => {
     let text = formatModifierText(mod.template, mod.rolledValues);
+    if (mod.bloodforged) text += " (bloodforged)";
     if (mod.fractured) text += " (fractured)";
     if (mod.desecrated) text += " (desecrated)";
     return text;

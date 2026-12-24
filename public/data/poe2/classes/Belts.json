@@ -1,0 +1,3043 @@
+{
+  "subClass": "Belt",
+  "category": "jewellery",
+  "bases": [
+    {
+      "id": "golden_obi",
+      "name": "Golden Obi",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 12,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Golden_Obi",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Demibelt1.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "rawhide_belt",
+      "name": "Rawhide Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Rawhide_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "linen_belt",
+      "name": "Linen Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 1,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Linen_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "wide_belt",
+      "name": "Wide Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 14,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Wide_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "long_belt",
+      "name": "Long Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 20,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Long_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "plate_belt",
+      "name": "Plate Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 25,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Plate_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ornate_belt",
+      "name": "Ornate Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 31,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Ornate_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "mail_belt",
+      "name": "Mail Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 40,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Mail_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "double_belt",
+      "name": "Double Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 44,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Double_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "heavy_belt",
+      "name": "Heavy Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 50,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Heavy_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_heavy_belt",
+      "name": "Runemastered Heavy Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 65,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Runemastered_Heavy_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt09.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "utility_belt",
+      "name": "Utility Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 54,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Utility_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "fine_belt",
+      "name": "Fine Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 61,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Fine_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "loaded_belt",
+      "name": "Loaded Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 60,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Loaded_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/Belt11.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "stalking_belt",
+      "name": "Stalking Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 50,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Stalking_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/StalkingBelt.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "invoking_belt",
+      "name": "Invoking Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 32,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Invoking_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/InvokingBelt.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sinew_belt",
+      "name": "Sinew Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 32,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Sinew_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/SinewBelt.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "forking_belt",
+      "name": "Forking Belt",
+      "category": "jewellery",
+      "subClass": "Belt",
+      "reqLevel": 32,
+      "maxSockets": 0,
+      "implicit": {
+        "template": "Has # Charm Slots",
+        "values": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Forking_Belt",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/ForkingBelt.webp",
+      "isEndgame": false
+    }
+  ],
+  "mods": [
+    {
+      "id": "belts_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Gods",
+          "ilvl": 81,
+          "weight": 1000,
+          "values": [
+            [
+              34,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 250,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 250,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 250,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 250,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_increasedlife",
+      "group": "IncreasedLife",
+      "type": "prefix",
+      "template": "+# to maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Fecund",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              160,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Athlete's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              140,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Virile",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Rotund",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Robust",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Stout",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Stalwart",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Sanguine",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Healthy",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Hale",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_increasedmana",
+      "group": "IncreasedMana",
+      "type": "prefix",
+      "template": "+# to maximum Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Chalybeous",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              105,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Gentian",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              90,
+              104
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Opalescent",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Aqua",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Cerulean",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              55,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Teal",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Azure",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Cobalt",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Beryl",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_increasedphysicaldamagereductionrating",
+      "group": "IncreasedPhysicalDamageReductionRating",
+      "type": "prefix",
+      "template": "+# to Armour",
+      "tags": [
+        "defence",
+        "armour"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Unmoving",
+          "ilvl": 80,
+          "weight": 1000,
+          "values": [
+            [
+              312,
+              351
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Abating",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              268,
+              311
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Enveloped",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              226,
+              267
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Encased",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              187,
+              225
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Carapaced",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              141,
+              186
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Plated",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              108,
+              140
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Fortified",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              69,
+              107
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Ribbed",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              52,
+              68
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Studded",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              23,
+              51
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Lacquered",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_stunthreshold",
+      "group": "StunThreshold",
+      "type": "suffix",
+      "template": "+# to Stun Threshold",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Obsidian Skin",
+          "ilvl": 72,
+          "weight": 800,
+          "values": [
+            [
+              254,
+              304
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Corundum Skin",
+          "ilvl": 63,
+          "weight": 800,
+          "values": [
+            [
+              207,
+              253
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Adamantite Skin",
+          "ilvl": 54,
+          "weight": 800,
+          "values": [
+            [
+              164,
+              206
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Platinum Skin",
+          "ilvl": 45,
+          "weight": 800,
+          "values": [
+            [
+              125,
+              163
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Granite Skin",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              98,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Steel Skin",
+          "ilvl": 29,
+          "weight": 800,
+          "values": [
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Iron Skin",
+          "ilvl": 22,
+          "weight": 800,
+          "values": [
+            [
+              50,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Stone Skin",
+          "ilvl": 15,
+          "weight": 800,
+          "values": [
+            [
+              30,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of Reinforced Skin",
+          "ilvl": 8,
+          "weight": 800,
+          "values": [
+            [
+              12,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "of Thick Skin",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              6,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_thorns",
+      "group": "Thorns",
+      "type": "prefix",
+      "template": "# to # Physical Thorns damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Jagged",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              101,
+              151
+            ],
+            [
+              152,
+              220
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Edged",
+          "ilvl": 63,
+          "weight": 1000,
+          "values": [
+            [
+              64,
+              97
+            ],
+            [
+              98,
+              145
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Spiked",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              60
+            ],
+            [
+              61,
+              92
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Pointed",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              24,
+              35
+            ],
+            [
+              36,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Barbed",
+          "ilvl": 19,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              16
+            ],
+            [
+              17,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Spiny",
+          "ilvl": 10,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Thorny",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_liferegeneration",
+      "group": "LifeRegeneration",
+      "type": "suffix",
+      "template": "# Life Regeneration per second",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Resurgence",
+          "ilvl": 68,
+          "weight": 1000,
+          "values": [
+            [
+              23.1,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Recuperation",
+          "ilvl": 58,
+          "weight": 1000,
+          "values": [
+            [
+              18.1,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Convalescence",
+          "ilvl": 47,
+          "weight": 1000,
+          "values": [
+            [
+              13.1,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Troll",
+          "ilvl": 35,
+          "weight": 1000,
+          "values": [
+            [
+              9.1,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Hydra",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              6.1,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Starfish",
+          "ilvl": 17,
+          "weight": 1000,
+          "values": [
+            [
+              4.1,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Flatworm",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              3.1,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Lizard",
+          "ilvl": 5,
+          "weight": 1000,
+          "values": [
+            [
+              2.1,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of the Newt",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_beltflaskrecoveryrate",
+      "group": "BeltFlaskRecoveryRate",
+      "type": "prefix",
+      "template": "#% increased Flask Life Recovery rate",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Regenerating",
+          "ilvl": 75,
+          "weight": 800,
+          "values": [
+            [
+              35,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Rejuvenating",
+          "ilvl": 60,
+          "weight": 800,
+          "values": [
+            [
+              29,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Refreshing",
+          "ilvl": 46,
+          "weight": 800,
+          "values": [
+            [
+              23,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Renewing",
+          "ilvl": 33,
+          "weight": 800,
+          "values": [
+            [
+              17,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Recovering",
+          "ilvl": 16,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Restoring",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_beltflaskrecoveryrate_2",
+      "group": "BeltFlaskRecoveryRate",
+      "type": "prefix",
+      "template": "#% increased Flask Mana Recovery rate",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Inspiring",
+          "ilvl": 63,
+          "weight": 800,
+          "values": [
+            [
+              35,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Galvanising",
+          "ilvl": 54,
+          "weight": 800,
+          "values": [
+            [
+              29,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Exciting",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              23,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Heartening",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              17,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Stirring",
+          "ilvl": 11,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Affecting",
+          "ilvl": 5,
+          "weight": 800,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_beltcharmduration",
+      "group": "BeltCharmDuration",
+      "type": "prefix",
+      "template": "#% increased Charm Effect Duration",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Revolutionary",
+          "ilvl": 75,
+          "weight": 800,
+          "values": [
+            [
+              28,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Innovative",
+          "ilvl": 60,
+          "weight": 800,
+          "values": [
+            [
+              22,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Progressive",
+          "ilvl": 46,
+          "weight": 800,
+          "values": [
+            [
+              16,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Transformative",
+          "ilvl": 33,
+          "weight": 800,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Conservative",
+          "ilvl": 8,
+          "weight": 800,
+          "values": [
+            [
+              4,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_flaskchargegeneration",
+      "group": "FlaskChargeGeneration",
+      "type": "prefix",
+      "template": "Flasks gain # charges per Second",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Sylvan",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              0.57,
+              0.62
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Verdant",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              0.5,
+              0.55
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Fecund",
+          "ilvl": 32,
+          "weight": 1,
+          "values": [
+            [
+              0.43,
+              0.48
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Flourishing",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              0.37,
+              0.42
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Lush",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              0.3,
+              0.35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_beltflaskchargesgained",
+      "group": "BeltFlaskChargesGained",
+      "type": "suffix",
+      "template": "#% increased Flask Charges gained",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Overflowing",
+          "ilvl": 81,
+          "weight": 800,
+          "values": [
+            [
+              35,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Brimming",
+          "ilvl": 70,
+          "weight": 800,
+          "values": [
+            [
+              29,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Pouring",
+          "ilvl": 48,
+          "weight": 800,
+          "values": [
+            [
+              23,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Replenishing",
+          "ilvl": 32,
+          "weight": 800,
+          "values": [
+            [
+              17,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Restocking",
+          "ilvl": 16,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Refilling",
+          "ilvl": 2,
+          "weight": 800,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_beltflaskchargesused",
+      "group": "BeltFlaskChargesUsed",
+      "type": "suffix",
+      "template": "#% reduced Flask Charges used",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nourishing",
+          "ilvl": 81,
+          "weight": 800,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Reveling",
+          "ilvl": 72,
+          "weight": 800,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Savouring",
+          "ilvl": 50,
+          "weight": 800,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Relishing",
+          "ilvl": 33,
+          "weight": 800,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Imbibing",
+          "ilvl": 18,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Sipping",
+          "ilvl": 3,
+          "weight": 800,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_beltcharmchargesgained",
+      "group": "BeltCharmChargesGained",
+      "type": "suffix",
+      "template": "#% increased Charm Charges gained",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Abundance",
+          "ilvl": 81,
+          "weight": 800,
+          "values": [
+            [
+              35,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Harvest",
+          "ilvl": 70,
+          "weight": 800,
+          "values": [
+            [
+              29,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Bounty",
+          "ilvl": 48,
+          "weight": 800,
+          "values": [
+            [
+              23,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Fertility",
+          "ilvl": 32,
+          "weight": 800,
+          "values": [
+            [
+              17,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Surplus",
+          "ilvl": 16,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Plenty",
+          "ilvl": 2,
+          "weight": 800,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_beltcharmchargesused",
+      "group": "BeltCharmChargesUsed",
+      "type": "suffix",
+      "template": "#% reduced Charm Charges used",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Scarcity",
+          "ilvl": 81,
+          "weight": 800,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Economy",
+          "ilvl": 72,
+          "weight": 800,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Restraint",
+          "ilvl": 50,
+          "weight": 800,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Temperance",
+          "ilvl": 33,
+          "weight": 800,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Frugality",
+          "ilvl": 18,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Austerity",
+          "ilvl": 3,
+          "weight": 800,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "belts_prefix_flaskchargegeneration",
+      "group": "FlaskChargeGeneration",
+      "type": "prefix",
+      "template": "Charms gain # charges per Second",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              0.1,
+              0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_thorns",
+      "group": "Thorns",
+      "type": "prefix",
+      "template": "# to # Fire Thorns damage per 100 maximum Life",
+      "tags": [
+        "elemental",
+        "fire",
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_charmchargesused",
+      "group": "CharmChargesUsed",
+      "type": "prefix",
+      "template": "#% chance for Charms you use to not consume Charges",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_increasedphysicaldamagereductionrating",
+      "group": "IncreasedPhysicalDamageReductionRating",
+      "type": "prefix",
+      "template": "Gain #% of Maximum Mana as Armour",
+      "tags": [
+        "defence",
+        "life",
+        "mana",
+        "armour",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_flaskchargegeneration_2",
+      "group": "FlaskChargeGeneration",
+      "type": "prefix",
+      "template": "Mana Flasks gain # charges per Second",
+      "tags": [
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              0.1,
+              0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_flaskchargesused",
+      "group": "FlaskChargesUsed",
+      "type": "prefix",
+      "template": "#% chance for Flasks you use to not consume Charges",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_reducedselfigniteduration",
+      "group": "ReducedSelfIgniteDuration",
+      "type": "suffix",
+      "template": "#% reduced Ignite Duration on you",
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_thorns",
+      "group": "Thorns",
+      "type": "suffix",
+      "template": "+#% to Thorns Critical Hit Chance",
+      "tags": [
+        "attack",
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_reducedailmentduration",
+      "group": "ReducedAilmentDuration",
+      "type": "suffix",
+      "template": "#% reduced Duration of Bleeding on You",
+      "tags": [
+        "ailment",
+        "physical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_manaregeneration",
+      "group": "ManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_sloweffect",
+      "group": "SlowEffect",
+      "type": "suffix",
+      "template": "#% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_reducedailmentduration_2",
+      "group": "ReducedAilmentDuration",
+      "type": "suffix",
+      "template": "#% reduced Poison Duration on you",
+      "tags": [
+        "ailment",
+        "chaos",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_flaskextraliferegeneration",
+      "group": "FlaskExtraLifeRegeneration",
+      "type": "prefix",
+      "template": "#% increased Life Regeneration rate during Effect of any Life Flask",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belts_prefix_flaskchargegeneration_3",
+      "group": "FlaskChargeGeneration",
+      "type": "prefix",
+      "template": "Life Flasks gain # charges per Second",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Belt"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              0.1,
+              0.2
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

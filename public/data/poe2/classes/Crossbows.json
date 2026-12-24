@@ -1,0 +1,3907 @@
+{
+  "subClass": "Crossbow",
+  "category": "weapon",
+  "bases": [
+    {
+      "id": "makeshift_crossbow",
+      "name": "Makeshift Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 1,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "6–11",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Reload Time": "0.8"
+      },
+      "poe2dbSlug": "Makeshift_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "tense_crossbow",
+      "name": "Tense Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 5,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Bolt Speed",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "9–16",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Reload Time": "0.85",
+        "Throw Time": "0.75 Sec",
+        "Detonation Type": "Proximity"
+      },
+      "poe2dbSlug": "Tense_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sturdy_crossbow",
+      "name": "Sturdy Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 10,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "11–25",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.45",
+        "Reload Time": "0.75",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Proximity"
+      },
+      "poe2dbSlug": "Sturdy_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "varnished_crossbow",
+      "name": "Varnished Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 16,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Loads an additional bolt",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "9–28",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Reload Time": "0.6",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Manual"
+      },
+      "poe2dbSlug": "Varnished_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "dyad_crossbow",
+      "name": "Dyad Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 20,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Rain Skills fire # additional Projectiles",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "10–39",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.8",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Proximity"
+      },
+      "poe2dbSlug": "Dyad_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "alloy_crossbow",
+      "name": "Alloy Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 26,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% reduced Movement Speed Penalty from using Skills while moving",
+        "values": [
+          [
+            10,
+            15
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "13–45",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.65",
+        "Reload Time": "0.7",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Manual"
+      },
+      "poe2dbSlug": "Alloy_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bombard_crossbow",
+      "name": "Bombard Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 33,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grenade Skills Fire # additional Projectiles",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "12–55",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.75",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Proximity"
+      },
+      "poe2dbSlug": "Bombard_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "construct_crossbow",
+      "name": "Construct Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 38,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Cooldown Recovery Rate",
+        "values": [
+          [
+            15,
+            25
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "16–63",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "1",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Manual"
+      },
+      "poe2dbSlug": "Construct_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "blackfire_crossbow",
+      "name": "Blackfire Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 45,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% more Ignite duration, local weapon implicit hidden % base damage is fire [35]",
+        "values": [
+          [
+            20,
+            20
+          ]
+        ],
+        "tags": [
+          "fire",
+          "ailment"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "11.7–66.95",
+        "Fire Damage": "6.3–36.05",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.5",
+        "Reload Time": "0.85",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Proximity"
+      },
+      "poe2dbSlug": "Blackfire_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "piercing_crossbow",
+      "name": "Piercing Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 50,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Bolts Pierce # additional targets",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "17–78",
+        "Critical Hit Chance": "8.5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.85",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Manual"
+      },
+      "poe2dbSlug": "Piercing_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cumbrous_crossbow",
+      "name": "Cumbrous Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 54,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "+# to Ballista Totem Limit",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "23–90",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.5",
+        "Reload Time": "0.9",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Proximity"
+      },
+      "poe2dbSlug": "Cumbrous_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "dedalian_crossbow",
+      "name": "Dedalian Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 57,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Aimed Shot",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "23–93",
+        "Critical Hit Chance": "7%",
+        "Attacks per Second": "1.3",
+        "Reload Time": "0.85",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Proximity"
+      },
+      "poe2dbSlug": "Dedalian_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "esoteric_crossbow",
+      "name": "Esoteric Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 61,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% chance to double Projectiles of Merging Skills",
+        "values": [
+          [
+            15,
+            20
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "29–87",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.45",
+        "Reload Time": "0.95",
+        "Throw Time": "0.80 Sec",
+        "Detonation Type": "Manual"
+      },
+      "poe2dbSlug": "Esoteric_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "taut_crossbow",
+      "name": "Taut Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 45,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Bolt Speed",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "16–75",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Reload Time": "0.85"
+      },
+      "poe2dbSlug": "Taut_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "robust_crossbow",
+      "name": "Robust Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 48,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "22–86",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.45",
+        "Reload Time": "0.75"
+      },
+      "poe2dbSlug": "Robust_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "painted_crossbow",
+      "name": "Painted Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 51,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "28–73",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Reload Time": "0.6"
+      },
+      "poe2dbSlug": "Painted_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "twin_crossbow",
+      "name": "Twin Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 54,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Rain Skills fire # additional Projectiles",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "22–86",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.8"
+      },
+      "poe2dbSlug": "Twin_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "cannonade_crossbow",
+      "name": "Cannonade Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 59,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grenade Skills Fire # additional Projectiles",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "19–90",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.75"
+      },
+      "poe2dbSlug": "Cannonade_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bleak_crossbow",
+      "name": "Bleak Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 62,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Loads an additional bolt",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "24–95",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "1"
+      },
+      "poe2dbSlug": "Bleak_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_makeshift_crossbow",
+      "name": "Runeforged Makeshift Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 38,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "local weapon implicit hidden % base damage is cold [45]",
+        "values": [],
+        "tags": [
+          "cold"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "37.95–70.4",
+        "Cold Damage": "31.05–57.6",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Reload Time": "0.8"
+      },
+      "poe2dbSlug": "Runeforged_Makeshift_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_tense_crossbow",
+      "name": "Runeforged Tense Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 38,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Bolt Speed",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "41–75",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Reload Time": "0.85"
+      },
+      "poe2dbSlug": "Runeforged_Tense_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_tense_crossbow",
+      "name": "Runemastered Tense Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 55,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Bolt Speed",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "57–105",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Reload Time": "0.6"
+      },
+      "poe2dbSlug": "Runemastered_Tense_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_sturdy_crossbow",
+      "name": "Runeforged Sturdy Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 38,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "local weapon implicit hidden added maximum lightning damage [67]",
+        "values": [],
+        "tags": [
+          "lightning"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "4.5–40.65",
+        "Lightning Damage": "25.5–230.35",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.5",
+        "Reload Time": "0.75"
+      },
+      "poe2dbSlug": "Runeforged_Sturdy_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_dyad_crossbow",
+      "name": "Runeforged Dyad Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 40,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Rain Skills fire # additional Projectiles",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "27–109",
+        "Critical Hit Chance": "7%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.8"
+      },
+      "poe2dbSlug": "Runeforged_Dyad_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_dyad_crossbow",
+      "name": "Runemastered Dyad Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Rain Skills fire # additional Projectiles",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "35–142",
+        "Critical Hit Chance": "10%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.5"
+      },
+      "poe2dbSlug": "Runemastered_Dyad_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_bombard_crossbow",
+      "name": "Runeforged Bombard Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 55,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grenade Skills Fire # additional Projectiles",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "20–94",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.75"
+      },
+      "poe2dbSlug": "Runeforged_Bombard_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_piercing_crossbow",
+      "name": "Runeforged Piercing Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Bolts Pierce # additional targets",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "27–129",
+        "Critical Hit Chance": "12%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.85"
+      },
+      "poe2dbSlug": "Runeforged_Piercing_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "stout_crossbow",
+      "name": "Stout Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 67,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "30–121",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.45",
+        "Reload Time": "0.75"
+      },
+      "poe2dbSlug": "Stout_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "engraved_crossbow",
+      "name": "Engraved Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 70,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Loads an additional bolt",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "30–90",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Reload Time": "0.6"
+      },
+      "poe2dbSlug": "Engraved_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "flexed_crossbow",
+      "name": "Flexed Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 67,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Bolt Speed",
+        "values": [
+          [
+            20,
+            30
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "24–111",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.6",
+        "Reload Time": "0.85"
+      },
+      "poe2dbSlug": "Flexed_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "gemini_crossbow",
+      "name": "Gemini Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 78,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Rain Skills fire # additional Projectiles",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "29–118",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.8"
+      },
+      "poe2dbSlug": "Gemini_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "intricate_crossbow",
+      "name": "Intricate Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 73,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% reduced Movement Speed Penalty from using Skills while moving",
+        "values": [
+          [
+            10,
+            15
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "29–101",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.65",
+        "Reload Time": "0.7"
+      },
+      "poe2dbSlug": "Intricate_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "siege_crossbow",
+      "name": "Siege Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 79,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grenade Skills Fire # additional Projectiles",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "24–114",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.75"
+      },
+      "poe2dbSlug": "Siege_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "desolate_crossbow",
+      "name": "Desolate Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 75,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Cooldown Recovery Rate",
+        "values": [
+          [
+            15,
+            25
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "28–113",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "1"
+      },
+      "poe2dbSlug": "Desolate_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "infernal_crossbow",
+      "name": "Infernal Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 77,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% more Ignite duration, local weapon implicit hidden % base damage is fire [35]",
+        "values": [
+          [
+            20,
+            20
+          ]
+        ],
+        "tags": [
+          "fire",
+          "ailment"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "18.85–106.6",
+        "Fire Damage": "10.15–57.4",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.5",
+        "Reload Time": "0.85"
+      },
+      "poe2dbSlug": "Infernal_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow09.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "elegant_crossbow",
+      "name": "Elegant Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 78,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Bolts Pierce # additional targets",
+        "values": [
+          [
+            1,
+            1
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "24–111",
+        "Critical Hit Chance": "8.5%",
+        "Attacks per Second": "1.55",
+        "Reload Time": "0.85"
+      },
+      "poe2dbSlug": "Elegant_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "extravagant_crossbow",
+      "name": "Extravagant Crossbow",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 79,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% chance to double Projectiles of Merging Skills",
+        "values": [
+          [
+            15,
+            20
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "37–111",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.4",
+        "Reload Time": "0.95"
+      },
+      "poe2dbSlug": "Extravagant_Crossbow",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "trarthan_cannon",
+      "name": "Trarthan Cannon",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Cannot load or fire Ammunition",
+        "values": [],
+        "tags": [
+          "fire"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "53–123",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.4"
+      },
+      "poe2dbSlug": "Trarthan_Cannon",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/HandCannon.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "conscripted_instrument",
+      "name": "Conscripted Instrument",
+      "category": "weapon",
+      "subClass": "Crossbow",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "28–96",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.65",
+        "Reload Time": "0.7"
+      },
+      "poe2dbSlug": "Conscripted_Instrument",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow06.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "crossbows_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 500,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 500,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 500,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 500,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 500,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 500,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 500,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 500,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 500,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 500,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_physicaldamage",
+      "group": "PhysicalDamage",
+      "type": "prefix",
+      "template": "Adds # to # Physical Damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flaring",
+          "ilvl": 75,
+          "weight": 100,
+          "values": [
+            [
+              34,
+              51
+            ],
+            [
+              58,
+              86
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tempered",
+          "ilvl": 65,
+          "weight": 200,
+          "values": [
+            [
+              27,
+              41
+            ],
+            [
+              46,
+              69
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Razor-sharp",
+          "ilvl": 60,
+          "weight": 400,
+          "values": [
+            [
+              21,
+              32
+            ],
+            [
+              36,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Annealed",
+          "ilvl": 54,
+          "weight": 600,
+          "values": [
+            [
+              17,
+              27
+            ],
+            [
+              30,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gleaming",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              20
+            ],
+            [
+              23,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Honed",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              16
+            ],
+            [
+              18,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Polished",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              11
+            ],
+            [
+              14,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Burnished",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ],
+            [
+              9,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Glinting",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_firedamage",
+      "group": "FireDamage",
+      "type": "prefix",
+      "template": "Adds # to # Fire Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Carbonising",
+          "ilvl": 81,
+          "weight": 100,
+          "values": [
+            [
+              123,
+              143
+            ],
+            [
+              187,
+              216
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Cremating",
+          "ilvl": 75,
+          "weight": 250,
+          "values": [
+            [
+              93,
+              119
+            ],
+            [
+              142,
+              182
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Blasting",
+          "ilvl": 65,
+          "weight": 400,
+          "values": [
+            [
+              67,
+              89
+            ],
+            [
+              102,
+              137
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Incinerating",
+          "ilvl": 60,
+          "weight": 600,
+          "values": [
+            [
+              51,
+              64
+            ],
+            [
+              77,
+              98
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Scorching",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              49
+            ],
+            [
+              54,
+              74
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Flaming",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              34
+            ],
+            [
+              41,
+              52
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Burning",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              25
+            ],
+            [
+              27,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Smoking",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              16
+            ],
+            [
+              17,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Smouldering",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              9
+            ],
+            [
+              9,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Heated",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_colddamage",
+      "group": "ColdDamage",
+      "type": "prefix",
+      "template": "Adds # to # Cold Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Crystalising",
+          "ilvl": 81,
+          "weight": 80,
+          "values": [
+            [
+              102,
+              114
+            ],
+            [
+              154,
+              173
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Entombing",
+          "ilvl": 75,
+          "weight": 200,
+          "values": [
+            [
+              77,
+              98
+            ],
+            [
+              115,
+              148
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Polar",
+          "ilvl": 65,
+          "weight": 320,
+          "values": [
+            [
+              55,
+              74
+            ],
+            [
+              84,
+              111
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Glaciated",
+          "ilvl": 60,
+          "weight": 480,
+          "values": [
+            [
+              42,
+              53
+            ],
+            [
+              64,
+              81
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Frozen",
+          "ilvl": 54,
+          "weight": 800,
+          "values": [
+            [
+              29,
+              40
+            ],
+            [
+              45,
+              61
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Freezing",
+          "ilvl": 46,
+          "weight": 800,
+          "values": [
+            [
+              23,
+              28
+            ],
+            [
+              35,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Frigid",
+          "ilvl": 33,
+          "weight": 800,
+          "values": [
+            [
+              15,
+              22
+            ],
+            [
+              23,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Icy",
+          "ilvl": 16,
+          "weight": 800,
+          "values": [
+            [
+              9,
+              13
+            ],
+            [
+              14,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Chilled",
+          "ilvl": 8,
+          "weight": 800,
+          "values": [
+            [
+              5,
+              8
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Frosted",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_lightningdamage",
+      "group": "LightningDamage",
+      "type": "prefix",
+      "template": "Adds # to # Lightning Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vapourising",
+          "ilvl": 81,
+          "weight": 100,
+          "values": [
+            [
+              1,
+              18
+            ],
+            [
+              283,
+              328
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Electrocuting",
+          "ilvl": 75,
+          "weight": 250,
+          "values": [
+            [
+              1,
+              15
+            ],
+            [
+              219,
+              275
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Discharging",
+          "ilvl": 65,
+          "weight": 400,
+          "values": [
+            [
+              1,
+              12
+            ],
+            [
+              154,
+              212
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Shocking",
+          "ilvl": 60,
+          "weight": 600,
+          "values": [
+            [
+              1,
+              8
+            ],
+            [
+              117,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Arcing",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              6
+            ],
+            [
+              85,
+              112
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Sparking",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              73,
+              81
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Crackling",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              48,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Snapping",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              3
+            ],
+            [
+              28,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Buzzing",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              17,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Humming",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_localphysicaldamagepercent",
+      "group": "LocalPhysicalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Physical Damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Merciless",
+          "ilvl": 82,
+          "weight": 25,
+          "values": [
+            [
+              170,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tyrannical",
+          "ilvl": 75,
+          "weight": 50,
+          "values": [
+            [
+              155,
+              169
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Cruel",
+          "ilvl": 60,
+          "weight": 100,
+          "values": [
+            [
+              135,
+              154
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Bloodthirsty",
+          "ilvl": 46,
+          "weight": 200,
+          "values": [
+            [
+              110,
+              134
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Vicious",
+          "ilvl": 33,
+          "weight": 400,
+          "values": [
+            [
+              85,
+              109
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Wicked",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Serrated",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              50,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Heavy",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              49
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_localincreasedphysicaldamagepercentandaccuracyrating",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "type": "prefix",
+      "template": "#% increased Physical Damage, +# to Accuracy Rating",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Dictator's",
+          "ilvl": 81,
+          "weight": 100,
+          "values": [
+            [
+              75,
+              79
+            ],
+            [
+              175,
+              200
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Emperor's",
+          "ilvl": 70,
+          "weight": 200,
+          "values": [
+            [
+              65,
+              74
+            ],
+            [
+              150,
+              174
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Conqueror's",
+          "ilvl": 65,
+          "weight": 400,
+          "values": [
+            [
+              55,
+              64
+            ],
+            [
+              124,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Champion's",
+          "ilvl": 54,
+          "weight": 600,
+          "values": [
+            [
+              45,
+              54
+            ],
+            [
+              98,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Mercenary's",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              44
+            ],
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Reaver's",
+          "ilvl": 23,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ],
+            [
+              47,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Journeyman's",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              21,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Squire's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              16,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Projectile Skills",
+      "tags": [
+        "gem"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Sniper",
+          "ilvl": 81,
+          "weight": 100,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Marksman",
+          "ilvl": 55,
+          "weight": 250,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sharpshooter",
+          "ilvl": 36,
+          "weight": 500,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Fletcher",
+          "ilvl": 18,
+          "weight": 750,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_lifeleech",
+      "group": "LifeLeech",
+      "type": "suffix",
+      "template": "Leeches #% of Physical Damage as Life",
+      "tags": [
+        "life",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Vampire",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              9.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lamprey",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Remora",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Locust",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_manaleech",
+      "group": "ManaLeech",
+      "type": "suffix",
+      "template": "Leeches #% of Physical Damage as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Desperate",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Drought",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Arid",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Parched",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              5.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_lifegainedfromenemydeath",
+      "group": "LifeGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Life per enemy killed",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Legend",
+          "ilvl": 77,
+          "weight": 750,
+          "values": [
+            [
+              69,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Glory",
+          "ilvl": 66,
+          "weight": 750,
+          "values": [
+            [
+              54,
+              68
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Valour",
+          "ilvl": 55,
+          "weight": 750,
+          "values": [
+            [
+              41,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Vanquishing",
+          "ilvl": 44,
+          "weight": 750,
+          "values": [
+            [
+              29,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Conquest",
+          "ilvl": 33,
+          "weight": 750,
+          "values": [
+            [
+              19,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Triumph",
+          "ilvl": 22,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Victory",
+          "ilvl": 11,
+          "weight": 750,
+          "values": [
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_managainedfromenemydeath",
+      "group": "ManaGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Mana per enemy killed",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Assimilation",
+          "ilvl": 78,
+          "weight": 750,
+          "values": [
+            [
+              36,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Devouring",
+          "ilvl": 67,
+          "weight": 750,
+          "values": [
+            [
+              28,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Siphoning",
+          "ilvl": 56,
+          "weight": 750,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Consumption",
+          "ilvl": 45,
+          "weight": 750,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Enveloping",
+          "ilvl": 34,
+          "weight": 750,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Infusion",
+          "ilvl": 23,
+          "weight": 750,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Osmosis",
+          "ilvl": 12,
+          "weight": 750,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Absorption",
+          "ilvl": 1,
+          "weight": 750,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_lifegainpertarget",
+      "group": "LifeGainPerTarget",
+      "type": "suffix",
+      "template": "Grants # Life per Enemy Hit",
+      "tags": [
+        "life",
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nourishment",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Regrowth",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Restoration",
+          "ilvl": 20,
+          "weight": 1000,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rejuvenation",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_increasedattackspeed",
+      "group": "IncreasedAttackSpeed",
+      "type": "suffix",
+      "template": "#% increased Attack Speed",
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Acclaim",
+          "ilvl": 37,
+          "weight": 400,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Renown",
+          "ilvl": 30,
+          "weight": 500,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Mastery",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Ease",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Skill",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_increasedaccuracy",
+      "group": "IncreasedAccuracy",
+      "type": "prefix",
+      "template": "+# to Accuracy Rating",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Valkyrie's",
+          "ilvl": 82,
+          "weight": 100,
+          "values": [
+            [
+              551,
+              650
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Amazon's",
+          "ilvl": 76,
+          "weight": 200,
+          "values": [
+            [
+              451,
+              550
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Ranger's",
+          "ilvl": 67,
+          "weight": 300,
+          "values": [
+            [
+              347,
+              450
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Hunter's",
+          "ilvl": 58,
+          "weight": 600,
+          "values": [
+            [
+              237,
+              346
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Steady",
+          "ilvl": 48,
+          "weight": 600,
+          "values": [
+            [
+              168,
+              236
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Consistent",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              124,
+              167
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Deliberate",
+          "ilvl": 26,
+          "weight": 800,
+          "values": [
+            [
+              85,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Focused",
+          "ilvl": 18,
+          "weight": 800,
+          "values": [
+            [
+              61,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Reliable",
+          "ilvl": 13,
+          "weight": 800,
+          "values": [
+            [
+              33,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Precise",
+          "ilvl": 8,
+          "weight": 800,
+          "values": [
+            [
+              11,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unmaking",
+          "ilvl": 73,
+          "weight": 1,
+          "values": [
+            [
+              57,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ruin",
+          "ilvl": 59,
+          "weight": 1,
+          "values": [
+            [
+              47,
+              56
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Calamity",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              37,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Disaster",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Havoc",
+          "ilvl": 20,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Menace",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "+#% to Critical Damage Bonus",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Destruction",
+          "ilvl": 73,
+          "weight": 125,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ferocity",
+          "ilvl": 59,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fury",
+          "ilvl": 44,
+          "weight": 500,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rage",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Anger",
+          "ilvl": 21,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Ire",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_lightradiusandaccuracy",
+      "group": "LightRadiusAndAccuracy",
+      "type": "suffix",
+      "template": "+# to Accuracy Rating, #% increased Light Radius",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Radiance",
+          "ilvl": 30,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              60
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Light",
+          "ilvl": 15,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              40
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Shining",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              20
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_additionalammo",
+      "group": "AdditionalAmmo",
+      "type": "suffix",
+      "template": "Loads an additional bolt",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Shelling",
+          "ilvl": 55,
+          "weight": 250,
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_additionalammo_2",
+      "group": "AdditionalAmmo",
+      "type": "suffix",
+      "template": "Loads # additional bolts",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bursting",
+          "ilvl": 82,
+          "weight": 125,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_increasedweaponelementaldamagepercent",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Elemental Damage with Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Devastating",
+          "ilvl": 81,
+          "weight": 500,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Overpowering",
+          "ilvl": 60,
+          "weight": 500,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Unleashed",
+          "ilvl": 46,
+          "weight": 500,
+          "values": [
+            [
+              86,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Empowering",
+          "ilvl": 33,
+          "weight": 500,
+          "values": [
+            [
+              72,
+              85
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Infusing",
+          "ilvl": 16,
+          "weight": 500,
+          "values": [
+            [
+              48,
+              71
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Catalysing",
+          "ilvl": 4,
+          "weight": 500,
+          "values": [
+            [
+              34,
+              47
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_movementvelocitypenalty",
+      "group": "MovementVelocityPenalty",
+      "type": "suffix",
+      "template": "#% reduced Movement Speed Penalty from using Skills while moving",
+      "tags": [
+        "speed"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unencumbrance",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_ailmenteffect",
+      "group": "AilmentEffect",
+      "type": "suffix",
+      "template": "#% increased Magnitude of Damaging Ailments you inflict",
+      "tags": [
+        "ailment"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Degeneration",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Slow Demise",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_grenadecooldownuse",
+      "group": "GrenadeCooldownUse",
+      "type": "suffix",
+      "template": "Grenade Skills have +# Cooldown Uses",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ordnance",
+          "ilvl": 72,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Stockpiling",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "crossbows_prefix_grenadecooldownuse",
+      "group": "GrenadeCooldownUse",
+      "type": "prefix",
+      "template": "Grenade Skills have +# Cooldown Uses",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_grenadedamage",
+      "group": "GrenadeDamage",
+      "type": "prefix",
+      "template": "#% increased Grenade Damage, #% increased Skill Effect Duration for Grenade Skills",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              101,
+              121
+            ],
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_fireresistancepenetration",
+      "group": "FireResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Fire Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_projectiledamage",
+      "group": "ProjectileDamage",
+      "type": "prefix",
+      "template": "Projectiles deal #% increased Damage with Hits against Enemies within 2m",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              85,
+              109
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_coldresistancepenetration",
+      "group": "ColdResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Cold Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_grenadeadditionaldetonationchance",
+      "group": "GrenadeAdditionalDetonationChance",
+      "type": "suffix",
+      "template": "Grenades have #% chance to activate a second time",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_spiritreservationefficiency",
+      "group": "SpiritReservationEfficiency",
+      "type": "suffix",
+      "template": "#% increased Spirit Reservation Efficiency of Skills",
+      "tags": [
+        "spirit",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_manacostefficiency",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Cost Efficiency of Attacks",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_crossbowreloadspeed",
+      "group": "CrossbowReloadSpeed",
+      "type": "suffix",
+      "template": "#% increased Reload speed",
+      "tags": [
+        "attack",
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_crossbowreloadspeed_2",
+      "group": "CrossbowReloadSpeed",
+      "type": "suffix",
+      "template": "#% chance when you Reload a Crossbow to be immediate",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "Projectiles have #% increased Critical Damage Bonus against Enemies within 2m",
+      "tags": [
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              38
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_chain",
+      "group": "Chain",
+      "type": "suffix",
+      "template": "Attacks Chain # additional times",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_suffix_lifecost",
+      "group": "LifeCost",
+      "type": "suffix",
+      "template": "#% of Skill Mana Costs Converted to Life Costs",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_lightningresistancepenetration",
+      "group": "LightningResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Lightning Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossbows_prefix_additionalballistatotem",
+      "group": "AdditionalBallistaTotem",
+      "type": "prefix",
+      "template": "+# to Ballista Totem Limit",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Crossbow"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

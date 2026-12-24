@@ -1,0 +1,3311 @@
+{
+  "subClass": "Buckler",
+  "category": "offhand",
+  "bases": [
+    {
+      "id": "leather_buckler",
+      "name": "Leather Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "10"
+      },
+      "poe2dbSlug": "Leather_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "wooden_buckler",
+      "name": "Wooden Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "18"
+      },
+      "poe2dbSlug": "Wooden_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "plated_buckler",
+      "name": "Plated Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "31"
+      },
+      "poe2dbSlug": "Plated_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "iron_buckler",
+      "name": "Iron Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "42"
+      },
+      "poe2dbSlug": "Iron_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ridged_buckler",
+      "name": "Ridged Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 22,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "55"
+      },
+      "poe2dbSlug": "Ridged_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "spiked_buckler",
+      "name": "Spiked Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "64"
+      },
+      "poe2dbSlug": "Spiked_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ringed_buckler",
+      "name": "Ringed Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "79"
+      },
+      "poe2dbSlug": "Ringed_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "edged_buckler",
+      "name": "Edged Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 39,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "92"
+      },
+      "poe2dbSlug": "Edged_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "laminate_buckler",
+      "name": "Laminate Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "105"
+      },
+      "poe2dbSlug": "Laminate_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "pearl_buckler",
+      "name": "Pearl Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "116"
+      },
+      "poe2dbSlug": "Pearl_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ornate_buckler",
+      "name": "Ornate Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "124"
+      },
+      "poe2dbSlug": "Ornate_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "array_buckler",
+      "name": "Array Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "135"
+      },
+      "poe2dbSlug": "Array_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "aegis_buckler",
+      "name": "Aegis Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "139"
+      },
+      "poe2dbSlug": "Aegis_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "oak_buckler",
+      "name": "Oak Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "105"
+      },
+      "poe2dbSlug": "Oak_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "painted_buckler",
+      "name": "Painted Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "111"
+      },
+      "poe2dbSlug": "Painted_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "coiled_buckler",
+      "name": "Coiled Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "118"
+      },
+      "poe2dbSlug": "Coiled_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "spikeward_buckler",
+      "name": "Spikeward Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "124"
+      },
+      "poe2dbSlug": "Spikeward_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "jingling_buckler",
+      "name": "Jingling Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "135"
+      },
+      "poe2dbSlug": "Jingling_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bladeguard_buckler",
+      "name": "Bladeguard Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "139"
+      },
+      "poe2dbSlug": "Bladeguard_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "gutspike_buckler",
+      "name": "Gutspike Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "163"
+      },
+      "poe2dbSlug": "Gutspike_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ancient_buckler",
+      "name": "Ancient Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "178"
+      },
+      "poe2dbSlug": "Ancient_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "desert_buckler",
+      "name": "Desert Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "192"
+      },
+      "poe2dbSlug": "Desert_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler09.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_leather_buckler",
+      "name": "Runeforged Leather Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "10",
+        "Runic Ward": "10"
+      },
+      "poe2dbSlug": "Runeforged_Leather_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_wooden_buckler",
+      "name": "Runeforged Wooden Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "18",
+        "Runic Ward": "11"
+      },
+      "poe2dbSlug": "Runeforged_Wooden_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_plated_buckler",
+      "name": "Runeforged Plated Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "31",
+        "Runic Ward": "14"
+      },
+      "poe2dbSlug": "Runeforged_Plated_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_iron_buckler",
+      "name": "Runeforged Iron Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "42",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Iron_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_ridged_buckler",
+      "name": "Runeforged Ridged Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 22,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "55",
+        "Runic Ward": "21"
+      },
+      "poe2dbSlug": "Runeforged_Ridged_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_spiked_buckler",
+      "name": "Runeforged Spiked Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 26,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "64",
+        "Runic Ward": "20"
+      },
+      "poe2dbSlug": "Runeforged_Spiked_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_ringed_buckler",
+      "name": "Runeforged Ringed Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "79",
+        "Runic Ward": "24"
+      },
+      "poe2dbSlug": "Runeforged_Ringed_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_edged_buckler",
+      "name": "Runeforged Edged Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 39,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "92",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runeforged_Edged_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_laminate_buckler",
+      "name": "Runeforged Laminate Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "105",
+        "Runic Ward": "29"
+      },
+      "poe2dbSlug": "Runeforged_Laminate_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_pearl_buckler",
+      "name": "Runeforged Pearl Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 50,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "116",
+        "Runic Ward": "29"
+      },
+      "poe2dbSlug": "Runeforged_Pearl_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_ornate_buckler",
+      "name": "Runeforged Ornate Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "124",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runeforged_Ornate_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_array_buckler",
+      "name": "Runeforged Array Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "122",
+        "Runic Ward": "52"
+      },
+      "poe2dbSlug": "Runeforged_Array_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_aegis_buckler",
+      "name": "Runeforged Aegis Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "111",
+        "Runic Ward": "67"
+      },
+      "poe2dbSlug": "Runeforged_Aegis_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler13.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_spikeward_buckler",
+      "name": "Runeforged Spikeward Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "104",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Spikeward_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_jingling_buckler",
+      "name": "Runeforged Jingling Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "124",
+        "Runic Ward": "32"
+      },
+      "poe2dbSlug": "Runeforged_Jingling_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_bladeguard_buckler",
+      "name": "Runeforged Bladeguard Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "111",
+        "Runic Ward": "47"
+      },
+      "poe2dbSlug": "Runeforged_Bladeguard_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_gutspike_buckler",
+      "name": "Runeforged Gutspike Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "114",
+        "Runic Ward": "85"
+      },
+      "poe2dbSlug": "Runeforged_Gutspike_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_ancient_buckler",
+      "name": "Runeforged Ancient Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "155",
+        "Runic Ward": "35"
+      },
+      "poe2dbSlug": "Runeforged_Ancient_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_desert_buckler",
+      "name": "Runeforged Desert Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "87",
+        "Runic Ward": "134"
+      },
+      "poe2dbSlug": "Runeforged_Desert_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler09.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_leather_buckler",
+      "name": "Runemastered Leather Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "108",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runemastered_Leather_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_wooden_buckler",
+      "name": "Runemastered Wooden Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "90",
+        "Runic Ward": "18"
+      },
+      "poe2dbSlug": "Runemastered_Wooden_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_plated_buckler",
+      "name": "Runemastered Plated Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "67",
+        "Runic Ward": "23"
+      },
+      "poe2dbSlug": "Runemastered_Plated_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_iron_buckler",
+      "name": "Runemastered Iron Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "45",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runemastered_Iron_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_ridged_buckler",
+      "name": "Runemastered Ridged Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "66",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runemastered_Ridged_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_spiked_buckler",
+      "name": "Runemastered Spiked Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "61",
+        "Runic Ward": "33"
+      },
+      "poe2dbSlug": "Runemastered_Spiked_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_ornate_buckler",
+      "name": "Runemastered Ornate Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "114",
+        "Runic Ward": "12"
+      },
+      "poe2dbSlug": "Runemastered_Ornate_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_array_buckler",
+      "name": "Runemastered Array Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 60,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Block chance": "20%",
+        "Evasion Rating": "103",
+        "Runic Ward": "33"
+      },
+      "poe2dbSlug": "Runemastered_Array_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler12.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_laminate_buckler",
+      "name": "Runemastered Laminate Buckler",
+      "category": "offhand",
+      "subClass": "Buckler",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Evasion Rating": "30",
+        "Runic Ward": "100"
+      },
+      "poe2dbSlug": "Runemastered_Laminate_Buckler",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler09.webp",
+      "isEndgame": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "bucklers_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 250,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 250,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 250,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 250,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_prefix_increasedlife",
+      "group": "IncreasedLife",
+      "type": "prefix",
+      "template": "+# to maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vigorous",
+          "ilvl": 70,
+          "weight": 1000,
+          "values": [
+            [
+              180,
+              199
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Fecund",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              160,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Athlete's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              140,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Virile",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Rotund",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Robust",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Stout",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Stalwart",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Sanguine",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Healthy",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 11,
+          "name": "Hale",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_prefix_baselocaldefences",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Lissome",
+          "ilvl": 75,
+          "weight": 1000,
+          "values": [
+            [
+              235,
+              261
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Adroit",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              208,
+              234
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Elusory",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              177,
+              207
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Vaporous",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              147,
+              176
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Phased",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              117,
+              146
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Blurred",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              88,
+              116
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Fleet",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              67,
+              87
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Acrobat's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              47,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Dancer's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              19,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Agile",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_prefix_defencespercent",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Illusion's",
+          "ilvl": 75,
+          "weight": 1000,
+          "values": [
+            [
+              101,
+              110
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Mirage's",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Nightmare's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Phantasm's",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Wraith's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Spectre's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Ghost's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Shade's",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_prefix_defencespercentandstunthreshold",
+      "group": "DefencesPercentAndStunThreshold",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating, +# to Stun Threshold",
+      "tags": [
+        "evasion",
+        "defence"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Hummingbird's",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              95,
+              136
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Dragonfly's",
+          "ilvl": 63,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              64,
+              94
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Wasp's",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              41,
+              63
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Butterfly's",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              25,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Moth's",
+          "ilvl": 19,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              14,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Mosquito's",
+          "ilvl": 10,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 800,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 800,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 800,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 800,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 800,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_stunthreshold",
+      "group": "StunThreshold",
+      "type": "suffix",
+      "template": "+# to Stun Threshold",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Obsidian Skin",
+          "ilvl": 72,
+          "weight": 800,
+          "values": [
+            [
+              254,
+              304
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Corundum Skin",
+          "ilvl": 63,
+          "weight": 800,
+          "values": [
+            [
+              207,
+              253
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Adamantite Skin",
+          "ilvl": 54,
+          "weight": 800,
+          "values": [
+            [
+              164,
+              206
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Platinum Skin",
+          "ilvl": 45,
+          "weight": 800,
+          "values": [
+            [
+              125,
+              163
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Granite Skin",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              98,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Steel Skin",
+          "ilvl": 29,
+          "weight": 800,
+          "values": [
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Iron Skin",
+          "ilvl": 22,
+          "weight": 800,
+          "values": [
+            [
+              50,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Stone Skin",
+          "ilvl": 15,
+          "weight": 800,
+          "values": [
+            [
+              30,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of Reinforced Skin",
+          "ilvl": 8,
+          "weight": 800,
+          "values": [
+            [
+              12,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "of Thick Skin",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              6,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_prefix_thorns",
+      "group": "Thorns",
+      "type": "prefix",
+      "template": "# to # Physical Thorns damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Jagged",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              101,
+              151
+            ],
+            [
+              152,
+              220
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Edged",
+          "ilvl": 63,
+          "weight": 1000,
+          "values": [
+            [
+              64,
+              97
+            ],
+            [
+              98,
+              145
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Spiked",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              60
+            ],
+            [
+              61,
+              92
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Pointed",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              24,
+              35
+            ],
+            [
+              36,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Barbed",
+          "ilvl": 19,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              16
+            ],
+            [
+              17,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Spiny",
+          "ilvl": 10,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Thorny",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_prefix_increasedshieldblockpercentage",
+      "group": "IncreasedShieldBlockPercentage",
+      "type": "prefix",
+      "template": "#% increased Block chance",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Adamant",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Unrelenting",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Steadfast",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_maximumfireresist",
+      "group": "MaximumFireResist",
+      "type": "suffix",
+      "template": "+#% to Maximum Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Solar Storm",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Molten Core",
+          "ilvl": 75,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Bushfire",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_maximumcoldresist",
+      "group": "MaximumColdResist",
+      "type": "suffix",
+      "template": "+#% to Maximum Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Mammoth",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Tundra",
+          "ilvl": 75,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Furs",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_maximumlightningresistance",
+      "group": "MaximumLightningResistance",
+      "type": "suffix",
+      "template": "+#% to Maximum Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Lightning Rod",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Shockproofing",
+          "ilvl": 75,
+          "weight": 250,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Impedance",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_maximumchaosresistance",
+      "group": "MaximumChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Maximum Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Harmony",
+          "ilvl": 81,
+          "weight": 125,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Concord",
+          "ilvl": 75,
+          "weight": 125,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Regularity",
+          "ilvl": 68,
+          "weight": 125,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_maximumresistances",
+      "group": "MaximumResistances",
+      "type": "suffix",
+      "template": "+#% to all Maximum Elemental Resistances",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Everlasting",
+          "ilvl": 81,
+          "weight": 125,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Deathless",
+          "ilvl": 75,
+          "weight": 125,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_evasionappliestodeflection",
+      "group": "EvasionAppliesToDeflection",
+      "type": "suffix",
+      "template": "Gain Deflection Rating equal to #% of Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Warping",
+          "ilvl": 81,
+          "weight": 1000,
+          "values": [
+            [
+              24,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Flexure",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Diversion",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Curvation",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Bending",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Deflecting",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "bucklers_suffix_maximumresistances",
+      "group": "MaximumResistances",
+      "type": "suffix",
+      "template": "+#% to all maximum Resistances",
+      "tags": [
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_reducedcurseeffect",
+      "group": "ReducedCurseEffect",
+      "type": "suffix",
+      "template": "#% reduced effect of Curses on you",
+      "tags": [
+        "caster",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_gainmanaonblock",
+      "group": "GainManaOnBlock",
+      "type": "suffix",
+      "template": "# Mana gained when you Block",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_percentdamagegoestomana",
+      "group": "PercentDamageGoesToMana",
+      "type": "suffix",
+      "template": "#% of Damage taken Recouped as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_parrieddebuff",
+      "group": "ParriedDebuff",
+      "type": "suffix",
+      "template": "#% increased Parried Debuff Duration",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_parrieddebuff_2",
+      "group": "ParriedDebuff",
+      "type": "suffix",
+      "template": "#% increased Parried Debuff Magnitude",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_maximumblockchance",
+      "group": "MaximumBlockChance",
+      "type": "suffix",
+      "template": "+#% to maximum Block chance",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_chancetotakecriticalstrike",
+      "group": "ChanceToTakeCriticalStrike",
+      "type": "suffix",
+      "template": "Hits have #% reduced Critical Hit Chance against you",
+      "tags": [
+        "critical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bucklers_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Buckler"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6377 @@
+{
+  "subClass": "Boots",
+  "category": "armour",
+  "bases": [
+    {
+      "id": "golden_caligae",
+      "name": "Golden Caligae",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 12,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "+#% to all Elemental Resistances",
+        "values": [
+          [
+            8,
+            16
+          ]
+        ],
+        "tags": [
+          "elemental"
+        ]
+      },
+      "stats": {},
+      "poe2dbSlug": "Golden_Caligae",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/DemigodsStride.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "rough_greaves",
+      "name": "Rough Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "22"
+      },
+      "poe2dbSlug": "Rough_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "iron_greaves",
+      "name": "Iron Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "57"
+      },
+      "poe2dbSlug": "Iron_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bronze_greaves",
+      "name": "Bronze Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "74"
+      },
+      "poe2dbSlug": "Bronze_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "trimmed_greaves",
+      "name": "Trimmed Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 27,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "112"
+      },
+      "poe2dbSlug": "Trimmed_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "stone_greaves",
+      "name": "Stone Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "133"
+      },
+      "poe2dbSlug": "Stone_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "reefsteel_greaves",
+      "name": "Reefsteel Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "174"
+      },
+      "poe2dbSlug": "Reefsteel_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "monument_greaves",
+      "name": "Monument Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "206"
+      },
+      "poe2dbSlug": "Monument_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "totemic_greaves",
+      "name": "Totemic Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "230"
+      },
+      "poe2dbSlug": "Totemic_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "rawhide_boots",
+      "name": "Rawhide Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "15"
+      },
+      "poe2dbSlug": "Rawhide_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "laced_boots",
+      "name": "Laced Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "47"
+      },
+      "poe2dbSlug": "Laced_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "embossed_boots",
+      "name": "Embossed Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "63"
+      },
+      "poe2dbSlug": "Embossed_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "studded_boots",
+      "name": "Studded Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "102"
+      },
+      "poe2dbSlug": "Studded_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "lizardscale_boots",
+      "name": "Lizardscale Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "118"
+      },
+      "poe2dbSlug": "Lizardscale_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "flared_boots",
+      "name": "Flared Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "157"
+      },
+      "poe2dbSlug": "Flared_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "leatherplate_boots",
+      "name": "Leatherplate Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "186"
+      },
+      "poe2dbSlug": "Leatherplate_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "embroidered_boots",
+      "name": "Embroidered Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "209"
+      },
+      "poe2dbSlug": "Embroidered_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "featherweight_boots",
+      "name": "Featherweight Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {},
+      "poe2dbSlug": "Featherweight_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "straw_sandals",
+      "name": "Straw Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "14"
+      },
+      "poe2dbSlug": "Straw_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "wrapped_sandals",
+      "name": "Wrapped Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "22"
+      },
+      "poe2dbSlug": "Wrapped_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "lattice_sandals",
+      "name": "Lattice Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "27"
+      },
+      "poe2dbSlug": "Lattice_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "silk_slippers",
+      "name": "Silk Slippers",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 27,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "36"
+      },
+      "poe2dbSlug": "Silk_Slippers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "feathered_sandals",
+      "name": "Feathered Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "41"
+      },
+      "poe2dbSlug": "Feathered_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "flax_sandals",
+      "name": "Flax Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "51"
+      },
+      "poe2dbSlug": "Flax_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "studded_sandals",
+      "name": "Studded Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "58"
+      },
+      "poe2dbSlug": "Studded_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "elaborate_sandals",
+      "name": "Elaborate Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "64"
+      },
+      "poe2dbSlug": "Elaborate_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "mail_sabatons",
+      "name": "Mail Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 6,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "22",
+        "Evasion Rating": "17"
+      },
+      "poe2dbSlug": "Mail_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "braced_sabatons",
+      "name": "Braced Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "41",
+        "Evasion Rating": "35"
+      },
+      "poe2dbSlug": "Braced_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "stacked_sabatons",
+      "name": "Stacked Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "73",
+        "Evasion Rating": "65"
+      },
+      "poe2dbSlug": "Stacked_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "covered_sabatons",
+      "name": "Covered Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "96",
+        "Evasion Rating": "86"
+      },
+      "poe2dbSlug": "Covered_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "flexile_sabatons",
+      "name": "Flexile Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "113",
+        "Evasion Rating": "102"
+      },
+      "poe2dbSlug": "Flexile_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bold_sabatons",
+      "name": "Bold Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "126",
+        "Evasion Rating": "115"
+      },
+      "poe2dbSlug": "Bold_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "padded_leggings",
+      "name": "Padded Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "20",
+        "Energy Shield": "10"
+      },
+      "poe2dbSlug": "Padded_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "secured_leggings",
+      "name": "Secured Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "41",
+        "Energy Shield": "15"
+      },
+      "poe2dbSlug": "Secured_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "pelt_leggings",
+      "name": "Pelt Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "73",
+        "Energy Shield": "22"
+      },
+      "poe2dbSlug": "Pelt_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "weaver_leggings",
+      "name": "Weaver Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "96",
+        "Energy Shield": "28"
+      },
+      "poe2dbSlug": "Weaver_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "gilt_leggings",
+      "name": "Gilt Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "113",
+        "Energy Shield": "32"
+      },
+      "poe2dbSlug": "Gilt_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "pious_leggings",
+      "name": "Pious Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "126",
+        "Energy Shield": "35"
+      },
+      "poe2dbSlug": "Pious_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ancient_leggings",
+      "name": "Ancient Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "134",
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Ancient_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "frayed_shoes",
+      "name": "Frayed Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "15",
+        "Energy Shield": "10"
+      },
+      "poe2dbSlug": "Frayed_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "threaded_shoes",
+      "name": "Threaded Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "35",
+        "Energy Shield": "15"
+      },
+      "poe2dbSlug": "Threaded_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "hunting_shoes",
+      "name": "Hunting Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "65",
+        "Energy Shield": "22"
+      },
+      "poe2dbSlug": "Hunting_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "steelpoint_shoes",
+      "name": "Steelpoint Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "86",
+        "Energy Shield": "28"
+      },
+      "poe2dbSlug": "Steelpoint_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "velour_shoes",
+      "name": "Velour Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "102",
+        "Energy Shield": "32"
+      },
+      "poe2dbSlug": "Velour_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bladed_shoes",
+      "name": "Bladed Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "115",
+        "Energy Shield": "35"
+      },
+      "poe2dbSlug": "Bladed_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "grand_cuisses",
+      "name": "Grand Cuisses",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "89",
+        "Evasion Rating": "81",
+        "Energy Shield": "25"
+      },
+      "poe2dbSlug": "Grand_Cuisses",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "golden_greaves",
+      "name": "Golden Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {},
+      "poe2dbSlug": "Golden_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "plated_greaves",
+      "name": "Plated Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "174"
+      },
+      "poe2dbSlug": "Plated_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "lionheart_greaves",
+      "name": "Lionheart Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "195"
+      },
+      "poe2dbSlug": "Lionheart_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "elegant_greaves",
+      "name": "Elegant Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "206"
+      },
+      "poe2dbSlug": "Elegant_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "carved_greaves",
+      "name": "Carved Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "223"
+      },
+      "poe2dbSlug": "Carved_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bound_boots",
+      "name": "Bound Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "157"
+      },
+      "poe2dbSlug": "Bound_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "sleek_boots",
+      "name": "Sleek Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "177"
+      },
+      "poe2dbSlug": "Sleek_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "serpentscale_boots",
+      "name": "Serpentscale Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "203"
+      },
+      "poe2dbSlug": "Serpentscale_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "laced_sandals",
+      "name": "Laced Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "51"
+      },
+      "poe2dbSlug": "Laced_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bangled_sandals",
+      "name": "Bangled Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "56"
+      },
+      "poe2dbSlug": "Bangled_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "elegant_slippers",
+      "name": "Elegant Slippers",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "58"
+      },
+      "poe2dbSlug": "Elegant_Slippers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "dunerunner_sandals",
+      "name": "Dunerunner Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "63"
+      },
+      "poe2dbSlug": "Dunerunner_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "soldiering_sabatons",
+      "name": "Soldiering Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "96",
+        "Evasion Rating": "86"
+      },
+      "poe2dbSlug": "Soldiering_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "goldwork_sabatons",
+      "name": "Goldwork Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "107",
+        "Evasion Rating": "97"
+      },
+      "poe2dbSlug": "Goldwork_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bastion_sabatons",
+      "name": "Bastion Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "123",
+        "Evasion Rating": "111"
+      },
+      "poe2dbSlug": "Bastion_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "adherent_leggings",
+      "name": "Adherent Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "96",
+        "Energy Shield": "28"
+      },
+      "poe2dbSlug": "Adherent_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bound_leggings",
+      "name": "Bound Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "107",
+        "Energy Shield": "31"
+      },
+      "poe2dbSlug": "Bound_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "shamanistic_leggings",
+      "name": "Shamanistic Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "123",
+        "Energy Shield": "34"
+      },
+      "poe2dbSlug": "Shamanistic_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "wayfarer_shoes",
+      "name": "Wayfarer Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "86",
+        "Energy Shield": "28"
+      },
+      "poe2dbSlug": "Wayfarer_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "silverbuckled_shoes",
+      "name": "Silverbuckled Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 51,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "97",
+        "Energy Shield": "31"
+      },
+      "poe2dbSlug": "Silverbuckled_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "treerunner_shoes",
+      "name": "Treerunner Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "111",
+        "Energy Shield": "34"
+      },
+      "poe2dbSlug": "Treerunner_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bulwark_greaves",
+      "name": "Bulwark Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "244"
+      },
+      "poe2dbSlug": "Bulwark_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ornate_greaves",
+      "name": "Ornate Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "256"
+      },
+      "poe2dbSlug": "Ornate_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "vaal_greaves",
+      "name": "Vaal Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "268"
+      },
+      "poe2dbSlug": "Vaal_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "tasalian_greaves",
+      "name": "Tasalian Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "280"
+      },
+      "poe2dbSlug": "Tasalian_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "cinched_boots",
+      "name": "Cinched Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "222"
+      },
+      "poe2dbSlug": "Cinched_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "cavalry_boots",
+      "name": "Cavalry Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "233"
+      },
+      "poe2dbSlug": "Cavalry_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "dragonscale_boots",
+      "name": "Dragonscale Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "244"
+      },
+      "poe2dbSlug": "Dragonscale_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "drakeskin_boots",
+      "name": "Drakeskin Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "255"
+      },
+      "poe2dbSlug": "Drakeskin_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "bound_sandals",
+      "name": "Bound Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "68"
+      },
+      "poe2dbSlug": "Bound_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "luxurious_slippers",
+      "name": "Luxurious Slippers",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "73"
+      },
+      "poe2dbSlug": "Luxurious_Slippers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "sandsworn_sandals",
+      "name": "Sandsworn Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "78"
+      },
+      "poe2dbSlug": "Sandsworn_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "sekhema_sandals",
+      "name": "Sekhema Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "83"
+      },
+      "poe2dbSlug": "Sekhema_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "veteran_sabatons",
+      "name": "Veteran Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "134",
+        "Evasion Rating": "122"
+      },
+      "poe2dbSlug": "Veteran_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "noble_sabatons",
+      "name": "Noble Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "141",
+        "Evasion Rating": "128"
+      },
+      "poe2dbSlug": "Noble_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "fortress_sabatons",
+      "name": "Fortress Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "147",
+        "Evasion Rating": "134"
+      },
+      "poe2dbSlug": "Fortress_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "blacksteel_sabatons",
+      "name": "Blacksteel Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "154",
+        "Evasion Rating": "140"
+      },
+      "poe2dbSlug": "Blacksteel_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "faithful_leggings",
+      "name": "Faithful Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "134",
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Faithful_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "apostle_leggings",
+      "name": "Apostle Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "134",
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Apostle_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "warlock_leggings",
+      "name": "Warlock Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "134",
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Warlock_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "cryptic_leggings",
+      "name": "Cryptic Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "134",
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Cryptic_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "wanderer_shoes",
+      "name": "Wanderer Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "122",
+        "Energy Shield": "37"
+      },
+      "poe2dbSlug": "Wanderer_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "charmed_shoes",
+      "name": "Charmed Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "128",
+        "Energy Shield": "39"
+      },
+      "poe2dbSlug": "Charmed_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "quickslip_shoes",
+      "name": "Quickslip Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "134",
+        "Energy Shield": "41"
+      },
+      "poe2dbSlug": "Quickslip_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "daggerfoot_shoes",
+      "name": "Daggerfoot Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "140",
+        "Energy Shield": "43"
+      },
+      "poe2dbSlug": "Daggerfoot_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_rough_greaves",
+      "name": "Runeforged Rough Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "22",
+        "Runic Ward": "14"
+      },
+      "poe2dbSlug": "Runeforged_Rough_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_iron_greaves",
+      "name": "Runeforged Iron Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "57",
+        "Runic Ward": "21"
+      },
+      "poe2dbSlug": "Runeforged_Iron_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_bronze_greaves",
+      "name": "Runeforged Bronze Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "74",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Bronze_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_trimmed_greaves",
+      "name": "Runeforged Trimmed Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 27,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "112",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runeforged_Trimmed_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_stone_greaves",
+      "name": "Runeforged Stone Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "133",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runeforged_Stone_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_reefsteel_greaves",
+      "name": "Runeforged Reefsteel Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "174",
+        "Runic Ward": "39"
+      },
+      "poe2dbSlug": "Runeforged_Reefsteel_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_monument_greaves",
+      "name": "Runeforged Monument Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "206",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runeforged_Monument_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_totemic_greaves",
+      "name": "Runeforged Totemic Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "207",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runeforged_Totemic_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_rawhide_boots",
+      "name": "Runeforged Rawhide Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "15",
+        "Runic Ward": "14"
+      },
+      "poe2dbSlug": "Runeforged_Rawhide_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_laced_boots",
+      "name": "Runeforged Laced Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "47",
+        "Runic Ward": "21"
+      },
+      "poe2dbSlug": "Runeforged_Laced_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_embossed_boots",
+      "name": "Runeforged Embossed Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "63",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Embossed_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_studded_boots",
+      "name": "Runeforged Studded Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 28,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "102",
+        "Runic Ward": "32"
+      },
+      "poe2dbSlug": "Runeforged_Studded_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_lizardscale_boots",
+      "name": "Runeforged Lizardscale Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "118",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runeforged_Lizardscale_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_flared_boots",
+      "name": "Runeforged Flared Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "157",
+        "Runic Ward": "39"
+      },
+      "poe2dbSlug": "Runeforged_Flared_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_leatherplate_boots",
+      "name": "Runeforged Leatherplate Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "186",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runeforged_Leatherplate_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_embroidered_boots",
+      "name": "Runeforged Embroidered Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "188",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runeforged_Embroidered_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_straw_sandals",
+      "name": "Runeforged Straw Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "14",
+        "Runic Ward": "14"
+      },
+      "poe2dbSlug": "Runeforged_Straw_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_wrapped_sandals",
+      "name": "Runeforged Wrapped Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 11,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "22",
+        "Runic Ward": "21"
+      },
+      "poe2dbSlug": "Runeforged_Wrapped_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_lattice_sandals",
+      "name": "Runeforged Lattice Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "27",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Lattice_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_silk_slippers",
+      "name": "Runeforged Silk Slippers",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 27,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "36",
+        "Runic Ward": "31"
+      },
+      "poe2dbSlug": "Runeforged_Silk_Slippers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_feathered_sandals",
+      "name": "Runeforged Feathered Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "41",
+        "Runic Ward": "36"
+      },
+      "poe2dbSlug": "Runeforged_Feathered_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_flax_sandals",
+      "name": "Runeforged Flax Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "51",
+        "Runic Ward": "39"
+      },
+      "poe2dbSlug": "Runeforged_Flax_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_studded_sandals",
+      "name": "Runeforged Studded Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "58",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runeforged_Studded_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_elaborate_sandals",
+      "name": "Runeforged Elaborate Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "58",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runeforged_Elaborate_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt08.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_mail_sabatons",
+      "name": "Runeforged Mail Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 6,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "22",
+        "Evasion Rating": "17",
+        "Runic Ward": "18"
+      },
+      "poe2dbSlug": "Runeforged_Mail_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_braced_sabatons",
+      "name": "Runeforged Braced Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "41",
+        "Evasion Rating": "35",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Braced_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_stacked_sabatons",
+      "name": "Runeforged Stacked Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "73",
+        "Evasion Rating": "65",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runeforged_Stacked_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_covered_sabatons",
+      "name": "Runeforged Covered Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "96",
+        "Evasion Rating": "86",
+        "Runic Ward": "39"
+      },
+      "poe2dbSlug": "Runeforged_Covered_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_flexile_sabatons",
+      "name": "Runeforged Flexile Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "113",
+        "Evasion Rating": "102",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runeforged_Flexile_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_bold_sabatons",
+      "name": "Runeforged Bold Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "114",
+        "Evasion Rating": "103",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runeforged_Bold_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_padded_leggings",
+      "name": "Runeforged Padded Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "20",
+        "Energy Shield": "10",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Padded_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_secured_leggings",
+      "name": "Runeforged Secured Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "41",
+        "Energy Shield": "15",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Secured_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_pelt_leggings",
+      "name": "Runeforged Pelt Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "73",
+        "Energy Shield": "22",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runeforged_Pelt_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_weaver_leggings",
+      "name": "Runeforged Weaver Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "96",
+        "Energy Shield": "28",
+        "Runic Ward": "39"
+      },
+      "poe2dbSlug": "Runeforged_Weaver_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_gilt_leggings",
+      "name": "Runeforged Gilt Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "113",
+        "Energy Shield": "32",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runeforged_Gilt_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_pious_leggings",
+      "name": "Runeforged Pious Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "114",
+        "Energy Shield": "32",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runeforged_Pious_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_frayed_shoes",
+      "name": "Runeforged Frayed Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 5,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "15",
+        "Energy Shield": "10",
+        "Runic Ward": "17"
+      },
+      "poe2dbSlug": "Runeforged_Frayed_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_threaded_shoes",
+      "name": "Runeforged Threaded Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 16,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "35",
+        "Energy Shield": "15",
+        "Runic Ward": "26"
+      },
+      "poe2dbSlug": "Runeforged_Threaded_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_hunting_shoes",
+      "name": "Runeforged Hunting Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 33,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "65",
+        "Energy Shield": "22",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runeforged_Hunting_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_steelpoint_shoes",
+      "name": "Runeforged Steelpoint Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 45,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "86",
+        "Energy Shield": "28",
+        "Runic Ward": "39"
+      },
+      "poe2dbSlug": "Runeforged_Steelpoint_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_velour_shoes",
+      "name": "Runeforged Velour Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "102",
+        "Energy Shield": "32",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runeforged_Velour_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_bladed_shoes",
+      "name": "Runeforged Bladed Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 61,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "103",
+        "Energy Shield": "32",
+        "Runic Ward": "70"
+      },
+      "poe2dbSlug": "Runeforged_Bladed_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_elegant_greaves",
+      "name": "Runeforged Elegant Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "189",
+        "Runic Ward": "45"
+      },
+      "poe2dbSlug": "Runeforged_Elegant_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_carved_greaves",
+      "name": "Runeforged Carved Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "178",
+        "Runic Ward": "78"
+      },
+      "poe2dbSlug": "Runeforged_Carved_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_serpentscale_boots",
+      "name": "Runeforged Serpentscale Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "170",
+        "Runic Ward": "68"
+      },
+      "poe2dbSlug": "Runeforged_Serpentscale_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_elegant_slippers",
+      "name": "Runeforged Elegant Slippers",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 54,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "51",
+        "Runic Ward": "54"
+      },
+      "poe2dbSlug": "Runeforged_Elegant_Slippers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_dunerunner_sandals",
+      "name": "Runeforged Dunerunner Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "58",
+        "Runic Ward": "49"
+      },
+      "poe2dbSlug": "Runeforged_Dunerunner_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_bastion_sabatons",
+      "name": "Runeforged Bastion Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "118",
+        "Evasion Rating": "107",
+        "Runic Ward": "39"
+      },
+      "poe2dbSlug": "Runeforged_Bastion_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_shamanistic_leggings",
+      "name": "Runeforged Shamanistic Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "113",
+        "Energy Shield": "32",
+        "Runic Ward": "49"
+      },
+      "poe2dbSlug": "Runeforged_Shamanistic_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_treerunner_shoes",
+      "name": "Runeforged Treerunner Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 59,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "98",
+        "Energy Shield": "30",
+        "Runic Ward": "58"
+      },
+      "poe2dbSlug": "Runeforged_Treerunner_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runeforged_grand_cuisses",
+      "name": "Runeforged Grand Cuisses",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "67",
+        "Evasion Rating": "61",
+        "Energy Shield": "19",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runeforged_Grand_Cuisses",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_bulwark_greaves",
+      "name": "Runeforged Bulwark Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "229",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Bulwark_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_ornate_greaves",
+      "name": "Runeforged Ornate Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "161",
+        "Runic Ward": "116"
+      },
+      "poe2dbSlug": "Runeforged_Ornate_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_vaal_greaves",
+      "name": "Runeforged Vaal Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "253",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Vaal_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_tasalian_greaves",
+      "name": "Runeforged Tasalian Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "127",
+        "Runic Ward": "180"
+      },
+      "poe2dbSlug": "Runeforged_Tasalian_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_cinched_boots",
+      "name": "Runeforged Cinched Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "209",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Cinched_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_cavalry_boots",
+      "name": "Runeforged Cavalry Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "146",
+        "Runic Ward": "116"
+      },
+      "poe2dbSlug": "Runeforged_Cavalry_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_dragonscale_boots",
+      "name": "Runeforged Dragonscale Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "222",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runeforged_Dragonscale_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_drakeskin_boots",
+      "name": "Runeforged Drakeskin Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "124",
+        "Runic Ward": "169"
+      },
+      "poe2dbSlug": "Runeforged_Drakeskin_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_bound_sandals",
+      "name": "Runeforged Bound Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "64",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Bound_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_luxurious_slippers",
+      "name": "Runeforged Luxurious Slippers",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "45",
+        "Runic Ward": "116"
+      },
+      "poe2dbSlug": "Runeforged_Luxurious_Slippers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_sandsworn_sandals",
+      "name": "Runeforged Sandsworn Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "69",
+        "Runic Ward": "49"
+      },
+      "poe2dbSlug": "Runeforged_Sandsworn_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_sekhema_sandals",
+      "name": "Runeforged Sekhema Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "34",
+        "Runic Ward": "184"
+      },
+      "poe2dbSlug": "Runeforged_Sekhema_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_veteran_sabatons",
+      "name": "Runeforged Veteran Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "133",
+        "Evasion Rating": "121",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Veteran_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_noble_sabatons",
+      "name": "Runeforged Noble Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "95",
+        "Evasion Rating": "87",
+        "Runic Ward": "116"
+      },
+      "poe2dbSlug": "Runeforged_Noble_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_fortress_sabatons",
+      "name": "Runeforged Fortress Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "129",
+        "Evasion Rating": "117",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runeforged_Fortress_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_blacksteel_sabatons",
+      "name": "Runeforged Blacksteel Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "64",
+        "Evasion Rating": "59",
+        "Runic Ward": "190"
+      },
+      "poe2dbSlug": "Runeforged_Blacksteel_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_faithful_leggings",
+      "name": "Runeforged Faithful Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "126",
+        "Energy Shield": "35",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Faithful_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_apostle_leggings",
+      "name": "Runeforged Apostle Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "88",
+        "Energy Shield": "25",
+        "Runic Ward": "116"
+      },
+      "poe2dbSlug": "Runeforged_Apostle_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_warlock_leggings",
+      "name": "Runeforged Warlock Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "139",
+        "Energy Shield": "39",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Warlock_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_cryptic_leggings",
+      "name": "Runeforged Cryptic Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "59",
+        "Energy Shield": "16",
+        "Runic Ward": "201"
+      },
+      "poe2dbSlug": "Runeforged_Cryptic_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_wanderer_shoes",
+      "name": "Runeforged Wanderer Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "115",
+        "Energy Shield": "35",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runeforged_Wanderer_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_charmed_shoes",
+      "name": "Runeforged Charmed Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 70,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "81",
+        "Energy Shield": "25",
+        "Runic Ward": "116"
+      },
+      "poe2dbSlug": "Runeforged_Charmed_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_quickslip_shoes",
+      "name": "Runeforged Quickslip Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 75,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "132",
+        "Energy Shield": "40",
+        "Runic Ward": "32"
+      },
+      "poe2dbSlug": "Runeforged_Quickslip_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_daggerfoot_shoes",
+      "name": "Runeforged Daggerfoot Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 80,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "56",
+        "Energy Shield": "17",
+        "Runic Ward": "194"
+      },
+      "poe2dbSlug": "Runeforged_Daggerfoot_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_rough_greaves",
+      "name": "Runemastered Rough Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            10,
+            10
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Armour": "150",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runemastered_Rough_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_iron_greaves",
+      "name": "Runemastered Iron Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Armour": "120",
+        "Runic Ward": "27"
+      },
+      "poe2dbSlug": "Runemastered_Iron_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_bronze_greaves",
+      "name": "Runemastered Bronze Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Armour": "135",
+        "Runic Ward": "20"
+      },
+      "poe2dbSlug": "Runemastered_Bronze_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_trimmed_greaves",
+      "name": "Runemastered Trimmed Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Armour": "79",
+        "Runic Ward": "71"
+      },
+      "poe2dbSlug": "Runemastered_Trimmed_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_stone_greaves",
+      "name": "Runemastered Stone Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "157",
+        "Runic Ward": "46"
+      },
+      "poe2dbSlug": "Runemastered_Stone_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_laced_boots",
+      "name": "Runemastered Laced Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Evasion Rating": "54",
+        "Runic Ward": "81"
+      },
+      "poe2dbSlug": "Runemastered_Laced_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_embossed_boots",
+      "name": "Runemastered Embossed Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Evasion Rating": "94",
+        "Runic Ward": "41"
+      },
+      "poe2dbSlug": "Runemastered_Embossed_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_studded_boots",
+      "name": "Runemastered Studded Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "133",
+        "Runic Ward": "33"
+      },
+      "poe2dbSlug": "Runemastered_Studded_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_lizardscale_boots",
+      "name": "Runemastered Lizardscale Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "99",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runemastered_Lizardscale_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_cinched_boots",
+      "name": "Runemastered Cinched Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "178",
+        "Runic Ward": "74"
+      },
+      "poe2dbSlug": "Runemastered_Cinched_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_straw_sandals",
+      "name": "Runemastered Straw Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Energy Shield": "45",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runemastered_Straw_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_wrapped_sandals",
+      "name": "Runemastered Wrapped Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Energy Shield": "41",
+        "Runic Ward": "41"
+      },
+      "poe2dbSlug": "Runemastered_Wrapped_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_lattice_sandals",
+      "name": "Runemastered Lattice Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Energy Shield": "34",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runemastered_Lattice_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_silk_slippers",
+      "name": "Runemastered Silk Slippers",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "36",
+        "Runic Ward": "54"
+      },
+      "poe2dbSlug": "Runemastered_Silk_Slippers",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_feathered_sandals",
+      "name": "Runemastered Feathered Sandals",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Energy Shield": "33",
+        "Runic Ward": "42"
+      },
+      "poe2dbSlug": "Runemastered_Feathered_Sandals",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_mail_sabatons",
+      "name": "Runemastered Mail Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Armour": "50",
+        "Evasion Rating": "44",
+        "Runic Ward": "54"
+      },
+      "poe2dbSlug": "Runemastered_Mail_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_braced_sabatons",
+      "name": "Runemastered Braced Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Armour": "66",
+        "Evasion Rating": "59",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runemastered_Braced_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_stacked_sabatons",
+      "name": "Runemastered Stacked Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            10,
+            10
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Armour": "173",
+        "Evasion Rating": "155",
+        "Runic Ward": "21"
+      },
+      "poe2dbSlug": "Runemastered_Stacked_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_covered_sabatons",
+      "name": "Runemastered Covered Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 55,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "69",
+        "Evasion Rating": "63",
+        "Runic Ward": "73"
+      },
+      "poe2dbSlug": "Runemastered_Covered_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_secured_leggings",
+      "name": "Runemastered Secured Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Armour": "58",
+        "Energy Shield": "17",
+        "Runic Ward": "41"
+      },
+      "poe2dbSlug": "Runemastered_Secured_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_ancient_leggings",
+      "name": "Runemastered Ancient Leggings",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "107",
+        "Energy Shield": "30",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runemastered_Ancient_Leggings",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_threaded_shoes",
+      "name": "Runemastered Threaded Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 38,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Evasion Rating": "55",
+        "Energy Shield": "19",
+        "Runic Ward": "34"
+      },
+      "poe2dbSlug": "Runemastered_Threaded_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_hunting_shoes",
+      "name": "Runemastered Hunting Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 40,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "70",
+        "Energy Shield": "23",
+        "Runic Ward": "28"
+      },
+      "poe2dbSlug": "Runemastered_Hunting_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_velour_shoes",
+      "name": "Runemastered Velour Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Evasion Rating": "85",
+        "Energy Shield": "26",
+        "Runic Ward": "63"
+      },
+      "poe2dbSlug": "Runemastered_Velour_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_grand_cuisses",
+      "name": "Runemastered Grand Cuisses",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "67",
+        "Evasion Rating": "61",
+        "Energy Shield": "19",
+        "Runic Ward": "148"
+      },
+      "poe2dbSlug": "Runemastered_Grand_Cuisses",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr01.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_reefsteel_greaves",
+      "name": "Runemastered Reefsteel Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "146",
+        "Runic Ward": "106"
+      },
+      "poe2dbSlug": "Runemastered_Reefsteel_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_monument_greaves",
+      "name": "Runemastered Monument Greaves",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "49",
+        "Runic Ward": "211"
+      },
+      "poe2dbSlug": "Runemastered_Monument_Greaves",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_featherweight_boots",
+      "name": "Runemastered Featherweight Boots",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 1,
+      "maxSockets": 1,
+      "stats": {
+        "Runic Ward": "50"
+      },
+      "poe2dbSlug": "Runemastered_Featherweight_Boots",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_bold_sabatons",
+      "name": "Runemastered Bold Sabatons",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 65,
+      "maxSockets": 1,
+      "stats": {
+        "Armour": "121",
+        "Evasion Rating": "110",
+        "Runic Ward": "53"
+      },
+      "poe2dbSlug": "Runemastered_Bold_Sabatons",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runemastered_frayed_shoes",
+      "name": "Runemastered Frayed Shoes",
+      "category": "armour",
+      "subClass": "Boots",
+      "reqLevel": 48,
+      "maxSockets": 1,
+      "implicit": {
+        "template": "#% increased Movement Speed",
+        "values": [
+          [
+            5,
+            5
+          ]
+        ],
+        "tags": [
+          "speed"
+        ]
+      },
+      "stats": {
+        "Evasion Rating": "46",
+        "Energy Shield": "15",
+        "Runic Ward": "51"
+      },
+      "poe2dbSlug": "Runemastered_Frayed_Shoes",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "isEndgame": false
+    }
+  ],
+  "mods": [
+    {
+      "id": "boots_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_fireresistance",
+      "group": "FireResistance",
+      "type": "suffix",
+      "template": "+#% to Fire Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "fire"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Tzteosh",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Magma",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Volcano",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Furnace",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Kiln",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Drake",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Salamander",
+          "ilvl": 12,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Whelpling",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_coldresistance",
+      "group": "ColdResistance",
+      "type": "suffix",
+      "template": "+#% to Cold Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "cold"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Haast",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Ice",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Polar Bear",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Walrus",
+          "ilvl": 50,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Yeti",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Narwhal",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Penguin",
+          "ilvl": 14,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Seal",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_lightningresistance",
+      "group": "LightningResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning Resistance",
+      "tags": [
+        "resistance",
+        "elemental",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ephij",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lightning",
+          "ilvl": 71,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Maelstrom",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Tempest",
+          "ilvl": 49,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Thunderhead",
+          "ilvl": 37,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Storm",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Squall",
+          "ilvl": 13,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Cloud",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_chaosresistance",
+      "group": "ChaosResistance",
+      "type": "suffix",
+      "template": "+#% to Chaos Resistance",
+      "tags": [
+        "chaos",
+        "resistance"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Bameth",
+          "ilvl": 81,
+          "weight": 250,
+          "values": [
+            [
+              24,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Exile",
+          "ilvl": 68,
+          "weight": 250,
+          "values": [
+            [
+              20,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Expulsion",
+          "ilvl": 56,
+          "weight": 250,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Eviction",
+          "ilvl": 44,
+          "weight": 250,
+          "values": [
+            [
+              12,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Banishment",
+          "ilvl": 30,
+          "weight": 250,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Lost",
+          "ilvl": 16,
+          "weight": 250,
+          "values": [
+            [
+              4,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_increasedlife",
+      "group": "IncreasedLife",
+      "type": "prefix",
+      "template": "+# to maximum Life",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Athlete's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              140,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Virile",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Rotund",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Robust",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Stout",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              60,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Stalwart",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              40,
+              59
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Sanguine",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Healthy",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Hale",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_increasedmana",
+      "group": "IncreasedMana",
+      "type": "prefix",
+      "template": "+# to maximum Mana",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Chalybeous",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              105,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Gentian",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              90,
+              104
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Opalescent",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              89
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Aqua",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              65,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Cerulean",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              55,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Teal",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Azure",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Cobalt",
+          "ilvl": 6,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Beryl",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_baselocaldefences",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to Armour",
+      "tags": [
+        "defence",
+        "armour"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Encased",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              160,
+              190
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Carapaced",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              128,
+              159
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Plated",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              99,
+              127
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fortified",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              78,
+              98
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Ribbed",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              57,
+              77
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Studded",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              56
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Lacquered",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              27
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_defencespercent",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Armour",
+      "tags": [
+        "defence",
+        "armour"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Impregnable",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Girded",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Thickened",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Buttressed",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Lobstered",
+          "ilvl": 35,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Layered",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Reinforced",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_defencespercentandstunthreshold",
+      "group": "DefencesPercentAndStunThreshold",
+      "type": "prefix",
+      "template": "#% increased Armour, +# to Stun Threshold",
+      "tags": [
+        "armour",
+        "defence"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Mammoth's",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              95,
+              136
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Elephant's",
+          "ilvl": 63,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              64,
+              94
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Rhino's",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              41,
+              63
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Armadillo's",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              25,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Crab's",
+          "ilvl": 19,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              14,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Beetle's",
+          "ilvl": 10,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 750,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 750,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 750,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 750,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 750,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_stunthreshold",
+      "group": "StunThreshold",
+      "type": "suffix",
+      "template": "+# to Stun Threshold",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Titanium Skin",
+          "ilvl": 80,
+          "weight": 800,
+          "values": [
+            [
+              305,
+              352
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Obsidian Skin",
+          "ilvl": 72,
+          "weight": 800,
+          "values": [
+            [
+              254,
+              304
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Corundum Skin",
+          "ilvl": 63,
+          "weight": 800,
+          "values": [
+            [
+              207,
+              253
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Adamantite Skin",
+          "ilvl": 54,
+          "weight": 800,
+          "values": [
+            [
+              164,
+              206
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Platinum Skin",
+          "ilvl": 45,
+          "weight": 800,
+          "values": [
+            [
+              125,
+              163
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Granite Skin",
+          "ilvl": 36,
+          "weight": 800,
+          "values": [
+            [
+              98,
+              124
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Steel Skin",
+          "ilvl": 29,
+          "weight": 800,
+          "values": [
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Iron Skin",
+          "ilvl": 22,
+          "weight": 800,
+          "values": [
+            [
+              50,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "of Stone Skin",
+          "ilvl": 15,
+          "weight": 800,
+          "values": [
+            [
+              30,
+              49
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "of Reinforced Skin",
+          "ilvl": 8,
+          "weight": 800,
+          "values": [
+            [
+              12,
+              29
+            ]
+          ]
+        },
+        {
+          "tier": 11,
+          "name": "of Thick Skin",
+          "ilvl": 1,
+          "weight": 800,
+          "values": [
+            [
+              6,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_movementvelocity",
+      "group": "MovementVelocity",
+      "type": "prefix",
+      "template": "#% increased Movement Speed",
+      "tags": [
+        "speed"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Hellion's",
+          "ilvl": 82,
+          "weight": 1000,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Cheetah's",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Gazelle's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Stallion's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Sprinter's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Runner's",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_liferegeneration",
+      "group": "LifeRegeneration",
+      "type": "suffix",
+      "template": "# Life Regeneration per second",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Recuperation",
+          "ilvl": 58,
+          "weight": 1000,
+          "values": [
+            [
+              18.1,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Convalescence",
+          "ilvl": 47,
+          "weight": 1000,
+          "values": [
+            [
+              13.1,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Troll",
+          "ilvl": 35,
+          "weight": 1000,
+          "values": [
+            [
+              9.1,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Hydra",
+          "ilvl": 26,
+          "weight": 1000,
+          "values": [
+            [
+              6.1,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Starfish",
+          "ilvl": 17,
+          "weight": 1000,
+          "values": [
+            [
+              4.1,
+              6
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Flatworm",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              3.1,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lizard",
+          "ilvl": 5,
+          "weight": 1000,
+          "values": [
+            [
+              2.1,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Newt",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_itemfoundrarityincrease",
+      "group": "ItemFoundRarityIncrease",
+      "type": "suffix",
+      "template": "#% increased Rarity of Items found",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Archaeology",
+          "ilvl": 40,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Raiding",
+          "ilvl": 24,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Plunder",
+          "ilvl": 3,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_reducedailmentduration",
+      "group": "ReducedAilmentDuration",
+      "type": "suffix",
+      "template": "#% reduced Shock duration on you",
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Grounding",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              56,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Dielectric",
+          "ilvl": 63,
+          "weight": 500,
+          "values": [
+            [
+              51,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Impedance",
+          "ilvl": 49,
+          "weight": 500,
+          "values": [
+            [
+              46,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Insulation",
+          "ilvl": 36,
+          "weight": 500,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Earthing",
+          "ilvl": 20,
+          "weight": 500,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_reducedailmentduration_2",
+      "group": "ReducedAilmentDuration",
+      "type": "suffix",
+      "template": "#% reduced Chill Duration on you",
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Reversal",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              56,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Dissipation",
+          "ilvl": 63,
+          "weight": 500,
+          "values": [
+            [
+              51,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Entropy",
+          "ilvl": 49,
+          "weight": 500,
+          "values": [
+            [
+              46,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Fluidity",
+          "ilvl": 36,
+          "weight": 500,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Convection",
+          "ilvl": 20,
+          "weight": 500,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_reducedailmentduration_3",
+      "group": "ReducedAilmentDuration",
+      "type": "suffix",
+      "template": "#% reduced Freeze Duration on you",
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Thawing",
+          "ilvl": 75,
+          "weight": 500,
+          "values": [
+            [
+              56,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Temperate",
+          "ilvl": 63,
+          "weight": 500,
+          "values": [
+            [
+              51,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Defrosting",
+          "ilvl": 49,
+          "weight": 500,
+          "values": [
+            [
+              46,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Unfreezing",
+          "ilvl": 36,
+          "weight": 500,
+          "values": [
+            [
+              41,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Heating",
+          "ilvl": 20,
+          "weight": 500,
+          "values": [
+            [
+              36,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_armourappliestoelementaldamage",
+      "group": "ArmourAppliesToElementalDamage",
+      "type": "suffix",
+      "template": "+#% of Armour also applies to Elemental Damage",
+      "tags": [
+        "defence",
+        "armour",
+        "elemental"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Furring",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              38,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Padding",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              32,
+              37
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Lining",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              26,
+              31
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Sheathing",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Covering",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_baselocaldefences_2",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vaporous",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              147,
+              176
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Phased",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              117,
+              146
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Blurred",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              88,
+              116
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fleet",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              67,
+              87
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Acrobat's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              47,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Dancer's",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              19,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Agile",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              11,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_defencespercent_2",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Mirage's",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Nightmare's",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Phantasm's",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Wraith's",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Spectre's",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Ghost's",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Shade's",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_defencespercentandstunthreshold_2",
+      "group": "DefencesPercentAndStunThreshold",
+      "type": "prefix",
+      "template": "#% increased Evasion Rating, +# to Stun Threshold",
+      "tags": [
+        "evasion",
+        "defence"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Hummingbird's",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              95,
+              136
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Dragonfly's",
+          "ilvl": 63,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              64,
+              94
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Wasp's",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              41,
+              63
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Butterfly's",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              25,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Moth's",
+          "ilvl": 19,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              14,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Mosquito's",
+          "ilvl": 10,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_evasionappliestodeflection",
+      "group": "EvasionAppliesToDeflection",
+      "type": "suffix",
+      "template": "Gain Deflection Rating equal to #% of Evasion Rating",
+      "tags": [
+        "defence",
+        "evasion"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Flexure",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              23
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Diversion",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Curvation",
+          "ilvl": 36,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              17
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Bending",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Deflecting",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              8,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_intelligence",
+      "group": "Intelligence",
+      "type": "suffix",
+      "template": "+# to Intelligence",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Virtuoso",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Savant",
+          "ilvl": 66,
+          "weight": 1000,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Sage",
+          "ilvl": 55,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Philosopher",
+          "ilvl": 44,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Augur",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Prodigy",
+          "ilvl": 22,
+          "weight": 1000,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Student",
+          "ilvl": 11,
+          "weight": 1000,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Pupil",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_baselocaldefences_3",
+      "group": "BaseLocalDefences",
+      "type": "prefix",
+      "template": "+# to maximum Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Blazing",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              48,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Pulsing",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              42,
+              47
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Radiating",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              36,
+              41
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Glowing",
+          "ilvl": 25,
+          "weight": 1000,
+          "values": [
+            [
+              31,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Glittering",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              25,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Glimmering",
+          "ilvl": 8,
+          "weight": 1000,
+          "values": [
+            [
+              18,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Shining",
+          "ilvl": 1,
+          "weight": 1000,
+          "values": [
+            [
+              10,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_defencespercent_3",
+      "group": "DefencesPercent",
+      "type": "prefix",
+      "template": "#% increased Energy Shield",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Unassailable",
+          "ilvl": 65,
+          "weight": 1000,
+          "values": [
+            [
+              92,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Indomitable",
+          "ilvl": 60,
+          "weight": 1000,
+          "values": [
+            [
+              80,
+              91
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Dauntless",
+          "ilvl": 54,
+          "weight": 1000,
+          "values": [
+            [
+              68,
+              79
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Fearless",
+          "ilvl": 46,
+          "weight": 1000,
+          "values": [
+            [
+              56,
+              67
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Resolute",
+          "ilvl": 33,
+          "weight": 1000,
+          "values": [
+            [
+              43,
+              55
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Strong-Willed",
+          "ilvl": 16,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              42
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Protective",
+          "ilvl": 2,
+          "weight": 1000,
+          "values": [
+            [
+              15,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_prefix_defencespercentandstunthreshold_3",
+      "group": "DefencesPercentAndStunThreshold",
+      "type": "prefix",
+      "template": "#% increased Energy Shield, +# to Stun Threshold",
+      "tags": [
+        "energy_shield",
+        "defence"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Seraphim's",
+          "ilvl": 74,
+          "weight": 1000,
+          "values": [
+            [
+              39,
+              42
+            ],
+            [
+              95,
+              136
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Djinn's",
+          "ilvl": 63,
+          "weight": 1000,
+          "values": [
+            [
+              33,
+              38
+            ],
+            [
+              64,
+              94
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Naga's",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              27,
+              32
+            ],
+            [
+              41,
+              63
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Boggart's",
+          "ilvl": 38,
+          "weight": 1000,
+          "values": [
+            [
+              21,
+              26
+            ],
+            [
+              25,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gremlin's",
+          "ilvl": 19,
+          "weight": 1000,
+          "values": [
+            [
+              14,
+              20
+            ],
+            [
+              14,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Pixie's",
+          "ilvl": 10,
+          "weight": 1000,
+          "values": [
+            [
+              6,
+              13
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_energyshieldregeneration",
+      "group": "EnergyShieldRegeneration",
+      "type": "suffix",
+      "template": "#% increased Energy Shield Recharge Rate",
+      "tags": [
+        "defence",
+        "energy_shield"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Buffering",
+          "ilvl": 48,
+          "weight": 1000,
+          "values": [
+            [
+              16,
+              19
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "boots_suffix_fireandchaosdamageresistance",
+      "group": "FireAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Fire and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "fire",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_reducedselfigniteduration",
+      "group": "ReducedSelfIgniteDuration",
+      "type": "suffix",
+      "template": "#% reduced Ignite Duration on you",
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_slowpotency",
+      "group": "SlowPotency",
+      "type": "suffix",
+      "template": "#% reduced Slowing Potency of Debuffs on You",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_dodgeroll",
+      "group": "DodgeRoll",
+      "type": "suffix",
+      "template": "+# metres to Dodge Roll distance",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              0.1,
+              0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_coldandchaosdamageresistance",
+      "group": "ColdAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Cold and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "cold",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity and Intelligence",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_manacostefficiency",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Mana Cost Efficiency if you have Dodge Rolled Recently",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_reducedailmentduration",
+      "group": "ReducedAilmentDuration",
+      "type": "suffix",
+      "template": "#% reduced Duration of Bleeding on You",
+      "tags": [
+        "ailment",
+        "physical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_manaregeneration",
+      "group": "ManaRegeneration",
+      "type": "suffix",
+      "template": "#% increased Mana Regeneration Rate while stationary",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_lightningandchaosdamageresistance",
+      "group": "LightningAndChaosDamageResistance",
+      "type": "suffix",
+      "template": "+#% to Lightning and Chaos Resistances",
+      "tags": [
+        "chaos",
+        "resistance",
+        "elemental",
+        "lightning",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_liferegenerationpluspercentwhilemoving",
+      "group": "LifeRegenerationPlusPercentWhileMoving",
+      "type": "suffix",
+      "template": "#% increased Life Regeneration Rate while moving",
+      "tags": [
+        "life",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_corruptedblood",
+      "group": "CorruptedBlood",
+      "type": "suffix",
+      "template": "Corrupted Blood cannot be inflicted on you",
+      "tags": [
+        "ailment",
+        "physical",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_reducedailmentduration_2",
+      "group": "ReducedAilmentDuration",
+      "type": "suffix",
+      "template": "#% reduced Poison Duration on you",
+      "tags": [
+        "ailment",
+        "chaos",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boots_suffix_strength_2",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength and Dexterity",
+      "tags": [
+        "attribute",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Boots"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              15
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

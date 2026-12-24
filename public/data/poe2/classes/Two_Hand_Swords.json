@@ -1,0 +1,3855 @@
+{
+  "subClass": "Two Hand Sword",
+  "category": "weapon",
+  "bases": [
+    {
+      "id": "energy_blade",
+      "name": "Energy Blade",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 1,
+      "maxSockets": 2,
+      "stats": {
+        "Critical Hit Chance": "7%",
+        "Attacks per Second": "1.6",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Energy_Blade",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/TwoHandSwordStormBlade.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "corroded_longsword",
+      "name": "Corroded Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 1,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "9–14",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.3",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Corroded_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword01.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "bastard_sword",
+      "name": "Bastard Sword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 5,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "12–22",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Bastard_Sword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "vampiric_longsword",
+      "name": "Vampiric Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 9,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Leeches #% of Physical Damage as Life",
+        "values": [
+          [
+            8,
+            12
+          ]
+        ],
+        "tags": [
+          "life",
+          "physical"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "15–25",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Vampiric_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword03.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "rippled_longsword",
+      "name": "Rippled Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 16,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Hits have #% chance to refresh Bleeding Duration",
+        "values": [
+          [
+            10,
+            15
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "18–38",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Rippled_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "ritual_sword",
+      "name": "Ritual Sword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 23,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Breaks # Armour on Hit",
+        "values": [
+          [
+            10,
+            15
+          ]
+        ],
+        "tags": [
+          "armour",
+          "defence"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "26–49",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Ritual_Sword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "arced_blade",
+      "name": "Arced Blade",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 27,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "30–55",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.3",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Arced_Blade",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword06.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "flourished_longsword",
+      "name": "Flourished Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 33,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "45–60",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Flourished_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword07.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "saw_blade",
+      "name": "Saw Blade",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 37,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Skills used while Readied have #% increased Area of Effect",
+        "values": [
+          [
+            20,
+            25
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "49–73",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.15",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Saw_Blade",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "arming_longsword",
+      "name": "Arming Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 45,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "46–96",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Arming_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword09.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "chieftain_sword",
+      "name": "Chieftain Sword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 47,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Buried Blades are Ancestrally Boosted",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "39–72",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Chieftain_Sword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "claymore",
+      "name": "Claymore",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 51,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Culling Strike against Unique Enemies",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "67–91",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Claymore",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "twilight_longsword",
+      "name": "Twilight Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 54,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Bejewelled",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "48–101",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Twilight_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword12.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "montante",
+      "name": "Montante",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 56,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Area of Effect for Attacks",
+        "values": [
+          [
+            15,
+            20
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "67–100",
+        "Critical Hit Chance": "6.5%",
+        "Attacks per Second": "1.15",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Montante",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "regalia_longsword",
+      "name": "Regalia Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 58,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Purifies on Killing Blow",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "63–104",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Regalia_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "dread_longsword",
+      "name": "Dread Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 61,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Intimidate enemies in your Presence on kill",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "54–112",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Dread_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "greatsword",
+      "name": "Greatsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 73,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Melee Strike Range with this weapon",
+        "values": [
+          [
+            25,
+            25
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "81–190",
+        "Critical Hit Chance": "7.5%",
+        "Attacks per Second": "1",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Greatsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "khanda",
+      "name": "Khanda",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 77,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Breaks # Armour on Hit",
+        "values": [
+          [
+            100,
+            150
+          ]
+        ],
+        "tags": [
+          "armour",
+          "defence"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "72–133",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Khanda",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "flamberge",
+      "name": "Flamberge",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 71,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Hits have #% chance to refresh Bleeding Duration",
+        "values": [
+          [
+            10,
+            15
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "57–118",
+        "Critical Hit Chance": "8%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Flamberge",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "hungering_longsword",
+      "name": "Hungering Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 67,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Leeches #% of Physical Damage as Life",
+        "values": [
+          [
+            10,
+            15
+          ]
+        ],
+        "tags": [
+          "life",
+          "physical"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "64–107",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Hungering_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "lithe_blade",
+      "name": "Lithe Blade",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 72,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "64–118",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.3",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Lithe_Blade",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword06.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "balanced_longsword",
+      "name": "Balanced Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 79,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Grants Skill: Parry",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "92–124",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Balanced_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword07.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ancestral_sword",
+      "name": "Ancestral Sword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 76,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Buried Blades are Ancestrally Boosted",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "59–110",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Ancestral_Sword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "ornate_longsword",
+      "name": "Ornate Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 74,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Bejewelled",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "64–133",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Ornate_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword12.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "holy_longsword",
+      "name": "Holy Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 75,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Purifies on Killing Blow",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "79–131",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Holy_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "tyrant_blade",
+      "name": "Tyrant Blade",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 78,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Intimidate enemies in your Presence on kill",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "66–138",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.2",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Tyrant_Blade",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "covetous_blade",
+      "name": "Covetous Blade",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Leeches #% of Physical Damage as Life",
+        "values": [
+          [
+            15,
+            20
+          ]
+        ],
+        "tags": [
+          "life",
+          "physical"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "62–104",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Covetous_Blade",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "cursed_blade",
+      "name": "Cursed Blade",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "#% increased Parried Debuff Magnitude",
+        "values": [
+          [
+            10,
+            20
+          ]
+        ],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "62–104",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Cursed_Blade",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "primordial_blade",
+      "name": "Primordial Blade",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 90,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Bejewelled",
+        "values": [],
+        "tags": [
+          "attack"
+        ]
+      },
+      "stats": {
+        "Physical Damage": "64–119",
+        "Critical Hit Chance": "7%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Primordial_Blade",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_bastard_sword",
+      "name": "Runeforged Bastard Sword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 46,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "52–96",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.35",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Runeforged_Bastard_Sword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword02.webp",
+      "isEndgame": false
+    },
+    {
+      "id": "runemastered_vampiric_longsword",
+      "name": "Runemastered Vampiric Longsword",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 65,
+      "maxSockets": 2,
+      "implicit": {
+        "template": "Leeches #% of Physical Damage as Life",
+        "values": [
+          [
+            8,
+            12
+          ]
+        ],
+        "tags": [
+          "life",
+          "physical"
+        ]
+      },
+      "stats": {
+        "Cold Damage": "91–152",
+        "Critical Hit Chance": "7.5%",
+        "Attacks per Second": "1.25",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Runemastered_Vampiric_Longsword",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword03.webp",
+      "isEndgame": true
+    },
+    {
+      "id": "runeforged_arced_blade",
+      "name": "Runeforged Arced Blade",
+      "category": "weapon",
+      "subClass": "Two Hand Sword",
+      "reqLevel": 48,
+      "maxSockets": 2,
+      "stats": {
+        "Physical Damage": "46–86",
+        "Critical Hit Chance": "5%",
+        "Attacks per Second": "1.4",
+        "Weapon Range": "1.6"
+      },
+      "poe2dbSlug": "Runeforged_Arced_Blade",
+      "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword06.webp",
+      "isEndgame": false
+    }
+  ],
+  "mods": [
+    {
+      "id": "two_hand_swords_suffix_strength",
+      "group": "Strength",
+      "type": "suffix",
+      "template": "+# to Strength",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Titan",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Leviathan",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Goliath",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Gorilla",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Lion",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Bear",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Wrestler",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Brute",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_dexterity",
+      "group": "Dexterity",
+      "type": "suffix",
+      "template": "+# to Dexterity",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Phantom",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              33
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Jaguar",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Leopard",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Panther",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Falcon",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Fox",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of the Lynx",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              12
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of the Mongoose",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_localattributerequirements",
+      "group": "LocalAttributeRequirements",
+      "type": "suffix",
+      "template": "#% reduced Attribute Requirements",
+      "tags": [
+        "attribute"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Proficient",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Skilled",
+          "ilvl": 52,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Talented",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Apt",
+          "ilvl": 32,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Worthy",
+          "ilvl": 24,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_physicaldamage",
+      "group": "PhysicalDamage",
+      "type": "prefix",
+      "template": "Adds # to # Physical Damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Flaring",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              34,
+              51
+            ],
+            [
+              58,
+              86
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tempered",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              41
+            ],
+            [
+              46,
+              69
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Razor-sharp",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              32
+            ],
+            [
+              36,
+              54
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Annealed",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              27
+            ],
+            [
+              30,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Gleaming",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              20
+            ],
+            [
+              23,
+              34
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Honed",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              16
+            ],
+            [
+              18,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Polished",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              7,
+              11
+            ],
+            [
+              14,
+              21
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Burnished",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ],
+            [
+              9,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Glinting",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_firedamage",
+      "group": "FireDamage",
+      "type": "prefix",
+      "template": "Adds # to # Fire Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Carbonising",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              123,
+              143
+            ],
+            [
+              187,
+              216
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Cremating",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              93,
+              119
+            ],
+            [
+              142,
+              182
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Blasting",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              67,
+              89
+            ],
+            [
+              102,
+              137
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Incinerating",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              51,
+              64
+            ],
+            [
+              77,
+              98
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Scorching",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              49
+            ],
+            [
+              54,
+              74
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Flaming",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              34
+            ],
+            [
+              41,
+              52
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Burning",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              25
+            ],
+            [
+              27,
+              39
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Smoking",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              16
+            ],
+            [
+              17,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Smouldering",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              9
+            ],
+            [
+              9,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Heated",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_colddamage",
+      "group": "ColdDamage",
+      "type": "prefix",
+      "template": "Adds # to # Cold Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Crystalising",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              102,
+              114
+            ],
+            [
+              154,
+              173
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Entombing",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              77,
+              98
+            ],
+            [
+              115,
+              148
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Polar",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              55,
+              74
+            ],
+            [
+              84,
+              111
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Glaciated",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              42,
+              53
+            ],
+            [
+              64,
+              81
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Frozen",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              29,
+              40
+            ],
+            [
+              45,
+              61
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Freezing",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              23,
+              28
+            ],
+            [
+              35,
+              43
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Frigid",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              22
+            ],
+            [
+              23,
+              32
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Icy",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              13
+            ],
+            [
+              14,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Chilled",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              8
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Frosted",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_lightningdamage",
+      "group": "LightningDamage",
+      "type": "prefix",
+      "template": "Adds # to # Lightning Damage",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Vapourising",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              18
+            ],
+            [
+              283,
+              328
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Electrocuting",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              15
+            ],
+            [
+              219,
+              275
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Discharging",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              12
+            ],
+            [
+              154,
+              212
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Shocking",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              8
+            ],
+            [
+              117,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Arcing",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              6
+            ],
+            [
+              85,
+              112
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Sparking",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              73,
+              81
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Crackling",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              4
+            ],
+            [
+              48,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Snapping",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              3
+            ],
+            [
+              28,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Buzzing",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              2
+            ],
+            [
+              17,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 10,
+          "name": "Humming",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_localphysicaldamagepercent",
+      "group": "LocalPhysicalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Physical Damage",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Merciless",
+          "ilvl": 82,
+          "weight": 1,
+          "values": [
+            [
+              170,
+              179
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Tyrannical",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              155,
+              169
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Cruel",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              135,
+              154
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Bloodthirsty",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              110,
+              134
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Vicious",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              85,
+              109
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Wicked",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              65,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Serrated",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              50,
+              64
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Heavy",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              49
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_localincreasedphysicaldamagepercentandaccuracyrating",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "type": "prefix",
+      "template": "#% increased Physical Damage, +# to Accuracy Rating",
+      "tags": [
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Dictator's",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              75,
+              79
+            ],
+            [
+              175,
+              200
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Emperor's",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              65,
+              74
+            ],
+            [
+              150,
+              174
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Conqueror's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              55,
+              64
+            ],
+            [
+              124,
+              149
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Champion's",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              45,
+              54
+            ],
+            [
+              98,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Mercenary's",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              35,
+              44
+            ],
+            [
+              73,
+              97
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Reaver's",
+          "ilvl": 23,
+          "weight": 1,
+          "values": [
+            [
+              25,
+              34
+            ],
+            [
+              47,
+              72
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Journeyman's",
+          "ilvl": 14,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              24
+            ],
+            [
+              21,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Squire's",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              19
+            ],
+            [
+              16,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_increasesocketedgemlevel",
+      "group": "IncreaseSocketedGemLevel",
+      "type": "suffix",
+      "template": "+# to Level of all Melee Skills",
+      "tags": [
+        "attack",
+        "gem"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of War",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Battle",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Conflict",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Dueling",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_lifeleech",
+      "group": "LifeLeech",
+      "type": "suffix",
+      "template": "Leeches #% of Physical Damage as Life",
+      "tags": [
+        "life",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Vampire",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              9,
+              9.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Lamprey",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Remora",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Locust",
+          "ilvl": 21,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_manaleech",
+      "group": "ManaLeech",
+      "type": "suffix",
+      "template": "Leeches #% of Physical Damage as Mana",
+      "tags": [
+        "life",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Desperate",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              8.9
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Drought",
+          "ilvl": 54,
+          "weight": 1,
+          "values": [
+            [
+              7,
+              7.9
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Arid",
+          "ilvl": 38,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              6.9
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Parched",
+          "ilvl": 21,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_lifegainedfromenemydeath",
+      "group": "LifeGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Life per enemy killed",
+      "tags": [
+        "life"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Legend",
+          "ilvl": 77,
+          "weight": 1,
+          "values": [
+            [
+              69,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Glory",
+          "ilvl": 66,
+          "weight": 1,
+          "values": [
+            [
+              54,
+              68
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Valour",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              53
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Vanquishing",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              29,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Conquest",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              19,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Triumph",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Victory",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Success",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_managainedfromenemydeath",
+      "group": "ManaGainedFromEnemyDeath",
+      "type": "suffix",
+      "template": "Gain # Mana per enemy killed",
+      "tags": [
+        "life",
+        "mana"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Assimilation",
+          "ilvl": 78,
+          "weight": 1,
+          "values": [
+            [
+              36,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Devouring",
+          "ilvl": 67,
+          "weight": 1,
+          "values": [
+            [
+              28,
+              35
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Siphoning",
+          "ilvl": 56,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              27
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Consumption",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Enveloping",
+          "ilvl": 34,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Infusion",
+          "ilvl": 23,
+          "weight": 1,
+          "values": [
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Osmosis",
+          "ilvl": 12,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Absorption",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_lifegainpertarget",
+      "group": "LifeGainPerTarget",
+      "type": "suffix",
+      "template": "Grants # Life per Enemy Hit",
+      "tags": [
+        "life",
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Nourishment",
+          "ilvl": 40,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Regrowth",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Restoration",
+          "ilvl": 20,
+          "weight": 1,
+          "values": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rejuvenation",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_increasedattackspeed",
+      "group": "IncreasedAttackSpeed",
+      "type": "suffix",
+      "template": "#% increased Attack Speed",
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Celebration",
+          "ilvl": 77,
+          "weight": 1,
+          "values": [
+            [
+              26,
+              28
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Infamy",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fame",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Acclaim",
+          "ilvl": 37,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Renown",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Mastery",
+          "ilvl": 22,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "of Ease",
+          "ilvl": 11,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "of Skill",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_increasedaccuracy",
+      "group": "IncreasedAccuracy",
+      "type": "prefix",
+      "template": "+# to Accuracy Rating",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amazon's",
+          "ilvl": 76,
+          "weight": 1,
+          "values": [
+            [
+              451,
+              550
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Ranger's",
+          "ilvl": 67,
+          "weight": 1,
+          "values": [
+            [
+              347,
+              450
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Hunter's",
+          "ilvl": 58,
+          "weight": 1,
+          "values": [
+            [
+              237,
+              346
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Steady",
+          "ilvl": 48,
+          "weight": 1,
+          "values": [
+            [
+              168,
+              236
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Consistent",
+          "ilvl": 36,
+          "weight": 1,
+          "values": [
+            [
+              124,
+              167
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Deliberate",
+          "ilvl": 26,
+          "weight": 1,
+          "values": [
+            [
+              85,
+              123
+            ]
+          ]
+        },
+        {
+          "tier": 7,
+          "name": "Focused",
+          "ilvl": 18,
+          "weight": 1,
+          "values": [
+            [
+              61,
+              84
+            ]
+          ]
+        },
+        {
+          "tier": 8,
+          "name": "Reliable",
+          "ilvl": 13,
+          "weight": 1,
+          "values": [
+            [
+              33,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 9,
+          "name": "Precise",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              11,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_criticalstrikechanceincrease",
+      "group": "CriticalStrikeChanceIncrease",
+      "type": "suffix",
+      "template": "#% increased Critical Hit Chance",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Unmaking",
+          "ilvl": 73,
+          "weight": 1,
+          "values": [
+            [
+              57,
+              66
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ruin",
+          "ilvl": 59,
+          "weight": 1,
+          "values": [
+            [
+              47,
+              56
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Calamity",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              37,
+              46
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Disaster",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              27,
+              36
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Havoc",
+          "ilvl": 20,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              26
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Menace",
+          "ilvl": 1,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_criticalstrikemultiplier",
+      "group": "CriticalStrikeMultiplier",
+      "type": "suffix",
+      "template": "+#% to Critical Damage Bonus",
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Destruction",
+          "ilvl": 73,
+          "weight": 1,
+          "values": [
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Ferocity",
+          "ilvl": 59,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Fury",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of Rage",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              14,
+              16
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of Anger",
+          "ilvl": 21,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              13
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of Ire",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_lightradiusandaccuracy",
+      "group": "LightRadiusAndAccuracy",
+      "type": "suffix",
+      "template": "+# to Accuracy Rating, #% increased Light Radius",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Radiance",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              60
+            ],
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Light",
+          "ilvl": 15,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              40
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of Shining",
+          "ilvl": 8,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_stundamageincrease",
+      "group": "StunDamageIncrease",
+      "type": "suffix",
+      "template": "Causes #% increased Stun Buildup",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Champion",
+          "ilvl": 74,
+          "weight": 1,
+          "values": [
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Gladiator",
+          "ilvl": 58,
+          "weight": 1,
+          "values": [
+            [
+              61,
+              70
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "of the Combatant",
+          "ilvl": 44,
+          "weight": 1,
+          "values": [
+            [
+              51,
+              60
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "of the Boxer",
+          "ilvl": 30,
+          "weight": 1,
+          "values": [
+            [
+              41,
+              50
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "of the Brawler",
+          "ilvl": 20,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              40
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "of the Pugilist",
+          "ilvl": 5,
+          "weight": 1,
+          "values": [
+            [
+              21,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_increasedweaponelementaldamagepercent",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "type": "prefix",
+      "template": "#% increased Elemental Damage with Attacks",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Devastating",
+          "ilvl": 81,
+          "weight": 1,
+          "values": [
+            [
+              120,
+              139
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "Overpowering",
+          "ilvl": 60,
+          "weight": 1,
+          "values": [
+            [
+              100,
+              119
+            ]
+          ]
+        },
+        {
+          "tier": 3,
+          "name": "Unleashed",
+          "ilvl": 46,
+          "weight": 1,
+          "values": [
+            [
+              86,
+              99
+            ]
+          ]
+        },
+        {
+          "tier": 4,
+          "name": "Empowering",
+          "ilvl": 33,
+          "weight": 1,
+          "values": [
+            [
+              72,
+              85
+            ]
+          ]
+        },
+        {
+          "tier": 5,
+          "name": "Infusing",
+          "ilvl": 16,
+          "weight": 1,
+          "values": [
+            [
+              48,
+              71
+            ]
+          ]
+        },
+        {
+          "tier": 6,
+          "name": "Catalysing",
+          "ilvl": 4,
+          "weight": 1,
+          "values": [
+            [
+              34,
+              47
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_maximumrage",
+      "group": "MaximumRage",
+      "type": "suffix",
+      "template": "+# to Maximum Rage",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Berserking",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              13,
+              18
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Raging",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_glorygeneration",
+      "group": "GloryGeneration",
+      "type": "suffix",
+      "template": "Generate # Glory when you kill an enemy",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of the Champion",
+          "ilvl": 75,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of the Arena",
+          "ilvl": 45,
+          "weight": 1,
+          "values": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_armourbreak",
+      "group": "ArmourBreak",
+      "type": "suffix",
+      "template": "Break #% increased Armour",
+      "tags": [
+        "armour",
+        "defence"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Shattering",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              76,
+              100
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Cracking",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              50,
+              75
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_additionalchargechance",
+      "group": "AdditionalChargeChance",
+      "type": "suffix",
+      "template": "#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
+      "tags": [
+        "attack"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Frenzy",
+          "ilvl": 50,
+          "weight": 1,
+          "values": [
+            [
+              30,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_ailmenteffect",
+      "group": "AilmentEffect",
+      "type": "suffix",
+      "template": "#% increased Magnitude of Damaging Ailments you inflict",
+      "tags": [
+        "ailment"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Degeneration",
+          "ilvl": 70,
+          "weight": 1,
+          "values": [
+            [
+              31,
+              45
+            ]
+          ]
+        },
+        {
+          "tier": 2,
+          "name": "of Slow Demise",
+          "ilvl": 55,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "desecratedMods": [
+    {
+      "id": "two_hand_swords_prefix_attackdamagewhilesurrounded",
+      "group": "AttackDamageWhileSurrounded",
+      "type": "prefix",
+      "template": "#% increased Attack Damage while Surrounded",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              86,
+              99
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_areaofeffect",
+      "group": "AreaOfEffect",
+      "type": "prefix",
+      "template": "Skills used while Readied have #% increased Area of Effect",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_fireresistancepenetration",
+      "group": "FireResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Fire Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "fire",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Amanamu's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_channelledskilldamage",
+      "group": "ChannelledSkillDamage",
+      "type": "prefix",
+      "template": "Channelling Skills deal #% increased Damage",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              86,
+              99
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_damagewhileactiveburiedblades",
+      "group": "DamageWhileActiveBuriedBlades",
+      "type": "prefix",
+      "template": "#% increased Damage while at least 5 Buried Blades are in your Presence",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              86,
+              99
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_coldresistancepenetration",
+      "group": "ColdResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Cold Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "cold",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Kurgal's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_spiritreservationefficiency",
+      "group": "SpiritReservationEfficiency",
+      "type": "suffix",
+      "template": "#% increased Spirit Reservation Efficiency of Skills",
+      "tags": [
+        "spirit",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_surroundedareaofeffect",
+      "group": "SurroundedAreaOfEffect",
+      "type": "suffix",
+      "template": "#% increased Surrounded Area of Effect",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_readiedskillechochance",
+      "group": "ReadiedSkillEchoChance",
+      "type": "suffix",
+      "template": "Sword Skills used from Ready Stance have #% chance to be Echoed",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Amanamu",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Amanamu",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              12,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_buriedbladelimit",
+      "group": "BuriedBladeLimit",
+      "type": "suffix",
+      "template": "+# to Buried Blade Limit",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_manacostefficiency",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Cost Efficiency of Attacks",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              8,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_manacostefficiency_2",
+      "group": "ManaCostEfficiency",
+      "type": "suffix",
+      "template": "#% increased Mana Cost Efficiency of Channelling Skills",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Kurgal",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Kurgal",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_damagingailmentduration",
+      "group": "DamagingAilmentDuration",
+      "type": "suffix",
+      "template": "#% increased Duration of Damaging Ailments on Enemies",
+      "tags": [
+        "ailment",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_readystancemovementpenalty",
+      "group": "ReadyStanceMovementPenalty",
+      "type": "suffix",
+      "template": "#% reduced Movement Speed Penalty while Readied",
+      "tags": [
+        "speed",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              20,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_suffix_lifecost",
+      "group": "LifeCost",
+      "type": "suffix",
+      "template": "#% of Skill Mana Costs Converted to Life Costs",
+      "tags": [
+        "life",
+        "mana",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "of Ulaman",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_lightningresistancepenetration",
+      "group": "LightningResistancePenetration",
+      "type": "prefix",
+      "template": "Hits with this Weapon Penetrate #% Lightning Resistance",
+      "tags": [
+        "elemental",
+        "attack",
+        "lightning",
+        "resistance",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              15,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_readystancedamage",
+      "group": "ReadyStanceDamage",
+      "type": "prefix",
+      "template": "#% increased Damage if you have used a skill from Ready Stance Recently",
+      "tags": [
+        "attack",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              86,
+              99
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two_hand_swords_prefix_ailmenteffect",
+      "group": "AilmentEffect",
+      "type": "prefix",
+      "template": "#% increased Magnitude of Damaging Ailments you inflict",
+      "tags": [
+        "ailment",
+        "desecrated"
+      ],
+      "applicableTo": [
+        "Two Hand Sword"
+      ],
+      "isDesecrated": true,
+      "lichSource": "Ulaman",
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Ulaman's",
+          "ilvl": 65,
+          "weight": 1,
+          "values": [
+            [
+              40,
+              64
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
